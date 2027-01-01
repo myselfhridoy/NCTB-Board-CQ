@@ -59,7 +59,7 @@
         },
         {
           "label": "গ",
-          "type": "গাণিতিক",
+          "type": "প্রয়োগ",
           "chapter_no": 1,
           "chapter_name": "ভৌত রাশি ও পরিমাপ",
           "topic_code": "",
@@ -79,7 +79,7 @@
         },
         {
           "label": "ঘ",
-          "type": "গাণিতিক",
+          "type": "উচ্চতর দক্ষতা",
           "chapter_no": 1,
           "chapter_name": "ভৌত রাশি ও পরিমাপ",
           "topic_code": "",
@@ -104,7 +104,7 @@
       "stem": {
         "text": "দৃশ্যকল্প-১ : একটি বস্তুকে ABC পথে A হতে C এ নিয়ে যাওয়া হলো। দৃশ্যকল্প-২ : চিত্রে OK এবং OL যথাক্রমে P এবং Q গাড়ির বেগ-সময় লেখচিত্র নির্দেশ করে।",
         "has_image": true,
-        "image_description": "",
+        "image_description": "চিত্র-১: ABC বৃত্তপথ, ব্যাসার্ধ 4 cm; চিত্র-২: P ও Q গাড়ির বেগ-সময় লেখচিত্র OK ও OL",
         "image_url": "images/cq_DB23_fig01.png"
       },
       "sub_questions": [
@@ -150,7 +150,7 @@
         },
         {
           "label": "গ",
-          "type": "গাণিতিক",
+          "type": "প্রয়োগ",
           "chapter_no": 2,
           "chapter_name": "গতি",
           "topic_code": "T-02",
@@ -170,7 +170,7 @@
         },
         {
           "label": "ঘ",
-          "type": "গাণিতিক",
+          "type": "উচ্চতর দক্ষতা",
           "chapter_no": 2,
           "chapter_name": "গতি",
           "topic_code": "T-06",
@@ -195,7 +195,7 @@
       "stem": {
         "text": "উদ্দীপক-১ : চিত্রের A ও B এর ভর যথাক্রমে 50 kg ও 40 kg। উদ্দীপক-২ : 200 গ্রাম ভরের একটি বস্তুর বেগ বনাম সময় লেখচিত্র নিচে দেওয়া হলো :",
         "has_image": true,
-        "image_description": "",
+        "image_description": "উদ্দীপক-১: A ও B-এর সংঘর্ষ; উদ্দীপক-২: বেগ বনাম সময় লেখচিত্র",
         "image_url": "images/cq_DB23_fig02.png"
       },
       "sub_questions": [
@@ -241,7 +241,7 @@
         },
         {
           "label": "গ",
-          "type": "গাণিতিক",
+          "type": "প্রয়োগ",
           "chapter_no": 3,
           "chapter_name": "বল",
           "topic_code": "",
@@ -261,7 +261,7 @@
         },
         {
           "label": "ঘ",
-          "type": "বর্ণনামূলক",
+          "type": "উচ্চতর দক্ষতা",
           "chapter_no": 3,
           "chapter_name": "বল",
           "topic_code": "",
@@ -332,7 +332,7 @@
         },
         {
           "label": "গ",
-          "type": "গাণিতিক",
+          "type": "প্রয়োগ",
           "chapter_no": 4,
           "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
           "topic_code": "",
@@ -352,7 +352,7 @@
         },
         {
           "label": "ঘ",
-          "type": "গাণিতিক",
+          "type": "উচ্চতর দক্ষতা",
           "chapter_no": 4,
           "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
           "topic_code": "",
@@ -377,7 +377,7 @@
       "stem": {
         "text": "দৃশ্যকল্প-১ : 500 গ্রাম ভরের একটি গোলকের ব্যাস 6 cm। দৃশ্যকল্প-২ : ছোট ও বড় পিস্টনের ক্ষেত্রফল যথাক্রমে 5 cm² এবং 100 cm²। বল প্রয়োগ করে ছোট পিস্টনকে 20 cm নিচে নামানো হলো।",
         "has_image": true,
-        "image_description": "",
+        "image_description": "ছোট ও বড় পিস্টনসহ হাইড্রোলিক প্রেসের চিত্র",
         "image_url": "images/cq_DB23_fig03.png"
       },
       "sub_questions": [
@@ -423,7 +423,7 @@
         },
         {
           "label": "গ",
-          "type": "গাণিতিক",
+          "type": "প্রয়োগ",
           "chapter_no": 5,
           "chapter_name": "পদার্থের অবস্থা ও চাপ",
           "topic_code": "",
@@ -443,7 +443,7 @@
         },
         {
           "label": "ঘ",
-          "type": "গাণিতিক",
+          "type": "উচ্চতর দক্ষতা",
           "chapter_no": 5,
           "chapter_name": "পদার্থের অবস্থা ও চাপ",
           "topic_code": "",
@@ -468,7 +468,7 @@
       "stem": {
         "text": "দৃশ্যকল্প-১ : একটি সরল দোলক, P এর সুতার দৈর্ঘ্য 99 cm। দোলকটিকে 9.8 ms⁻² অভিকর্ষজ ত্বরণ সম্পন্ন স্থানে দুলতে দেওয়া হলো। দৃশ্যকল্প-২ : কোন মাধ্যমে সঞ্চালিত দুটি উৎস কর্তৃক সৃষ্ট তরঙ্গ নিচে আলোকপাত করা হলো :",
         "has_image": true,
-        "image_description": "",
+        "image_description": "দুটি তরঙ্গের চিত্র-A ও চিত্র-B, প্রতিটির দৈর্ঘ্য 8 cm",
         "image_url": "images/cq_DB23_fig04.png"
       },
       "sub_questions": [
@@ -514,7 +514,7 @@
         },
         {
           "label": "গ",
-          "type": "গাণিতিক",
+          "type": "প্রয়োগ",
           "chapter_no": 7,
           "chapter_name": "তরঙ্গ ও শব্দ",
           "topic_code": "",
@@ -534,7 +534,7 @@
         },
         {
           "label": "ঘ",
-          "type": "গাণিতিক",
+          "type": "উচ্চতর দক্ষতা",
           "chapter_no": 7,
           "chapter_name": "তরঙ্গ ও শব্দ",
           "topic_code": "",
@@ -559,7 +559,7 @@
       "stem": {
         "text": "দৃশ্যকল্প-১ : একটি সমতল দর্পণের সামনে 20 সে. মি. উচ্চতার একটি বস্তু রাখা হলো। দৃশ্যকল্প-২ :",
         "has_image": true,
-        "image_description": "",
+        "image_description": "সমতল দর্পণ ও আলোকীয় বস্তু (M)-এর চিত্র",
         "image_url": "images/cq_DB23_fig05.png"
       },
       "sub_questions": [
@@ -605,7 +605,7 @@
         },
         {
           "label": "গ",
-          "type": "গাণিতিক",
+          "type": "প্রয়োগ",
           "chapter_no": 8,
           "chapter_name": "আলোর প্রতিফলন",
           "topic_code": "",
@@ -625,7 +625,7 @@
         },
         {
           "label": "ঘ",
-          "type": "বর্ণনামূলক",
+          "type": "উচ্চতর দক্ষতা",
           "chapter_no": 8,
           "chapter_name": "আলোর প্রতিফলন",
           "topic_code": "",
@@ -650,7 +650,7 @@
       "stem": {
         "text": "",
         "has_image": true,
-        "image_description": "",
+        "image_description": "চিত্র-১: রোধের ত্রিভুজ ABC; চিত্র-২: রোধের বর্তনী",
         "image_url": "images/cq_DB23_fig06.png"
       },
       "sub_questions": [
@@ -696,7 +696,7 @@
         },
         {
           "label": "গ",
-          "type": "গাণিতিক",
+          "type": "প্রয়োগ",
           "chapter_no": 11,
           "chapter_name": "চল তড়িৎ",
           "topic_code": "",
@@ -716,7 +716,7 @@
         },
         {
           "label": "ঘ",
-          "type": "গাণিতিক",
+          "type": "উচ্চতর দক্ষতা",
           "chapter_no": 11,
           "chapter_name": "চল তড়িৎ",
           "topic_code": "",

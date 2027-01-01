@@ -1,740 +1,740 @@
 {
- "metadata": {
-  "subject": "পদার্থবিজ্ঞান",
-  "paper": "",
-  "source": "সিলেট বোর্ড",
-  "year": "২০২৩",
-  "exam_type": "বোর্ড",
-  "question_type": "সৃজনশীল"
- },
- "questions": [
-  {
-   "question_no": 1,
-   "stem": {
-    "text": "স্লাইড ক্যালিপার্স ব্যবহার করে গোলকের আয়তন পরিমাপে ব্যাস $5.8\\ \\text{cm}$ পাওয়া গেল। ভার্নিয়ার ধ্রুবক $0.02\\ \\text{cm}$।",
-    "has_image": false,
-    "image_description": "",
-    "image_url": ""
-   },
-   "sub_questions": [
-    {
-     "label": "ক",
-     "type": "জ্ঞানমূলক",
-     "chapter_no": 1,
-     "chapter_name": "ভৌত রাশি ও পরিমাপ",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "মাত্রা কাকে বলে?",
-     "marks": 1,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "খ",
-     "type": "অনুধাবন",
-     "chapter_no": 1,
-     "chapter_name": "ভৌত রাশি ও পরিমাপ",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "একটি বস্তুর দৈর্ঘ্য সূক্ষ্ম পরিমাপে সাধারণ স্কেলের চেয়ে ভার্নিয়ার স্কেল অধিকতর গ্রহণযোগ্য– ব্যাখ্যা কর।",
-     "marks": 2,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "গ",
-     "type": "প্রয়োগ",
-     "chapter_no": 1,
-     "chapter_name": "ভৌত রাশি ও পরিমাপ",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "ভার্নিয়ার স্কেলের ঘর সংখ্যা নির্ণয় কর।",
-     "marks": 3,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "ঘ",
-     "type": "উচ্চতর দক্ষতা",
-     "chapter_no": 1,
-     "chapter_name": "ভৌত রাশি ও পরিমাপ",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "গোলকের আয়তন পরিমাপ যথার্থ হয়েছে কিনা– গাণিতিক মতামত দাও।",
-     "marks": 4,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    }
-   ]
+  "metadata": {
+    "subject": "পদার্থবিজ্ঞান",
+    "paper": "",
+    "source": "সিলেট বোর্ড",
+    "year": "২০২৩",
+    "exam_type": "বোর্ড",
+    "question_type": "সৃজনশীল"
   },
-  {
-   "question_no": 2,
-   "stem": {
-    "text": "এক ব্যক্তি বাড়ি থেকে যাত্রা করে মোটর সাইকেলে $40\\ \\text{cm s}^{-2}$ ত্বরণে $20\\ \\text{s}$ চলার পর $5\\ \\text{min}$ সমদ্রুতিতে চলে জেলা শহরে পৌঁছালো। আবার রিক্সায় $7.75\\ \\text{m s}^{-1}$ বেগে বাড়ি ফিরে আসলো।",
-    "has_image": false,
-    "image_description": "",
-    "image_url": ""
-   },
-   "sub_questions": [
+  "questions": [
     {
-     "label": "ক",
-     "type": "জ্ঞানমূলক",
-     "chapter_no": 2,
-     "chapter_name": "গতি",
-     "topic_code": "T-04",
-     "topic_name": "গতি সংক্রান্ত বিভিন্ন রাশি",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "সরণ কাকে বলে?",
-     "marks": 1,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
+      "question_no": 1,
+      "stem": {
+        "text": "স্লাইড ক্যালিপার্স ব্যবহার করে গোলকের আয়তন পরিমাপে ব্যাস $5.8\\ \\text{cm}$ পাওয়া গেল। ভার্নিয়ার ধ্রুবক $0.02\\ \\text{cm}$।",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 1,
+          "chapter_name": "ভৌত রাশি ও পরিমাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "মাত্রা কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 1,
+          "chapter_name": "ভৌত রাশি ও পরিমাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "একটি বস্তুর দৈর্ঘ্য সূক্ষ্ম পরিমাপে সাধারণ স্কেলের চেয়ে ভার্নিয়ার স্কেল অধিকতর গ্রহণযোগ্য– ব্যাখ্যা কর।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 1,
+          "chapter_name": "ভৌত রাশি ও পরিমাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "ভার্নিয়ার স্কেলের ঘর সংখ্যা নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 1,
+          "chapter_name": "ভৌত রাশি ও পরিমাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "গোলকের আয়তন পরিমাপ যথার্থ হয়েছে কিনা– গাণিতিক মতামত দাও।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
     },
     {
-     "label": "খ",
-     "type": "অনুধাবন",
-     "chapter_no": 3,
-     "chapter_name": "বল",
-     "topic_code": "T-01",
-     "topic_name": "জড়তা ও নিউটনের প্রথম সূত্র",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "বল প্রয়োগ না হলে বস্তুর বেগের পরিবর্তন শূন্য হবে– ব্যাখ্যা কর।",
-     "marks": 2,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
+      "question_no": 2,
+      "stem": {
+        "text": "এক ব্যক্তি বাড়ি থেকে যাত্রা করে মোটর সাইকেলে $40\\ \\text{cm s}^{-2}$ ত্বরণে $20\\ \\text{s}$ চলার পর $5\\ \\text{min}$ সমদ্রুতিতে চলে জেলা শহরে পৌঁছালো। আবার রিক্সায় $7.75\\ \\text{m s}^{-1}$ বেগে বাড়ি ফিরে আসলো।",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 2,
+          "chapter_name": "গতি",
+          "topic_code": "T-04",
+          "topic_name": "গতি সংক্রান্ত বিভিন্ন রাশি",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "সরণ কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 3,
+          "chapter_name": "বল",
+          "topic_code": "T-01",
+          "topic_name": "জড়তা ও নিউটনের প্রথম সূত্র",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "বল প্রয়োগ না হলে বস্তুর বেগের পরিবর্তন শূন্য হবে– ব্যাখ্যা কর।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 2,
+          "chapter_name": "গতি",
+          "topic_code": "T-05",
+          "topic_name": "গতি সংক্রান্ত বিভিন্ন রাশির পারস্পরিক সম্পর্ক: গতির সমীকরণ",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "সমত্বরণে অতিক্রান্ত দূরত্ব নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 2,
+          "chapter_name": "গতি",
+          "topic_code": "T-05",
+          "topic_name": "গতি সংক্রান্ত বিভিন্ন রাশির পারস্পরিক সম্পর্ক: গতির সমীকরণ",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "বাড়ি থেকে জেলা শহরে পৌঁছার সময় ও বাড়িতে ফিরে আসার সময়ের তুলনা কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
     },
     {
-     "label": "গ",
-     "type": "প্রয়োগ",
-     "chapter_no": 2,
-     "chapter_name": "গতি",
-     "topic_code": "T-05",
-     "topic_name": "গতি সংক্রান্ত বিভিন্ন রাশির পারস্পরিক সম্পর্ক: গতির সমীকরণ",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "সমত্বরণে অতিক্রান্ত দূরত্ব নির্ণয় কর।",
-     "marks": 3,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
+      "question_no": 3,
+      "stem": {
+        "text": "",
+        "has_image": true,
+        "image_description": "টেবিলের উপর P বস্তু (ভর = 2 kg), ঘর্ষণ সহগ = 0.2; কপিকল ও রশির মাধ্যমে দুই পাশে ঝুলন্ত A (66 kg) ও B (30 kg) বস্তু",
+        "image_url": "images/cq_SB23_fig01.png"
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 3,
+          "chapter_name": "বল",
+          "topic_code": "T-07",
+          "topic_name": "নিউটনের তৃতীয় সূত্র",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "নিউটনের গতির তৃতীয় সূত্রটি লেখ।",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 2,
+          "chapter_name": "গতি",
+          "topic_code": "T-06",
+          "topic_name": "পড়ন্ত বস্তুর গতি",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "নিক্ষিপ্ত বস্তুর বেগ ক্রমান্বয়ে হ্রাস পায় কেন?",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 3,
+          "chapter_name": "বল",
+          "topic_code": "T-11",
+          "topic_name": "গতির উপর ঘর্ষণের প্রভাব",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "P বস্তুর উপর ঘর্ষণ বল নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 3,
+          "chapter_name": "বল",
+          "topic_code": "T-11",
+          "topic_name": "গতির উপর ঘর্ষণের প্রভাব",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "ভূপৃষ্ঠে পতিত হওয়ার সময় P বস্তুটির ত্বরণ ও অভিকর্ষজ ত্বরণের মধ্যে তুলনা কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
     },
     {
-     "label": "ঘ",
-     "type": "উচ্চতর দক্ষতা",
-     "chapter_no": 2,
-     "chapter_name": "গতি",
-     "topic_code": "T-05",
-     "topic_name": "গতি সংক্রান্ত বিভিন্ন রাশির পারস্পরিক সম্পর্ক: গতির সমীকরণ",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "বাড়ি থেকে জেলা শহরে পৌঁছার সময় ও বাড়িতে ফিরে আসার সময়ের তুলনা কর।",
-     "marks": 4,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
+      "question_no": 4,
+      "stem": {
+        "text": "$60\\ \\text{kg}$ ভরের একজন ব্যক্তি $110\\ \\text{kg}$ ভরের একটি মোটর সাইকেল চালিয়ে যাচ্ছে। মোটর সাইকেলটির অতিক্রান্ত দূরত্ব-সময় সারণি নিম্নরূপ :\n$$ \\begin{array}{|c|c|c|c|c|c|c|c|c|} \\hline \\text{দূরত্ব (m)} & 8 & 16 & 24 & 48 & 80 & 144 & 112 & 64 \\\\ \\hline \\text{সময় (s)} & 4 & 8 & 12 & 16 & 20 & 24 & 28 & 32 \\\\ \\hline \\end{array} $$",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 4,
+          "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "কাজ কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 2,
+          "chapter_name": "গতি",
+          "topic_code": "T-02",
+          "topic_name": "বিভিন্ন প্রকার গতি",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "চলন্ত ফ্যানের সুইচ হঠাৎ বন্ধ করার পর ফ্যানের গতি কোন ধরনের গতি? ব্যাখ্যা কর।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 4,
+          "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "$12\\ \\text{sec}$ এ মোটর সাইকেলটির গতিশক্তি নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 2,
+          "chapter_name": "গতি",
+          "topic_code": "T-07",
+          "topic_name": "গতি ও লেখচিত্র",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "সারণি ব্যবহার করে বেগ-সময়ের লেখচিত্র অঙ্কন কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 5,
+      "stem": {
+        "text": "$800\\ \\text{kg m}^{-3}$ ঘনত্বের কেরোসিন দ্বারা পূর্ণ একটি পাত্রে $50\\ \\text{g}$ ভরের ও $4\\ \\text{cm}^3$ আয়তনের একটি নিরেট বস্তুকে নিমজ্জিত করলে কিছু পরিমাণ কেরোসিন পাত্রের বাহিরে পড়ে যায়।",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 5,
+          "chapter_name": "পদার্থের অবস্থা ও চাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "পীড়ন কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 5,
+          "chapter_name": "পদার্থের অবস্থা ও চাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "সকল পদার্থের স্থিতিস্থাপকতা একই হয় না– ব্যাখ্যা কর।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 5,
+          "chapter_name": "পদার্থের অবস্থা ও চাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "পাত্রের বাহিরে কত গ্রাম কেরোসিন পড়ে যায়?",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 5,
+          "chapter_name": "পদার্থের অবস্থা ও চাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "কোরোসিনে বস্তুর হারানো ওজন বস্তু দ্বারা অপসারিত কেরোসিনের ওজনের সমান হবে কিনা– গাণিতিকভাবে ব্যাখ্যা কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 6,
+      "stem": {
+        "text": "সুরশলাকা থেকে সৃষ্ট শব্দের বায়ু ও পানিতে বেগ যথাক্রমে $343\\ \\text{m s}^{-1}$ ও $1493\\ \\text{m s}^{-1}$ এবং তরঙ্গদৈর্ঘ্য $1.5\\ \\text{m}$ ও $6.51\\ \\text{m}$। [$0\\ ^\\circ\\text{C}$ তাপমাত্রায় বায়ুতে শব্দের বেগ $330\\ \\text{m s}^{-1}$]",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 7,
+          "chapter_name": "তরঙ্গ ও শব্দ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "তরঙ্গের বিস্তার কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 7,
+          "chapter_name": "তরঙ্গ ও শব্দ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "বাদুর কর্তৃক সৃষ্ট শব্দ বাদুর শুনলেও মানুষ শুনতে পায় না– ব্যাখ্যা কর।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 7,
+          "chapter_name": "তরঙ্গ ও শব্দ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "বায়ুর তাপমাত্রা কত ছিল?",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 7,
+          "chapter_name": "তরঙ্গ ও শব্দ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "উভয়ক্ষেত্রে সুরশলাকাটি একই ছিল কিনা– গাণিতিকভাবে ব্যাখ্যা কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 7,
+      "stem": {
+        "text": "$120\\ \\text{cm}$ ব্যাসবিশিষ্ট একটি দর্পণের সামনে দৃশ্যমান একটি লক্ষ্যবস্তুকে স্থাপন করলে $3$ গুণ আকারের বিম্ব পাওয়া যায় যা অদৃশ্যমান।",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 8,
+          "chapter_name": "আলোর প্রতিফলন",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "আলোর প্রতিফলনের ১ম সূত্রটি বিবৃত কর।",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 8,
+          "chapter_name": "আলোর প্রতিফলন",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "ড্রেসিং টেবিলে সমতল দর্পণ ব্যবহার করা হয় কেন?",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 8,
+          "chapter_name": "আলোর প্রতিফলন",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "লক্ষ্যবস্তুর দূরত্ব নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 8,
+          "chapter_name": "আলোর প্রতিফলন",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "উক্ত তথ্যের আলোকে রশ্মিচিত্র অঙ্কনের মাধ্যমে বিম্বের প্রকৃতি ব্যাখ্যা কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 8,
+      "stem": {
+        "text": "",
+        "has_image": true,
+        "image_description": "A–E বর্তনী: A–B অংশে 1 Ω, B–C অংশে সমান্তরালে দুটি 6 Ω, C–D অংশে 2 Ω, D–E অংশে সমান্তরালে দুটি 8 Ω রোধ এবং 220 V ব্যাটারি",
+        "image_url": "images/cq_SB23_fig02.png"
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 11,
+          "chapter_name": "চল তড়িৎ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "পরিবাহকত্ব কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 11,
+          "chapter_name": "চল তড়িৎ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "একটি পরিবাহী তারকে টেনে লম্বা করলে তড়িৎ প্রবাহের উপর প্রভাব পড়বে কেন?",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 11,
+          "chapter_name": "চল তড়িৎ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "বর্তনীটির তুল্যরোধ নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 11,
+          "chapter_name": "চল তড়িৎ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "C বিন্দুতে $1.9\\ \\text{kW}$ এর একটি তড়িৎ মোটর সংযোগ দিলে মোটরটি কার্যকর হবে কিনা– গাণিতিকভাবে মতামত দাও।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
     }
-   ]
-  },
-  {
-   "question_no": 3,
-   "stem": {
-    "text": "",
-    "has_image": true,
-    "image_description": "টেবিলের উপর P বস্তু (ভর = 2 kg), ঘর্ষণ সহগ = 0.2; কপিকল ও রশির মাধ্যমে দুই পাশে ঝুলন্ত A (66 kg) ও B (30 kg) বস্তু",
-    "image_url": "images/cq_SB23_fig01.png"
-   },
-   "sub_questions": [
-    {
-     "label": "ক",
-     "type": "জ্ঞানমূলক",
-     "chapter_no": 3,
-     "chapter_name": "বল",
-     "topic_code": "T-07",
-     "topic_name": "নিউটনের তৃতীয় সূত্র",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "নিউটনের গতির তৃতীয় সূত্রটি লেখ।",
-     "marks": 1,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "খ",
-     "type": "অনুধাবন",
-     "chapter_no": 2,
-     "chapter_name": "গতি",
-     "topic_code": "T-06",
-     "topic_name": "পড়ন্ত বস্তুর গতি",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "নিক্ষিপ্ত বস্তুর বেগ ক্রমান্বয়ে হ্রাস পায় কেন?",
-     "marks": 2,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "গ",
-     "type": "প্রয়োগ",
-     "chapter_no": 3,
-     "chapter_name": "বল",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "P বস্তুর উপর ঘর্ষণ বল নির্ণয় কর।",
-     "marks": 3,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "ঘ",
-     "type": "উচ্চতর দক্ষতা",
-     "chapter_no": 3,
-     "chapter_name": "বল",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "ভূপৃষ্ঠে পতিত হওয়ার সময় P বস্তুটির ত্বরণ ও অভিকর্ষজ ত্বরণের মধ্যে তুলনা কর।",
-     "marks": 4,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    }
-   ]
-  },
-  {
-   "question_no": 4,
-   "stem": {
-    "text": "$60\\ \\text{kg}$ ভরের একজন ব্যক্তি $110\\ \\text{kg}$ ভরের একটি মোটর সাইকেল চালিয়ে যাচ্ছে। মোটর সাইকেলটির অতিক্রান্ত দূরত্ব-সময় সারণি নিম্নরূপ :\n$$ \\begin{array}{|c|c|c|c|c|c|c|c|c|} \\hline \\text{দূরত্ব (m)} & 8 & 16 & 24 & 48 & 80 & 144 & 112 & 64 \\\\ \\hline \\text{সময় (s)} & 4 & 8 & 12 & 16 & 20 & 24 & 28 & 32 \\\\ \\hline \\end{array} $$",
-    "has_image": false,
-    "image_description": "",
-    "image_url": ""
-   },
-   "sub_questions": [
-    {
-     "label": "ক",
-     "type": "জ্ঞানমূলক",
-     "chapter_no": 4,
-     "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "কাজ কাকে বলে?",
-     "marks": 1,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "খ",
-     "type": "অনুধাবন",
-     "chapter_no": 2,
-     "chapter_name": "গতি",
-     "topic_code": "T-02",
-     "topic_name": "বিভিন্ন প্রকার গতি",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "চলন্ত ফ্যানের সুইচ হঠাৎ বন্ধ করার পর ফ্যানের গতি কোন ধরনের গতি? ব্যাখ্যা কর।",
-     "marks": 2,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "গ",
-     "type": "প্রয়োগ",
-     "chapter_no": 4,
-     "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "$12\\ \\text{sec}$ এ মোটর সাইকেলটির গতিশক্তি নির্ণয় কর।",
-     "marks": 3,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "ঘ",
-     "type": "উচ্চতর দক্ষতা",
-     "chapter_no": 2,
-     "chapter_name": "গতি",
-     "topic_code": "T-07",
-     "topic_name": "গতি ও লেখচিত্র",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "সারণি ব্যবহার করে বেগ-সময়ের লেখচিত্র অঙ্কন কর।",
-     "marks": 4,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    }
-   ]
-  },
-  {
-   "question_no": 5,
-   "stem": {
-    "text": "$800\\ \\text{kg m}^{-3}$ ঘনত্বের কেরোসিন দ্বারা পূর্ণ একটি পাত্রে $50\\ \\text{g}$ ভরের ও $4\\ \\text{cm}^3$ আয়তনের একটি নিরেট বস্তুকে নিমজ্জিত করলে কিছু পরিমাণ কেরোসিন পাত্রের বাহিরে পড়ে যায়।",
-    "has_image": false,
-    "image_description": "",
-    "image_url": ""
-   },
-   "sub_questions": [
-    {
-     "label": "ক",
-     "type": "জ্ঞানমূলক",
-     "chapter_no": 5,
-     "chapter_name": "পদার্থের অবস্থা ও চাপ",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "পীড়ন কাকে বলে?",
-     "marks": 1,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "খ",
-     "type": "অনুধাবন",
-     "chapter_no": 5,
-     "chapter_name": "পদার্থের অবস্থা ও চাপ",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "সকল পদার্থের স্থিতিস্থাপকতা একই হয় না– ব্যাখ্যা কর।",
-     "marks": 2,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "গ",
-     "type": "প্রয়োগ",
-     "chapter_no": 5,
-     "chapter_name": "পদার্থের অবস্থা ও চাপ",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "পাত্রের বাহিরে কত গ্রাম কেরোসিন পড়ে যায়?",
-     "marks": 3,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "ঘ",
-     "type": "উচ্চতর দক্ষতা",
-     "chapter_no": 5,
-     "chapter_name": "পদার্থের অবস্থা ও চাপ",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "কোরোসিনে বস্তুর হারানো ওজন বস্তু দ্বারা অপসারিত কেরোসিনের ওজনের সমান হবে কিনা– গাণিতিকভাবে ব্যাখ্যা কর।",
-     "marks": 4,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    }
-   ]
-  },
-  {
-   "question_no": 6,
-   "stem": {
-    "text": "সুরশলাকা থেকে সৃষ্ট শব্দের বায়ু ও পানিতে বেগ যথাক্রমে $343\\ \\text{m s}^{-1}$ ও $1493\\ \\text{m s}^{-1}$ এবং তরঙ্গদৈর্ঘ্য $1.5\\ \\text{m}$ ও $6.51\\ \\text{m}$। [$0\\ ^\\circ\\text{C}$ তাপমাত্রায় বায়ুতে শব্দের বেগ $330\\ \\text{m s}^{-1}$]",
-    "has_image": false,
-    "image_description": "",
-    "image_url": ""
-   },
-   "sub_questions": [
-    {
-     "label": "ক",
-     "type": "জ্ঞানমূলক",
-     "chapter_no": 7,
-     "chapter_name": "তরঙ্গ ও শব্দ",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "তরঙ্গের বিস্তার কাকে বলে?",
-     "marks": 1,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "খ",
-     "type": "অনুধাবন",
-     "chapter_no": 7,
-     "chapter_name": "তরঙ্গ ও শব্দ",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "বাদুর কর্তৃক সৃষ্ট শব্দ বাদুর শুনলেও মানুষ শুনতে পায় না– ব্যাখ্যা কর।",
-     "marks": 2,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "গ",
-     "type": "প্রয়োগ",
-     "chapter_no": 7,
-     "chapter_name": "তরঙ্গ ও শব্দ",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "বায়ুর তাপমাত্রা কত ছিল?",
-     "marks": 3,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "ঘ",
-     "type": "উচ্চতর দক্ষতা",
-     "chapter_no": 7,
-     "chapter_name": "তরঙ্গ ও শব্দ",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "উভয়ক্ষেত্রে সুরশলাকাটি একই ছিল কিনা– গাণিতিকভাবে ব্যাখ্যা কর।",
-     "marks": 4,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    }
-   ]
-  },
-  {
-   "question_no": 7,
-   "stem": {
-    "text": "$120\\ \\text{cm}$ ব্যাসবিশিষ্ট একটি দর্পণের সামনে দৃশ্যমান একটি লক্ষ্যবস্তুকে স্থাপন করলে $3$ গুণ আকারের বিম্ব পাওয়া যায় যা অদৃশ্যমান।",
-    "has_image": false,
-    "image_description": "",
-    "image_url": ""
-   },
-   "sub_questions": [
-    {
-     "label": "ক",
-     "type": "জ্ঞানমূলক",
-     "chapter_no": 8,
-     "chapter_name": "আলোর প্রতিফলন",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "আলোর প্রতিফলনের ১ম সূত্রটি বিবৃত কর।",
-     "marks": 1,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "খ",
-     "type": "অনুধাবন",
-     "chapter_no": 8,
-     "chapter_name": "আলোর প্রতিফলন",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "ড্রেসিং টেবিলে সমতল দর্পণ ব্যবহার করা হয় কেন?",
-     "marks": 2,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "গ",
-     "type": "প্রয়োগ",
-     "chapter_no": 8,
-     "chapter_name": "আলোর প্রতিফলন",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "লক্ষ্যবস্তুর দূরত্ব নির্ণয় কর।",
-     "marks": 3,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "ঘ",
-     "type": "উচ্চতর দক্ষতা",
-     "chapter_no": 8,
-     "chapter_name": "আলোর প্রতিফলন",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "উক্ত তথ্যের আলোকে রশ্মিচিত্র অঙ্কনের মাধ্যমে বিম্বের প্রকৃতি ব্যাখ্যা কর।",
-     "marks": 4,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    }
-   ]
-  },
-  {
-   "question_no": 8,
-   "stem": {
-    "text": "",
-    "has_image": true,
-    "image_description": "A–E বর্তনী: A–B অংশে 1 Ω, B–C অংশে সমান্তরালে দুটি 6 Ω, C–D অংশে 2 Ω, D–E অংশে সমান্তরালে দুটি 8 Ω রোধ এবং 220 V ব্যাটারি",
-    "image_url": "images/cq_SB23_fig02.png"
-   },
-   "sub_questions": [
-    {
-     "label": "ক",
-     "type": "জ্ঞানমূলক",
-     "chapter_no": 11,
-     "chapter_name": "চল তড়িৎ",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "পরিবাহকত্ব কাকে বলে?",
-     "marks": 1,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "খ",
-     "type": "অনুধাবন",
-     "chapter_no": 11,
-     "chapter_name": "চল তড়িৎ",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "একটি পরিবাহী তারকে টেনে লম্বা করলে তড়িৎ প্রবাহের উপর প্রভাব পড়বে কেন?",
-     "marks": 2,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "গ",
-     "type": "প্রয়োগ",
-     "chapter_no": 11,
-     "chapter_name": "চল তড়িৎ",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "বর্তনীটির তুল্যরোধ নির্ণয় কর।",
-     "marks": 3,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "ঘ",
-     "type": "উচ্চতর দক্ষতা",
-     "chapter_no": 11,
-     "chapter_name": "চল তড়িৎ",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "C বিন্দুতে $1.9\\ \\text{kW}$ এর একটি তড়িৎ মোটর সংযোগ দিলে মোটরটি কার্যকর হবে কিনা– গাণিতিকভাবে মতামত দাও।",
-     "marks": 4,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    }
-   ]
-  }
- ]
+  ]
 }

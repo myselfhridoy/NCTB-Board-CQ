@@ -1,0 +1,908 @@
+{
+  "metadata": {
+    "subject": "পদার্থবিজ্ঞান",
+    "paper": "",
+    "source": "দিনাজপুর বোর্ড",
+    "year": "২০২২",
+    "exam_type": "বোর্ড বহুনির্বাচনি",
+    "total_marks": 15,
+    "time": "২০ মিনিট"
+  },
+  "questions": [
+    {
+      "question_no": 1,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "মানবদেহের ঘনত্ব কত?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$0.25\\ gm/cc$",
+        "খ": "$0.45\\ gm/cc$",
+        "গ": "$0.99\\ gm/cc$",
+        "ঘ": "$2.60\\ gm/cc$"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 5,
+      "chapter_name": "পদার্থের অবস্থা ও চাপ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 2,
+      "mcq_type": "Multiple Completion MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "নিউক্লিয়ার রি-অ্যাক্টরে—",
+      "multi_statements": [
+        "i. কন্ট্রোল রড থাকে",
+        "ii. বিপুল পরিমাণ তাপ শক্তি নির্গত হয়",
+        "iii. জ্বালানি হিসেবে ইউরেনিয়াম ব্যবহৃত হয়"
+      ],
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 13,
+      "chapter_name": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 3,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "শব্দের তীব্রতার একক কোনটি?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$s^{-1}$",
+        "খ": "$Hz$",
+        "গ": "$m\\ s^{-1}$",
+        "ঘ": "$Wm^{-2}$"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 7,
+      "chapter_name": "তরঙ্গ ও শব্দ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 4,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "নিচের চিত্র হতে ৪ ও ৫নং প্রশ্নের উত্তর দাও :",
+        "has_image": true,
+        "image_description": "4 Ω ও 4 Ω রোধ সমান্তরালে এবং 20 V ব্যাটারিসহ বর্তনী",
+        "image_url": "images/mcq_DinB22_fig01.png"
+      },
+      "question_text": "বর্তনীর তুল্যরোধ কত?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$1\\ \\Omega$",
+        "খ": "$2\\ \\Omega$",
+        "গ": "$4\\ \\Omega$",
+        "ঘ": "$8\\ \\Omega$"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 11,
+      "chapter_name": "চল তড়িৎ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 5,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "নিচের চিত্র হতে ৪ ও ৫নং প্রশ্নের উত্তর দাও :",
+        "has_image": true,
+        "image_description": "4 Ω ও 4 Ω রোধ সমান্তরালে এবং 20 V ব্যাটারিসহ বর্তনী",
+        "image_url": "images/mcq_DinB22_fig01.png"
+      },
+      "question_text": "বর্তনীর প্রবাহমাত্রা কত?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$0.4$ অ্যাম্পিয়ার",
+        "খ": "$2.5$ অ্যাম্পিয়ার",
+        "গ": "$5$ অ্যাম্পিয়ার",
+        "ঘ": "$10$ অ্যাম্পিয়ার"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 11,
+      "chapter_name": "চল তড়িৎ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 6,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "তামার ইয়াং মডুলাস কত?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$50\\ \\text{G-Pa}$",
+        "খ": "$69\\ \\text{G-Pa}$",
+        "গ": "$117\\ \\text{G-Pa}$",
+        "ঘ": "$200\\ \\text{G-Pa}$"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 5,
+      "chapter_name": "পদার্থের অবস্থা ও চাপ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 7,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "নিচের কোনটি মৌলিক রাশি?",
+      "multi_statements": [],
+      "options": {
+        "ক": "তাপ",
+        "খ": "শক্তি",
+        "গ": "তাপমাত্রা",
+        "ঘ": "পরিবাহিতা"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 1,
+      "chapter_name": "ভৌত রাশি ও পরিমাপ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 8,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "ফটোগ্রাফিক প্লেটের উপর আলোক ক্রিয়ার ফলে আলোক শক্তি কোন শক্তিতে রূপান্তরিত হয়?",
+      "multi_statements": [],
+      "options": {
+        "ক": "তড়িৎ শক্তি",
+        "খ": "শব্দ শক্তি",
+        "গ": "যান্ত্রিক শক্তি",
+        "ঘ": "রাসায়নিক শক্তি"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 4,
+      "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 9,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "মৌলিক বলগুলোর মধ্যে সব থেকে দুর্বল বল কোনটি?",
+      "multi_statements": [],
+      "options": {
+        "ক": "মহাকর্ষ বল",
+        "খ": "তড়িৎ চৌম্বক বল",
+        "গ": "দুর্বল নিউক্লীয় বল",
+        "ঘ": "সবল নিউক্লীয় বল"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 3,
+      "chapter_name": "বল",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 10,
+      "mcq_type": "Multiple Completion MCQ",
+      "shared_stem": {
+        "text": "নিচের চিত্র হতে ১০ ও ১১নং প্রশ্নের উত্তর দাও :",
+        "has_image": true,
+        "image_description": "অবতল দর্পণ MM', বস্তু O প্রধান ফোকাস F-এ এবং বক্রতার কেন্দ্র C চিহ্নিত",
+        "image_url": "images/mcq_DinB22_fig02.png"
+      },
+      "question_text": "‘O’ এর প্রতিবিম্ব হবে—",
+      "multi_statements": [
+        "i. অসীমে",
+        "ii. C ও F এর মাঝে",
+        "iii. অত্যন্ত বিবর্ধিত"
+      ],
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 8,
+      "chapter_name": "আলোর প্রতিফলন",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 11,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "নিচের চিত্র হতে ১০ ও ১১নং প্রশ্নের উত্তর দাও :",
+        "has_image": true,
+        "image_description": "অবতল দর্পণ MM', বস্তু O প্রধান ফোকাস F-এ এবং বক্রতার কেন্দ্র C চিহ্নিত",
+        "image_url": "images/mcq_DinB22_fig02.png"
+      },
+      "question_text": "লক্ষ্যবস্তু C ও F এর মাঝে অবস্থান করলে, বিম্ব হবে—",
+      "multi_statements": [],
+      "options": {
+        "ক": "বাস্তব, সোজা ও বিবর্ধিত",
+        "খ": "বাস্তব, সোজা ও খর্বিত",
+        "গ": "বাস্তব, উল্টো ও বিবর্ধিত",
+        "ঘ": "অবাস্তব, সোজা ও খর্বিত"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 8,
+      "chapter_name": "আলোর প্রতিফলন",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 12,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "নবায়নযোগ্য শক্তির উৎস কোনটি?",
+      "multi_statements": [],
+      "options": {
+        "ক": "গ্যাস",
+        "খ": "কয়লা",
+        "গ": "নিউক্লিয়ার",
+        "ঘ": "জিওথার্মাল"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 4,
+      "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 13,
+      "mcq_type": "Multiple Completion MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "বিকর্ষণধর্মী বল হচ্ছে—",
+      "multi_statements": [
+        "i. মহাকর্ষীয় বল",
+        "ii. চৌম্বক বল",
+        "iii. তড়িৎ বল"
+      ],
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 3,
+      "chapter_name": "বল",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 14,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "পড়ন্ত বস্তুর দ্বিতীয় সূত্র কোনটি?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$v \\propto t$",
+        "খ": "$v \\propto g$",
+        "গ": "$h \\propto t$",
+        "ঘ": "$h \\propto t^2$"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 2,
+      "chapter_name": "গতি",
+      "topic_code": "T-07",
+      "topic_name": "মুক্ত পতন ও খাড়া নিক্ষেপ",
+      "type_no": null,
+      "type_name": "",
+      "note": "ছাপানো উত্তর ক; পড়ন্ত বস্তুর দ্বিতীয় সূত্র h ∝ t² (ঘ) — ছাপানো key ভুল মনে হয়, এখানে ছাপানো key-ই রাখা হলো",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 15,
+      "mcq_type": "Multiple Completion MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "পেরেকের অগ্রভাগ সূঁচালো হয়—",
+      "multi_statements": [
+        "i. চাপ বাড়ানোর জন্য",
+        "ii. বল বাড়ানোর জন্য",
+        "iii. যান্ত্রিক সুবিধা বেশি পাওয়ার জন্য"
+      ],
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 5,
+      "chapter_name": "পদার্থের অবস্থা ও চাপ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 16,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "একটি পরিবাহী তারের দৈর্ঘ্য $2\\ \\text{m}$, প্রস্থচ্ছেদের ক্ষেত্রফল $6 \\times 10^{-8}\\ \\text{m}^2$ এবং রোধকত্ব $1.68 \\times 10^{-8}\\ \\Omega\\text{-m}$ হলে তারের রোধ কত ওহম?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$0.056\\ \\Omega$",
+        "খ": "$0.56\\ \\Omega$",
+        "গ": "$1.78\\ \\Omega$",
+        "ঘ": "$3.57\\ \\Omega$"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 11,
+      "chapter_name": "চল তড়িৎ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 17,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "কোনটির আপেক্ষিক রোধ কম?",
+      "multi_statements": [],
+      "options": {
+        "ক": "তামা",
+        "খ": "গ্রাফাইট",
+        "গ": "রূপা",
+        "ঘ": "সোনা"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 11,
+      "chapter_name": "চল তড়িৎ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 18,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": true,
+        "image_description": "A থেকে B পর্যন্ত তিনটি পূর্ণ তরঙ্গের চিত্র",
+        "image_url": "images/mcq_DinB22_fig03.png"
+      },
+      "question_text": "চিত্রে প্রদর্শিত দূরত্ব অতিক্রম করতে তরঙ্গের $6$ সেকেন্ড সময় লাগে। তরঙ্গটির কম্পাঙ্ক কত?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$0.166\\ Hz$",
+        "খ": "$0.5\\ Hz$",
+        "গ": "$1\\ Hz$",
+        "ঘ": "$2\\ Hz$"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 7,
+      "chapter_name": "তরঙ্গ ও শব্দ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 19,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "নিচের কোনটি ভেক্টর রাশি?",
+      "multi_statements": [],
+      "options": {
+        "ক": "সরণ",
+        "খ": "দূরত্ব",
+        "গ": "সময়",
+        "ঘ": "দ্রুতি"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 2,
+      "chapter_name": "গতি",
+      "topic_code": "T-01",
+      "topic_name": "স্থিতি, গতি ও গতির প্রকার",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 20,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "ত্বরণের মাত্রা কোনটি?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$LT^{-1}$",
+        "খ": "$LT^{-2}$",
+        "গ": "$L^2T^{-1}$",
+        "ঘ": "$L^2T^{-2}$"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 1,
+      "chapter_name": "ভৌত রাশি ও পরিমাপ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 21,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "একটি মার্বেল গ্লিসারিনের মধ্য দিয়ে গেলে কোন বল অনুভব করে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "স্থিতি ঘর্ষণ",
+        "খ": "গতি ঘর্ষণ",
+        "গ": "আবর্ত ঘর্ষণ",
+        "ঘ": "প্রবাহী ঘর্ষণ"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 3,
+      "chapter_name": "বল",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 22,
+      "mcq_type": "Multiple Completion MCQ",
+      "shared_stem": {
+        "text": "নিচের চিত্র হতে ২২ ও ২৩নং প্রশ্নের উত্তর দাও :",
+        "has_image": true,
+        "image_description": "পিস্টন 1 (d1 = 1 cm, বল F1) ও পিস্টন 2 (d2 = 2 cm, বল F2) সহ হাইড্রোলিক প্রেস C1-C2",
+        "image_url": "images/mcq_DinB22_fig04.png"
+      },
+      "question_text": "$1$নং পিস্টনে $15\\ \\text{Pa}$ চাপ প্রয়োগ করা হলে—",
+      "multi_statements": [
+        "i. $2$ নং পিস্টনে $30\\ \\text{Pa}$ চাপ দেবে",
+        "ii. চাপ সর্বত্র ক্রিয়া করবে",
+        "iii. পাত্রের গায়ে $15\\ \\text{Pa}$ চাপ দেবে"
+      ],
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 5,
+      "chapter_name": "পদার্থের অবস্থা ও চাপ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 23,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "নিচের চিত্র হতে ২২ ও ২৩নং প্রশ্নের উত্তর দাও :",
+        "has_image": true,
+        "image_description": "পিস্টন 1 (d1 = 1 cm, বল F1) ও পিস্টন 2 (d2 = 2 cm, বল F2) সহ হাইড্রোলিক প্রেস C1-C2",
+        "image_url": "images/mcq_DinB22_fig04.png"
+      },
+      "question_text": "$2$ নং পিস্টনে বলের মান কত?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$F_1$",
+        "খ": "$\\frac{F_1}{2}$",
+        "গ": "$2F_1$",
+        "ঘ": "$4F_1$"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 5,
+      "chapter_name": "পদার্থের অবস্থা ও চাপ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 24,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "নিখুঁত ও নিরাপদ গাড়ি চালানোর জন্য কোনটি সর্বাপেক্ষা প্রয়োজনীয়?",
+      "multi_statements": [],
+      "options": {
+        "ক": "গাড়ির কাচ পরিষ্কার করা",
+        "খ": "জ্বালানি হিসেবে পেট্রোল ব্যবহার করা",
+        "গ": "দর্পণগুলো ঠিকমত উপযোজন করা",
+        "ঘ": "সবসময় বাতি জ্বালিয়ে রাখা"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 14,
+      "chapter_name": "জীবন বাঁচাতে পদার্থবিজ্ঞান",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 25,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "নিউক্লিয়ার রি-অ্যাক্টরে জ্বালানি হিসেবে নিচের কোনটি ব্যবহার করা হয়?",
+      "multi_statements": [],
+      "options": {
+        "ক": "নিউট্রন",
+        "খ": "ক্রিপটন",
+        "গ": "বেরিয়াম",
+        "ঘ": "ইউরেনিয়াম"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 13,
+      "chapter_name": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    }
+  ]
+}

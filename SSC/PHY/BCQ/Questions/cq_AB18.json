@@ -1,0 +1,740 @@
+{
+  "metadata": {
+    "subject": "পদার্থবিজ্ঞান",
+    "paper": "",
+    "source": "সকল বোর্ড",
+    "year": "২০১৮",
+    "exam_type": "বোর্ড",
+    "question_type": "সৃজনশীল"
+  },
+  "questions": [
+    {
+      "question_no": 1,
+      "stem": {
+        "text": "একটি গাড়ি স্থিরাবস্থান হতে যাত্রা শুরু করে $6\\ \\text{sec}$ সময় পর্যন্ত $2\\ m\\ s^{-2}$ সুষম ত্বরণে চলার পর $1\\ \\text{min}$ সমদ্রুতিতে চলে।",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 2,
+          "chapter_name": "গতি",
+          "topic_code": "T-04",
+          "topic_name": "ত্বরণ ও মন্দন",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "মন্দন কী?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 1,
+          "chapter_name": "ভৌত রাশি ও পরিমাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "দেখাও যে, বল একটি লব্ধ রাশি।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 2,
+          "chapter_name": "গতি",
+          "topic_code": "T-05",
+          "topic_name": "গতির সমীকরণ",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "সুষম ত্বরণে অতিক্রান্ত দূরত্ব নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 2,
+          "chapter_name": "গতি",
+          "topic_code": "T-05",
+          "topic_name": "গতির সমীকরণ",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "যদি উদ্দীপকের সম্পূর্ণ দূরত্ব $2\\ m\\ s^{-2}$ সুষম ত্বরণে অতিক্রম করত তবে মোট কত সময় লাগত?",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 2,
+      "stem": {
+        "text": "$250\\ \\text{g}$ ভরের একটি বস্তুকে $49\\ m\\ s^{-1}$ বেগে খাড়া উপরের দিকে নিক্ষেপ করা হলো।",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 4,
+          "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "কর্মদক্ষতা কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 4,
+          "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "ভূ তাপীয় শক্তিকে কিভাবে ব্যবহারযোগ্য করা যায়? ব্যাখ্যা কর।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 2,
+          "chapter_name": "গতি",
+          "topic_code": "T-07",
+          "topic_name": "মুক্ত পতন ও খাড়া নিক্ষেপ",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "সর্বোচ্চ উচ্চতায় উঠতে বস্তুটির কত সময় লাগবে?",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 4,
+          "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "দেখাও যে, নিক্ষেপের শুরুতে বস্তুটির মোট শক্তি, সর্বোচ্চ উচ্চতায় মোট শক্তির সমান।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 3,
+      "stem": {
+        "text": "",
+        "has_image": true,
+        "image_description": "ট্রান্সফর্মারের চিত্র: মুখ্য কুণ্ডলীতে $E_p = 220\\ \\text{V}$, $I_p = 5\\ \\text{A}$, পাকসংখ্যা $n_p = 550$; গৌণ কুণ্ডলীর পাকসংখ্যা $n_s = 125$",
+        "image_url": "images/cq_AB18_fig01.png"
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 12,
+          "chapter_name": "তড়িতের চৌম্বক ক্রিয়া",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "তড়িৎ চৌম্বক আবেশ কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 13,
+          "chapter_name": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "p-n জাংশন রেকটিফায়ার হিসেবে কাজ করে— ব্যাখ্যা কর।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 12,
+          "chapter_name": "তড়িতের চৌম্বক ক্রিয়া",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "গৌণ কুণ্ডলীর ভোল্টেজ নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 12,
+          "chapter_name": "তড়িতের চৌম্বক ক্রিয়া",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "উদ্দীপকের আলোকে গাণিতিক পদ্ধতিতে দেখাও যে, মুখ্য কুণ্ডলীতে প্রদত্ত মোট ক্ষমতা গৌণ কুণ্ডলীতে প্রদত্ত মোট ক্ষমতার সমান।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 4,
+      "stem": {
+        "text": "রনি ও জনি দুই বন্ধু একদিন একটি পাহাড়ের সামনে দাঁড়িয়েছিল। জনি তার হাতে থাকা বন্দুক হতে উপরের দিকে গুলি ছুঁড়লো। জনি উক্ত শব্দের প্রতিধ্বনি না শুনলেও $1\\ \\text{m}$ পেছনে থাকা রনি $0.1005\\ \\text{sec}$ পর প্রতিধ্বনি শুনেছিল। ঐ দিন বাতাসের তাপমাত্রা ছিল $25\\ ^\\circ\\text{C}$।",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 7,
+          "chapter_name": "তরঙ্গ ও শব্দ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "বিস্তার কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 7,
+          "chapter_name": "তরঙ্গ ও শব্দ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "শীতকাল অপেক্ষা বর্ষাকালে শব্দ দ্রুত শুনা যায় কেন?",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 7,
+          "chapter_name": "তরঙ্গ ও শব্দ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "রনি ও পাহাড়ের মধ্যবর্তী দূরত্ব কত?",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 7,
+          "chapter_name": "তরঙ্গ ও শব্দ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "ঐ সময় তাপমাত্রা ন্যূনতম কত হলে জনি প্রতিধ্বনি শুনতে পেত? গাণিতিকভাবে বিশ্লেষণ কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 5,
+      "stem": {
+        "text": "চিত্রে লক্ষ্যবস্তুর দূরত্ব $10\\ \\text{cm}$",
+        "has_image": true,
+        "image_description": "অবতল দর্পণের চিত্র: দর্পণের মেরু P, প্রধান অক্ষের উপর মুখ্য ফোকাস F ও বক্রতার কেন্দ্র C; F ও C-এর মাঝে খাড়া তীরচিহ্নিত লক্ষ্যবস্তু; মেরু P থেকে বক্রতার কেন্দ্র C পর্যন্ত দূরত্ব $14\\ \\text{cm}$ তীরচিহ্নে দেওয়া; চিত্রের নিচে লেখা লক্ষ্যবস্তুর দূরত্ব $10\\ \\text{cm}$",
+        "image_url": "images/cq_AB18_fig02.png"
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 9,
+          "chapter_name": "আলোর প্রতিসরণ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "অপটিক্যাল ফাইবার কী?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 9,
+          "chapter_name": "আলোর প্রতিসরণ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "কোনো লেন্সের ক্ষমতা $3\\ \\text{D}$ বলতে কী বুঝায়?",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 8,
+          "chapter_name": "আলোর প্রতিফলন",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "বিম্বের দূরত্ব নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 8,
+          "chapter_name": "আলোর প্রতিফলন",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "যদি লক্ষ্যবস্তুটিকে দর্পণের সামনে $5\\ \\text{cm}$ দূরে রাখা হয় তবে সৃষ্ট বিম্বের আকৃতি-প্রকৃতি ও অবস্থান রশ্মি চিত্র এঁকে বিশ্লেষণ কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 6,
+      "stem": {
+        "text": "$200\\ \\text{g}$ ভরের একটি আয়তাকার বস্তুর ক্ষেত্রফল ও উচ্চতা যথাক্রমে $24\\ \\text{cm}^2$ ও $3\\ \\text{cm}$। কেরোসিনে বস্তুর ওজন $1.4\\ \\text{N}$। উল্লেখ্য যে, কেরোসিনের ঘনত্ব $800\\ kg\\ m^{-3}$।",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 5,
+          "chapter_name": "পদার্থের অবস্থা ও চাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "প্লবতা কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 5,
+          "chapter_name": "পদার্থের অবস্থা ও চাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "নদীর পানি অপেক্ষা সাগরের পানিতে সাঁতার কাটা সহজতর কেন?",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 5,
+          "chapter_name": "পদার্থের অবস্থা ও চাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "বস্তুটির উপাদানের ঘনত্ব কত?",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 5,
+          "chapter_name": "পদার্থের অবস্থা ও চাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "প্রদত্ত উপাত্ত আর্কিমিডিসের নীতি মেনে চলে কি-না গাণিতিকভাবে বিশ্লেষণ কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 7,
+      "stem": {
+        "text": "$200\\ ^\\circ\\text{C}$ তাপমাত্রার জ্বলন্ত একটি চুলার পাশে $15\\ ^\\circ\\text{C}$ তাপমাত্রার একটি $3\\ \\text{kg}$ ভরের কঠিন বস্তু রাখা হলো। ফলে নির্দিষ্ট সময় পর এর তাপমাত্রা হলো $86\\ ^\\circ\\text{F}$। বস্তুটির উপাদানের আপেক্ষিক তাপ $361\\ J\\ kg^{-1}\\ K^{-1}$, বরফ গলনের সুপ্ততাপ $336000\\ J\\ kg^{-1}$।",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 6,
+          "chapter_name": "বস্তুর উপর তাপের প্রভাব",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "আপেক্ষিক তাপ কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 6,
+          "chapter_name": "বস্তুর উপর তাপের প্রভাব",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "ইস্পাতের দৈর্ঘ্য প্রসারণ সহগ $11 \\times 10^{-6}\\ K^{-1}$ বলতে কী বুঝায়?",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 6,
+          "chapter_name": "বস্তুর উপর তাপের প্রভাব",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "বস্তুটির তাপমাত্রা $86\\ ^\\circ\\text{F}$ এ পৌঁছাতে কী পরিমাণ তাপ শোষণ করতে হয়েছে?",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 6,
+          "chapter_name": "বস্তুর উপর তাপের প্রভাব",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "উল্লিখিত নির্দিষ্ট সময় পর বস্তুটিকে $500\\ \\text{g}$ গলিত বরফের ঠাণ্ডা পানিতে ছেড়ে দিলে মিশ্রণের সর্বোচ্চ তাপমাত্রা কত হবে? গাণিতিকভাবে বিশ্লেষণ কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 8,
+      "stem": {
+        "text": "",
+        "has_image": true,
+        "image_description": "দুটি বর্তনী: Fig-1-এ $12\\ \\text{V}$ ব্যাটারির সাথে সমান্তরালে দুটি শাখা— উপরের শাখায় শ্রেণিতে $2\\ \\Omega$ ও $6\\ \\Omega$, নিচের শাখায় শ্রেণিতে $5\\ \\Omega$ ও $3\\ \\Omega$; মূল বর্তনীতে তড়িৎ প্রবাহ I তীরচিহ্নিত। Fig-2-তে $12\\ \\text{V}$ ব্যাটারির ($+$ ও $-$ চিহ্নিত) সাথে শ্রেণিতে $1\\ \\Omega$ রোধ এবং সমান্তরালে যুক্ত $R\\ \\Omega$ ও $2\\ \\Omega$ রোধ",
+        "image_url": "images/cq_AB18_fig03.png"
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 10,
+          "chapter_name": "স্থির তড়িৎ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "তড়িৎ আবেশ কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 10,
+          "chapter_name": "স্থির তড়িৎ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "পৃথিবীর বিভবকে শূন্য ধরা হয় কেন?",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 11,
+          "chapter_name": "চল তড়িৎ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "Fig-1 হতে তড়িৎ প্রবাহ নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 11,
+          "chapter_name": "চল তড়িৎ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "Fig-2 তে R এর মান কত হলে তড়িৎ প্রবাহ Fig-1 এর তড়িৎ প্রবাহের দ্বিগুণ হবে?",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    }
+  ]
+}

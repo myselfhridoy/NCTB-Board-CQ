@@ -1,0 +1,904 @@
+{
+  "metadata": {
+    "subject": "পদার্থবিজ্ঞান",
+    "paper": "",
+    "source": "ঢাকা বোর্ড",
+    "year": "২০২৩",
+    "exam_type": "বোর্ড বহুনির্বাচনি",
+    "total_marks": 25,
+    "time": "২৫ মিনিট"
+  },
+  "questions": [
+    {
+      "question_no": 1,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "কে প্রথম কার্যকারণ এবং যুক্তি ছাড়া শুধু ধর্ম অতীন্দ্রিয় এবং পৌরাণিক কাহিনীভিত্তিক ব্যাখ্যা গ্রহণ করতে অস্বীকার করেছিলেন?",
+      "multi_statements": [],
+      "options": {
+        "ক": "থেলিস",
+        "খ": "পিথাগোরাস",
+        "গ": "ডেমোক্রিটাস",
+        "ঘ": "আরিস্তারকাস"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 1,
+      "chapter_name": "ভৌত রাশি ও পরিমাপ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 2,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "প্রোটনের ব্যাসার্ধ কত?",
+      "multi_statements": [],
+      "options": {
+        "ক": "7 × 10⁻⁷ m",
+        "খ": "5 × 10⁻¹¹ m",
+        "গ": "1 × 10⁻¹⁵ m",
+        "ঘ": "9 × 10⁻³¹ m"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 13,
+      "chapter_name": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 3,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "বেগের মাত্রা কোনটি?",
+      "multi_statements": [],
+      "options": {
+        "ক": "LT⁻²",
+        "খ": "L⁻²T",
+        "গ": "L⁻¹T",
+        "ঘ": "LT⁻¹"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 1,
+      "chapter_name": "ভৌত রাশি ও পরিমাপ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 4,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "সূর্য থেকে আলো ও তাপ তৈরি হয় কোন বল দিয়ে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "মহাকর্ষ বল",
+        "খ": "বিদ্যুৎ চৌম্বকীয় বল",
+        "গ": "দুর্বল নিউক্লিয় বল",
+        "ঘ": "সবল নিউক্লিয় বল"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 3,
+      "chapter_name": "বল",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 5,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "বস্তুর ভরবেগের পরিবর্তনের হার তার উপর প্রযুক্ত বলের—",
+      "multi_statements": [],
+      "options": {
+        "ক": "ব্যস্তানুপাতিক",
+        "খ": "বর্গের সমানুপাতিক",
+        "গ": "সমানুপাতিক",
+        "ঘ": "বর্গের ব্যস্তানুপাতিক"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 3,
+      "chapter_name": "বল",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 6,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "প্রকৃতিতে ইউরেনিয়ামের পরিমাণ কত?",
+      "multi_statements": [],
+      "options": {
+        "ক": "0.07%",
+        "খ": "0.7%",
+        "গ": "7%",
+        "ঘ": "7.7%"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 13,
+      "chapter_name": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 7,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "লোহার ঘনত্ব কত?",
+      "multi_statements": [],
+      "options": {
+        "ক": "7.80 mg/cc",
+        "খ": "2.60 mg/cc",
+        "গ": "1.00 mg/cc",
+        "ঘ": "0.25 mg/cc"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 5,
+      "chapter_name": "পদার্থের অবস্থা ও চাপ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "ছাপানো একক mg/cc; প্রকৃত মান 7.80 g/cc — এককে সম্ভাব্য ছাপার ভুল",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 8,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "শব্দের তীব্রতার একক হচ্ছে—",
+      "multi_statements": [],
+      "options": {
+        "ক": "Hz",
+        "খ": "dB",
+        "গ": "Wm⁻²",
+        "ঘ": "W-Hz"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 7,
+      "chapter_name": "তরঙ্গ ও শব্দ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 9,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "তরঙ্গদৈর্ঘ্য যদি দৃশ্যমান আলোর সবচেয়ে বড় তরঙ্গদৈর্ঘ্য থেকেও বড় হয়, সেটাকে আমরা কী বলি?",
+      "multi_statements": [],
+      "options": {
+        "ক": "আলট্রাভায়োলেট",
+        "খ": "এক্স-রে",
+        "গ": "গামা-রে",
+        "ঘ": "ইনফ্রারেড"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 7,
+      "chapter_name": "তরঙ্গ ও শব্দ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 10,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "কোনো পরিবাহীর মধ্য দিয়ে t সময়ে যদি Q চার্জ প্রবাহিত হয় তবে তড়িৎ প্রবাহ হবে—",
+      "multi_statements": [],
+      "options": {
+        "ক": "I = Q/t",
+        "খ": "I = t/Q",
+        "গ": "I = Qt",
+        "ঘ": "I = Q²t"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 11,
+      "chapter_name": "চল তড়িৎ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 11,
+      "mcq_type": "বহুপদী",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "1 গিগাবাইট হলো—",
+      "multi_statements": [
+        "1 মেগাবাইট এর 1000 গুণ বড়",
+        "1 টেরাবাইটের 1000 গুণ ছোট",
+        "1 কিলোবাইট এর 10⁹ গুণ বড়"
+      ],
+      "options": {
+        "ক": "iii",
+        "খ": "i ও ii",
+        "গ": "i ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 14,
+      "chapter_name": "জীবন বাঁচাতে পদার্থবিজ্ঞান",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 12,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "স্থির অবস্থান হতে সুষম ত্বরণে চলমান কোনো বস্তুর বেগ—",
+      "multi_statements": [],
+      "options": {
+        "ক": "সময়ের বর্গমূলের সমানুপাতিক",
+        "খ": "সরণের বর্গমূলের সমানুপাতিক",
+        "গ": "সময়ের বর্গের সমানুপাতিক",
+        "ঘ": "সরণের বর্গের সমানুপাতিক"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 2,
+      "chapter_name": "গতি",
+      "topic_code": "T-04",
+      "topic_name": "ত্বরণ ও মন্দন",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 13,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "একটি ঢালু তলের উপর দিয়ে একটি ক্রিকেট বল গড়িয়ে পড়লে কোন ধরনের ঘর্ষণ সৃষ্টি হয়?",
+      "multi_statements": [],
+      "options": {
+        "ক": "স্থিতি ঘর্ষণ",
+        "খ": "গতি ঘর্ষণ",
+        "গ": "আবর্ত ঘর্ষণ",
+        "ঘ": "প্রবাহী ঘর্ষণ"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 3,
+      "chapter_name": "বল",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 14,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "‘হাতে হাত ঘষলে তাপ উৎপন্ন হয়।’ এটি শক্তির কী ধরনের রূপান্তর?",
+      "multi_statements": [],
+      "options": {
+        "ক": "রাসায়নিক শক্তি থেকে তাপ শক্তি",
+        "খ": "যান্ত্রিক শক্তি থেকে তাপ শক্তি",
+        "গ": "তাপ শক্তি থেকে যান্ত্রিক শক্তি",
+        "ঘ": "যান্ত্রিক শক্তি থেকে রাসায়নিক শক্তি"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 4,
+      "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "ছাপানো উত্তর ঘ; বৈজ্ঞানিকভাবে সঠিক খ (যান্ত্রিক শক্তি থেকে তাপ শক্তি) — ছাপানো key ভুল মনে হয়, এখানে ছাপানো key-ই রাখা হলো",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 15,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "নিচের কোন পদার্থের ইয়ং মডুলাস সবচেয়ে কম?",
+      "multi_statements": [],
+      "options": {
+        "ক": "কাঠ",
+        "খ": "কাচ",
+        "গ": "তামা",
+        "ঘ": "হীরা"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 5,
+      "chapter_name": "পদার্থের অবস্থা ও চাপ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 16,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "নিচের কোন মাধ্যমে শব্দ সবচেয়ে দ্রুত চলে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "হাইড্রোজেন",
+        "খ": "লোহা",
+        "গ": "পারদ",
+        "ঘ": "পানি"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 7,
+      "chapter_name": "তরঙ্গ ও শব্দ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 17,
+      "mcq_type": "বহুপদী",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "অবতল আয়নার—",
+      "multi_statements": [
+        "ফোকাস দূরত্ব, বক্রতার ব্যাসার্ধের অর্ধেক।",
+        "ফোকাস দূরত্ব অসীম হলে, সেটি সমতল আয়না হবে।",
+        "মেরু ও প্রধান ফোকাসের মাঝে কোনো বস্তু রাখলে তার প্রতিবিম্ব অবাস্তব হবে।"
+      ],
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 8,
+      "chapter_name": "আলোর প্রতিফলন",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 18,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "নিচের কোন পদার্থটি সর্বাধিক বিদ্যুৎ পরিবাহী?",
+      "multi_statements": [],
+      "options": {
+        "ক": "সোনা",
+        "খ": "তামা",
+        "গ": "রূপা",
+        "ঘ": "গ্রাফাইট"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 11,
+      "chapter_name": "চল তড়িৎ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 19,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "নিচের তথ্যের আলোকে ১৯ ও ২০নং প্রশ্নের উত্তর দাও : 1000 কেজি ভরের একটি গাড়ি নিচের ছকের তথ্য অনুযায়ী চলছে।",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "গাড়ির সর্বোচ্চ গতিশক্তি কত?",
+      "multi_statements": [],
+      "options": {
+        "ক": "2 × 10⁴ J",
+        "খ": "4 × 10⁴ J",
+        "গ": "8 × 10⁵ J",
+        "ঘ": "16 × 10⁷ J"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 4,
+      "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 20,
+      "mcq_type": "বহুপদী",
+      "shared_stem": {
+        "text": "নিচের তথ্যের আলোকে ১৯ ও ২০নং প্রশ্নের উত্তর দাও : 1000 কেজি ভরের একটি গাড়ি নিচের ছকের তথ্য অনুযায়ী চলছে।",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "গাড়িটি—",
+      "multi_statements": [
+        "2 m/s² ত্বরণে যাত্রা শুরু করে",
+        "থামার পূর্বে গাড়িটির মন্দন 1 m/s²",
+        "সমবেগে 1200 m পথ অতিক্রম করে"
+      ],
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 2,
+      "chapter_name": "গতি",
+      "topic_code": "T-06",
+      "topic_name": "লেখচিত্র ও ছক",
+      "type_no": 3,
+      "type_name": "ছক থেকে দূরত্ব ও n-তম সেকেন্ড",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 21,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "নিচের বর্তনীটি লক্ষ কর এবং ২১ ও ২২নং প্রশ্নের উত্তর দাও : [R1=6Ω, R2=4Ω, R3=2Ω, 6V]",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "বর্তনীতে কী পরিমাণ তড়িৎ প্রবাহিত হচ্ছে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "0.5 A",
+        "খ": "2 A",
+        "গ": "5.5 A",
+        "ঘ": "72 A"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 11,
+      "chapter_name": "চল তড়িৎ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 22,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "নিচের বর্তনীটি লক্ষ কর এবং ২১ ও ২২নং প্রশ্নের উত্তর দাও : [R1=6Ω, R2=4Ω, R3=2Ω, 6V]",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "সবকটি রোধকে সমান্তরালে সাজালে তুল্য রোধ 'Rp' কেমন হবে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "Rp < R2 কিন্তু Rp > R3",
+        "খ": "Rp < R1 কিন্তু Rp > R2",
+        "গ": "Rp < R2 এবং Rp = R3",
+        "ঘ": "Rp < R2 এবং Rp < R3"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 11,
+      "chapter_name": "চল তড়িৎ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 23,
+      "mcq_type": "বহুপদী",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "একটি উত্তল আয়নার বক্রতার ব্যাসার্ধ 6 cm। আয়নাটির 2 cm সামনে একটি লক্ষ্যবস্তু রাখলে এর প্রতিবিম্ব হবে—",
+      "multi_statements": [
+        "অবাস্তব ও সোজা",
+        "বাস্তব ও উল্টা",
+        "তিনগুণ বিবর্ধিত"
+      ],
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "correct_answer": "",
+      "chapter_no": 8,
+      "chapter_name": "আলোর প্রতিফলন",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "উত্তরমালায় * চিহ্নিত (ত্রুটিপূর্ণ/বিতর্কিত); হিসাব অনুযায়ী i ও iii নয় — f=3 cm, বিবর্ধন 3/5, প্রতিবিম্ব অবাস্তব, সোজা, খর্বিত; কোনো অপশন পুরোপুরি সঠিক নয়",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 24,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "একটি শব্দতরঙ্গ বাতাসে 5 s এ 1750 m পথ অতিক্রম করে। তরঙ্গটির তরঙ্গদৈর্ঘ্য 0.5 m হলে কম্পাঙ্ক কত?",
+      "multi_statements": [],
+      "options": {
+        "ক": "0.00143 Hz",
+        "খ": "175 Hz",
+        "গ": "700 Hz",
+        "ঘ": "3500 Hz"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 7,
+      "chapter_name": "তরঙ্গ ও শব্দ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 25,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "1 cc কেরোসিনের ভর 0.8 g। কেরোসিনের 50 cm গভীরে চাপ কত?",
+      "multi_statements": [],
+      "options": {
+        "ক": "392000 Nm⁻²",
+        "খ": "3920 Nm⁻²",
+        "গ": "392 Nm⁻²",
+        "ঘ": "3.92 Nm⁻²"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 5,
+      "chapter_name": "পদার্থের অবস্থা ও চাপ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    }
+  ]
+}

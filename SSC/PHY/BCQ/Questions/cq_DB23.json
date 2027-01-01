@@ -1,0 +1,843 @@
+{
+  "metadata": {
+    "subject": "পদার্থবিজ্ঞান",
+    "paper": "",
+    "source": "ঢাকা বোর্ড",
+    "year": "২০২৩",
+    "exam_type": "বোর্ড",
+    "question_type": "সৃজনশীল"
+  },
+  "questions": [
+    {
+      "question_no": 1,
+      "stem": {
+        "text": "দৃশ্যকল্প-১ : একটি ক্ষুদ্র দৈর্ঘ্য পরিমাপক যন্ত্রের প্রধান স্কেলের ক্ষুদ্রতম 1 ভাগের মান 1 mm। যন্ত্রটির ভার্নিয়ার স্কেলের 20 ভাগের দৈর্ঘ্য প্রধান স্কেলের 19 ভাগের দৈর্ঘ্যের সমান। যন্ত্রটি দ্বারা পরিমাপে একটি দণ্ড B এর দৈর্ঘ্য 8.73 cm ও প্রধান স্কেল পাঠ 8.7 cm পাওয়া গেল। দৃশ্যকল্প-২ : একটি ঘনক আকৃতির বস্তু P এর এক বাহুর পরিমাপকৃত দৈর্ঘ্য 5.5 cm যাতে আপেক্ষিক ত্রুটি 7%।",
+        "has_image": false,
+        "image_description": "",
+        "image_url": "",
+        "tables": [],
+        "graph_data": []
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 1,
+          "chapter_name": "ভৌত রাশি ও পরিমাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "স্ক্রুয়ের পিচ কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 1,
+          "chapter_name": "ভৌত রাশি ও পরিমাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "কোনো রাশির পরিমাপ প্রকাশ করতে এককের প্রয়োজন হয় কেন?",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "গাণিতিক",
+          "chapter_no": 1,
+          "chapter_name": "ভৌত রাশি ও পরিমাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "দৃশ্যকল্প-১ এ 'B' দৈর্ঘ্য পরিমাপের প্রাপ্ত ভার্নিয়ার সমপাতন নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "গাণিতিক",
+          "chapter_no": 1,
+          "chapter_name": "ভৌত রাশি ও পরিমাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "দৃশ্যকল্প-২ এ P এর আয়তন ও এক পৃষ্ঠের ক্ষেত্রফল পরিমাপে আপেক্ষিক ত্রুটির তুলনা কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 2,
+      "stem": {
+        "text": "দৃশ্যকল্প-১ : একটি বস্তুকে ABC পথে A হতে C এ নিয়ে যাওয়া হলো। [চিত্র-১: ব্যাসার্ধ = 4 cm] দৃশ্যকল্প-২ : চিত্রে OK এবং OL যথাক্রমে P এবং Q গাড়ির বেগ-সময় লেখচিত্র নির্দেশ করে। [চিত্র-২]",
+        "has_image": true,
+        "image_description": "",
+        "image_url": "images/SSC-PHY-2023-DHAKA-CQ02-fig1.png",
+        "images": [
+          "images/SSC-PHY-2023-DHAKA-CQ02-fig1.png",
+          "images/SSC-PHY-2023-DHAKA-CQ02-fig2.png"
+        ],
+        "tables": [],
+        "graph_data": [
+          {
+            "figure": "SSC-PHY-2023-DHAKA-CQ02-fig2.png",
+            "x_axis": "সময় (s)",
+            "y_axis": "বেগ (m s⁻¹)",
+            "points": {
+              "K": [
+                6,
+                80
+              ],
+              "L": [
+                8,
+                60
+              ]
+            }
+          }
+        ]
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 3,
+          "chapter_name": "বল",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "জড়তা কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 2,
+          "chapter_name": "গতি",
+          "topic_code": "T-01",
+          "topic_name": "স্থিতি, গতি ও গতির প্রকার",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "সূর্যের চারদিকে পৃথিবীর গতি কোন ধরনের গতি? ব্যাখ্যা কর।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "গাণিতিক",
+          "chapter_no": 2,
+          "chapter_name": "গতি",
+          "topic_code": "T-02",
+          "topic_name": "দূরত্ব ও সরণ",
+          "type_no": 1,
+          "type_name": "বৃত্ত ও অর্ধবৃত্ত পথে দূরত্ব–সরণ",
+          "question_text": "দৃশ্যকল্প-১ থেকে দূরত্ব ও সরণের পার্থক্য নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "গাণিতিক",
+          "chapter_no": 2,
+          "chapter_name": "গতি",
+          "topic_code": "T-06",
+          "topic_name": "লেখচিত্র ও ছক",
+          "type_no": 6,
+          "type_name": "দুই গাড়ি ও দুই লেখের তুলনা",
+          "question_text": "দৃশ্যকল্প-২ এ একই সময়ে 'P' অপেক্ষা 'Q' অধিকতর দূরত্ব অতিক্রম করতে পারবে কী? বিশ্লেষণের মাধ্যমে মতামত দাও।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 3,
+      "stem": {
+        "text": "উদ্দীপক-১ : [চিত্র-১: A 30 m s⁻¹, B 20 m s⁻¹, সংঘর্ষ কাল, পরে vA ও vB] চিত্রের A ও B এর ভর যথাক্রমে 50 kg ও 40 kg। উদ্দীপক-২ : 200 গ্রাম ভরের একটি বস্তুর বেগ বনাম সময় লেখচিত্র নিচে দেওয়া হলো : [চিত্র-২]",
+        "has_image": true,
+        "image_description": "",
+        "image_url": "images/SSC-PHY-2023-DHAKA-CQ03-fig1.png",
+        "images": [
+          "images/SSC-PHY-2023-DHAKA-CQ03-fig1.png",
+          "images/SSC-PHY-2023-DHAKA-CQ03-fig2.png"
+        ],
+        "tables": [],
+        "graph_data": [
+          {
+            "figure": "SSC-PHY-2023-DHAKA-CQ03-fig2.png",
+            "x_axis": "সময় (sec)",
+            "y_axis": "বেগ (m s⁻¹)",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                20,
+                40
+              ],
+              [
+                40,
+                40
+              ],
+              [
+                60,
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 2,
+          "chapter_name": "গতি",
+          "topic_code": "T-07",
+          "topic_name": "মুক্ত পতন ও খাড়া নিক্ষেপ",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "পড়ন্ত বস্তুর ২য় সূত্রটি লেখ।",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 3,
+          "chapter_name": "বল",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "কোনো গতিশীল বস্তুর ভরবেগ ও গতিশক্তির মধ্যকার সম্পর্ক ব্যাখ্যা কর।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "গাণিতিক",
+          "chapter_no": 3,
+          "chapter_name": "বল",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "উদ্দীপক-১ এর আলোকে vA এর মান নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "বর্ণনামূলক",
+          "chapter_no": 3,
+          "chapter_name": "বল",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "উদ্দীপক-২ এর লেখচিত্রটিকে বলের প্রকৃতি বিবেচনায় বিশ্লেষণ কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 4,
+      "stem": {
+        "text": "উদ্দীপক : দুটি তড়িৎ মোটর সংশ্লিষ্ট তথ্য নিচের ছকে উপস্থাপন করা হলো :",
+        "has_image": false,
+        "image_description": "",
+        "image_url": "",
+        "tables": [
+          {
+            "headers": [
+              "তড়িৎ মোটর এর ক্ষমতা",
+              "সাপ্লাই ট্যাংকে উঠানো পানির ভর (kg)",
+              "ভূমি হতে ট্যাংকের উচ্চতা (m)",
+              "কার্যকর সময় (s)",
+              "অভিকর্ষজ ত্বরণ (ms⁻²)"
+            ],
+            "rows": [
+              [
+                "P(2.5 kW)",
+                2000,
+                20,
+                210,
+                9.8
+              ],
+              [
+                "Q(2.4 kW)",
+                2100,
+                15,
+                180,
+                9.8
+              ]
+            ]
+          }
+        ],
+        "graph_data": []
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 13,
+          "chapter_name": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "কন্ট্রোল রড কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 3,
+          "chapter_name": "বল",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "দীর্ঘ লাফ দেওয়ার পূর্বে কিছুদূরে দৌড়ে আসতে হয় কেন? ব্যাখ্যা কর।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "গাণিতিক",
+          "chapter_no": 4,
+          "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "উদ্দীপকের 'P' দ্বারা উঠানো পানির বিভবশক্তি নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "গাণিতিক",
+          "chapter_no": 4,
+          "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "উদ্দীপকের 'Q' অপেক্ষা 'P'-ই শ্রেয়— কর্মদক্ষতা বিবেচনায় মতামত ব্যক্ত কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 5,
+      "stem": {
+        "text": "দৃশ্যকল্প-১ : 500 গ্রাম ভরের একটি গোলকের ব্যাস 6 cm। দৃশ্যকল্প-২ : ছোট ও বড় পিস্টনের ক্ষেত্রফল যথাক্রমে 5 cm² এবং 100 cm²। বল প্রয়োগ করে ছোট পিস্টনকে 20 cm নিচে নামানো হলো। [চিত্র: F1 = 100 N, F2]",
+        "has_image": true,
+        "image_description": "",
+        "image_url": "images/SSC-PHY-2023-DHAKA-CQ05-fig1.png",
+        "images": [
+          "images/SSC-PHY-2023-DHAKA-CQ05-fig1.png"
+        ],
+        "tables": [],
+        "graph_data": []
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 5,
+          "chapter_name": "পদার্থের অবস্থা ও চাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "আর্কিমিডিসের সূত্রটি লেখ।",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 5,
+          "chapter_name": "পদার্থের অবস্থা ও চাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "পচা ডিম পানিতে ভাসে কেন? ব্যাখ্যা কর।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "গাণিতিক",
+          "chapter_no": 5,
+          "chapter_name": "পদার্থের অবস্থা ও চাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "দৃশ্যকল্প-১ থেকে গোলকটির উপাদানের ঘনত্ব নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "গাণিতিক",
+          "chapter_no": 5,
+          "chapter_name": "পদার্থের অবস্থা ও চাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "দৃশ্যকল্প-২ এ উভয় পিস্টনে কাজের পরিমাণ অপরিবর্তিত ছিল— বিশ্লেষণের মাধ্যমে মতামত দাও।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 6,
+      "stem": {
+        "text": "দৃশ্যকল্প-১ : একটি সরল দোলক, P এর সুতার দৈর্ঘ্য 99 cm। দোলকটিকে 9.8 ms⁻² অভিকর্ষজ ত্বরণ সম্পন্ন স্থানে দুলতে দেওয়া হলো। দৃশ্যকল্প-২ : কোন মাধ্যমে সঞ্চালিত দুটি উৎস কর্তৃক সৃষ্ট তরঙ্গ নিচে আলোকপাত করা হলো : [চিত্র-A ও চিত্র-B, প্রতিটির দৈর্ঘ্য 8 cm]",
+        "has_image": true,
+        "image_description": "",
+        "image_url": "images/SSC-PHY-2023-DHAKA-CQ06-fig1.png",
+        "images": [
+          "images/SSC-PHY-2023-DHAKA-CQ06-fig1.png"
+        ],
+        "tables": [],
+        "graph_data": []
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 7,
+          "chapter_name": "তরঙ্গ ও শব্দ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "শব্দের তীক্ষ্ণতা কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 7,
+          "chapter_name": "তরঙ্গ ও শব্দ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "সকল প্রতিফলিত শব্দের প্রতিধ্বনি শোনা যায় না কেন?",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "গাণিতিক",
+          "chapter_no": 7,
+          "chapter_name": "তরঙ্গ ও শব্দ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "দৃশ্যকল্প-১ এর P এর দোলনকাল নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "গাণিতিক",
+          "chapter_no": 7,
+          "chapter_name": "তরঙ্গ ও শব্দ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "দৃশ্যকল্প-২ এর চিত্র A ও B এর পর্যায়কালের তুলনা কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 7,
+      "stem": {
+        "text": "দৃশ্যকল্প-১ : একটি সমতল দর্পণের সামনে 20 সে. মি. উচ্চতার একটি বস্তু রাখা হলো। দৃশ্যকল্প-২ : [চিত্র: আলোকীয় বস্তু (M), অবতল দর্পণ]",
+        "has_image": true,
+        "image_description": "",
+        "image_url": "images/SSC-PHY-2023-DHAKA-CQ07-fig1.png",
+        "images": [
+          "images/SSC-PHY-2023-DHAKA-CQ07-fig1.png"
+        ],
+        "tables": [],
+        "graph_data": []
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 8,
+          "chapter_name": "আলোর প্রতিফলন",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "গোলীয় দর্পণের ফোকাস দূরত্ব কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 8,
+          "chapter_name": "আলোর প্রতিফলন",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "গোলীয় দর্পণের প্রধান অক্ষ একটি হয় কেন? ব্যাখ্যা কর।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "গাণিতিক",
+          "chapter_no": 8,
+          "chapter_name": "আলোর প্রতিফলন",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "দৃশ্যকল্প-১ এর আলোকে বিম্বের উচ্চতা নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "বর্ণনামূলক",
+          "chapter_no": 8,
+          "chapter_name": "আলোর প্রতিফলন",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "দৃশ্যকল্প-২ এর M, পর্দায় ফেলা যায় না এমন বিম্ব গঠন করতে পারে। রশ্মিচিত্রের আলোকে বিশ্লেষণ কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 8,
+      "stem": {
+        "text": "[চিত্র-১: ত্রিভুজ ABC, রোধ 10Ω, 10Ω, 5Ω] [চিত্র-২: R1 = 24Ω, R2 = 12Ω, R3 = 12Ω, 12 V]",
+        "has_image": true,
+        "image_description": "",
+        "image_url": "images/SSC-PHY-2023-DHAKA-CQ08-fig1.png",
+        "images": [
+          "images/SSC-PHY-2023-DHAKA-CQ08-fig1.png",
+          "images/SSC-PHY-2023-DHAKA-CQ08-fig2.png"
+        ],
+        "tables": [],
+        "graph_data": []
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 13,
+          "chapter_name": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "অর্ধপরিবাহী পদার্থ কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 11,
+          "chapter_name": "চল তড়িৎ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "একটি নির্দিষ্ট তামার তারকে সুষমভাবে টেনে লম্বা করা হলে এর পরিবাহিতা হ্রাস পায় কেন? ব্যাখ্যা কর।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "গাণিতিক",
+          "chapter_no": 11,
+          "chapter_name": "চল তড়িৎ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "চিত্র-১ এর A ও B এর মধ্যকার তুল্য রোধ নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "গাণিতিক",
+          "chapter_no": 11,
+          "chapter_name": "চল তড়িৎ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "চিত্র-২ এর R2 ও R3 কী একই সময়ে একই পরিমাণ শক্তি ব্যয় করে? বিশ্লেষণপূর্বক মতামত দাও।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    }
+  ]
+}

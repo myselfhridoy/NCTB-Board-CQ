@@ -107,10 +107,10 @@
         "text": "দৃশ্যকল্প-১ : একটি বস্তুকে ABC পথে A হতে C এ নিয়ে যাওয়া হলো। [চিত্র-১: ব্যাসার্ধ = 4 cm] দৃশ্যকল্প-২ : চিত্রে OK এবং OL যথাক্রমে P এবং Q গাড়ির বেগ-সময় লেখচিত্র নির্দেশ করে। [চিত্র-২]",
         "has_image": true,
         "image_description": "",
-        "image_url": "images/SSC-PHY-2023-DHAKA-CQ02-fig1.png",
+        "image_url": "images/cq_DB23_fig01.png",
         "images": [
-          "images/SSC-PHY-2023-DHAKA-CQ02-fig1.png",
-          "images/SSC-PHY-2023-DHAKA-CQ02-fig2.png"
+          "images/cq_DB23_fig01.png",
+          "images/cq_DB23_fig02.png"
         ],
         "tables": [],
         "graph_data": [
@@ -220,10 +220,10 @@
         "text": "উদ্দীপক-১ : [চিত্র-১: A 30 m s⁻¹, B 20 m s⁻¹, সংঘর্ষ কাল, পরে vA ও vB] চিত্রের A ও B এর ভর যথাক্রমে 50 kg ও 40 kg। উদ্দীপক-২ : 200 গ্রাম ভরের একটি বস্তুর বেগ বনাম সময় লেখচিত্র নিচে দেওয়া হলো : [চিত্র-২]",
         "has_image": true,
         "image_description": "",
-        "image_url": "images/SSC-PHY-2023-DHAKA-CQ03-fig1.png",
+        "image_url": "images/cq_DB23_fig03.png",
         "images": [
-          "images/SSC-PHY-2023-DHAKA-CQ03-fig1.png",
-          "images/SSC-PHY-2023-DHAKA-CQ03-fig2.png"
+          "images/cq_DB23_fig03.png",
+          "images/cq_DB23_fig04.png"
         ],
         "tables": [],
         "graph_data": [
@@ -460,9 +460,9 @@
         "text": "দৃশ্যকল্প-১ : 500 গ্রাম ভরের একটি গোলকের ব্যাস 6 cm। দৃশ্যকল্প-২ : ছোট ও বড় পিস্টনের ক্ষেত্রফল যথাক্রমে 5 cm² এবং 100 cm²। বল প্রয়োগ করে ছোট পিস্টনকে 20 cm নিচে নামানো হলো। [চিত্র: F1 = 100 N, F2]",
         "has_image": true,
         "image_description": "",
-        "image_url": "images/SSC-PHY-2023-DHAKA-CQ05-fig1.png",
+        "image_url": "images/cq_DB23_fig05.png",
         "images": [
-          "images/SSC-PHY-2023-DHAKA-CQ05-fig1.png"
+          "images/cq_DB23_fig05.png"
         ],
         "tables": [],
         "graph_data": []
@@ -556,9 +556,9 @@
         "text": "দৃশ্যকল্প-১ : একটি সরল দোলক, P এর সুতার দৈর্ঘ্য 99 cm। দোলকটিকে 9.8 ms⁻² অভিকর্ষজ ত্বরণ সম্পন্ন স্থানে দুলতে দেওয়া হলো। দৃশ্যকল্প-২ : কোন মাধ্যমে সঞ্চালিত দুটি উৎস কর্তৃক সৃষ্ট তরঙ্গ নিচে আলোকপাত করা হলো : [চিত্র-A ও চিত্র-B, প্রতিটির দৈর্ঘ্য 8 cm]",
         "has_image": true,
         "image_description": "",
-        "image_url": "images/SSC-PHY-2023-DHAKA-CQ06-fig1.png",
+        "image_url": "images/cq_DB23_fig06.png",
         "images": [
-          "images/SSC-PHY-2023-DHAKA-CQ06-fig1.png"
+          "images/cq_DB23_fig06.png"
         ],
         "tables": [],
         "graph_data": []
@@ -652,9 +652,9 @@
         "text": "দৃশ্যকল্প-১ : একটি সমতল দর্পণের সামনে 20 সে. মি. উচ্চতার একটি বস্তু রাখা হলো। দৃশ্যকল্প-২ : [চিত্র: আলোকীয় বস্তু (M), অবতল দর্পণ]",
         "has_image": true,
         "image_description": "",
-        "image_url": "images/SSC-PHY-2023-DHAKA-CQ07-fig1.png",
+        "image_url": "images/cq_DB23_fig07.png",
         "images": [
-          "images/SSC-PHY-2023-DHAKA-CQ07-fig1.png"
+          "images/cq_DB23_fig07.png"
         ],
         "tables": [],
         "graph_data": []
@@ -748,10 +748,10 @@
         "text": "[চিত্র-১: ত্রিভুজ ABC, রোধ 10Ω, 10Ω, 5Ω] [চিত্র-২: R1 = 24Ω, R2 = 12Ω, R3 = 12Ω, 12 V]",
         "has_image": true,
         "image_description": "",
-        "image_url": "images/SSC-PHY-2023-DHAKA-CQ08-fig1.png",
+        "image_url": "images/cq_DB23_fig08.png",
         "images": [
-          "images/SSC-PHY-2023-DHAKA-CQ08-fig1.png",
-          "images/SSC-PHY-2023-DHAKA-CQ08-fig2.png"
+          "images/cq_DB23_fig08.png",
+          "images/cq_DB23_fig09.png"
         ],
         "tables": [],
         "graph_data": []

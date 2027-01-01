@@ -1,0 +1,908 @@
+{
+ "metadata": {
+  "subject": "পদার্থবিজ্ঞান",
+  "paper": "",
+  "source": "ময়মনসিংহ বোর্ড",
+  "year": "২০২৩",
+  "exam_type": "বোর্ড বহুনির্বাচনি",
+  "total_marks": 25,
+  "time": "২৫ মিনিট"
+ },
+ "questions": [
+  {
+   "question_no": 1,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "বিদ্যুৎ প্রবাহ দিয়ে চুম্বক তৈরি করেন কোন বিজ্ঞানী?",
+   "multi_statements": [],
+   "options": {
+    "ক": "ভোল্টা",
+    "খ": "কেলভিন",
+    "গ": "অরস্টেড",
+    "ঘ": "ফ্যারাডে"
+   },
+   "correct_answer": "গ",
+   "chapter_no": 12,
+   "chapter_name": "তড়িতের চৌম্বক ক্রিয়া",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 2,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "একটি স্লাইড ক্যালিপার্সের ভার্নিয়ার স্কেলের ভাগ সংখ্যা $10$। প্রধান স্কেলের ক্ষুদ্রতম এক ভাগের মান $1\\ \\text{mm}$ হলে, ভার্নিয়ার ধ্রুবক কত?",
+   "multi_statements": [],
+   "options": {
+    "ক": "$0.1\\ \\text{cm}$",
+    "খ": "$0.01\\ \\text{cm}$",
+    "গ": "$1\\ \\text{mm}$",
+    "ঘ": "$10\\ \\text{cm}$"
+   },
+   "correct_answer": "খ",
+   "chapter_no": 1,
+   "chapter_name": "ভৌত রাশি ও পরিমাপ",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 3,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "$v = u + at$ সমীকরণে $at$ এর মাত্রা কোনটি?",
+   "multi_statements": [],
+   "options": {
+    "ক": "$LT^{-1}$",
+    "খ": "$LT$",
+    "গ": "$L$",
+    "ঘ": "$O$"
+   },
+   "correct_answer": "ক",
+   "chapter_no": 1,
+   "chapter_name": "ভৌত রাশি ও পরিমাপ",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 4,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "নিচের তথ্যের আলোকে ৪ ও ৫নং প্রশ্নের উত্তর দাও :\n$$ \\begin{array}{|c|c|c|c|c|c|c|c|} \\hline \\text{সময় (s)} & 0 & 5 & 10 & 15 & 20 & 25 & 30 \\\\ \\hline \\text{বেগ (ms}^{-1}\\text{)} & 0 & 20 & 40 & 60 & 60 & 40 & 20 \\\\ \\hline \\end{array} $$\nছকে একটি গাড়ির সময়ের সাথে বেগের পরিবর্তন দেখানো হয়েছে।",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "গাড়িটির সমবেগে অতিক্রান্ত দূরত্ব কত?",
+   "multi_statements": [],
+   "options": {
+    "ক": "$50$ মিটার",
+    "খ": "$60$ মিটার",
+    "গ": "$120$ মিটার",
+    "ঘ": "$300$ মিটার"
+   },
+   "correct_answer": "ঘ",
+   "chapter_no": 2,
+   "chapter_name": "গতি",
+   "topic_code": "T-06",
+   "topic_name": "লেখচিত্র ও ছক",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 5,
+   "mcq_type": "Multiple Completion MCQ",
+   "shared_stem": {
+    "text": "নিচের তথ্যের আলোকে ৪ ও ৫নং প্রশ্নের উত্তর দাও :\n$$ \\begin{array}{|c|c|c|c|c|c|c|c|} \\hline \\text{সময় (s)} & 0 & 5 & 10 & 15 & 20 & 25 & 30 \\\\ \\hline \\text{বেগ (ms}^{-1}\\text{)} & 0 & 20 & 40 & 60 & 60 & 40 & 20 \\\\ \\hline \\end{array} $$\nছকে একটি গাড়ির সময়ের সাথে বেগের পরিবর্তন দেখানো হয়েছে।",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "গাড়িটির ক্ষেত্রে— নিচের কোনটি সঠিক?",
+   "multi_statements": [
+    "i. প্রথম $15$ সেকেন্ড সমত্বরণে চলে",
+    "ii. গতিকালের ত্বরণ ও মন্দন সমান",
+    "iii. ত্বরণ $6\\ \\text{ms}^{-2}$"
+   ],
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "correct_answer": "ক",
+   "chapter_no": 2,
+   "chapter_name": "গতি",
+   "topic_code": "T-06",
+   "topic_name": "লেখচিত্র ও ছক",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 6,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "একটি গাড়ি $7$ মিটার ব্যাসার্ধের একটি বৃত্তাকার পথে $44$ মিটার ঘুরতে $10\\ \\text{N}$ বল প্রয়োগ করা হলে সম্পন্ন কাজের পরিমাণ কত? $\\left[\\pi = \\dfrac{22}{7}\\right]$",
+   "multi_statements": [],
+   "options": {
+    "ক": "$0$ জুল",
+    "খ": "$4.4$ জুল",
+    "গ": "$10$ জুল",
+    "ঘ": "$70$ জুল"
+   },
+   "correct_answer": "ক",
+   "chapter_no": 4,
+   "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "ছাপানো উত্তর ক; বলের দিক নির্দিষ্ট করা হয়নি — পূর্ণ বৃত্তে সরণ শূন্য ধরে কাজ শূন্য ধরা হয়েছে, স্পর্শকীয় বল হলে কাজ ভিন্ন হতো",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 7,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "গতিশীল বস্তুর ক্ষেত্রে লব্ধি বল শূন্য হলে বস্তু কোন অবস্থায় থাকবে?",
+   "multi_statements": [],
+   "options": {
+    "ক": "বেগ কমতে থাকবে",
+    "খ": "বেগ বাড়তে থাকবে",
+    "গ": "সমবেগে থাকবে",
+    "ঘ": "সমত্বরণে চলবে"
+   },
+   "correct_answer": "গ",
+   "chapter_no": 3,
+   "chapter_name": "বল",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 8,
+   "mcq_type": "Multiple Completion MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "ত্বরণের পরিবর্তন হয়— নিচের কোনটি সঠিক?",
+   "multi_statements": [
+    "i. মানের পরিবর্তন হলে",
+    "ii. দিকের পরিবর্তন হলে",
+    "iii. মান ও দিক উভয়ের পরিবর্তন হলে"
+   ],
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "correct_answer": "ঘ",
+   "chapter_no": 2,
+   "chapter_name": "গতি",
+   "topic_code": "T-04",
+   "topic_name": "ত্বরণ ও মন্দন",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 9,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "জুলকে নিউটন দ্বারা ভাগ করলে কীসের একক পাওয়া যাবে?",
+   "multi_statements": [],
+   "options": {
+    "ক": "বেগের",
+    "খ": "সরণের",
+    "গ": "সময়ের",
+    "ঘ": "ত্বরণের"
+   },
+   "correct_answer": "খ",
+   "chapter_no": 4,
+   "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 10,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "একটি বস্তুর উপর $100\\ \\text{N}$ বল কত সময়ব্যাপী ক্রিয়া করলে বস্তুটির ভর বেগের পরিবর্তন $10\\ \\text{kg m s}^{-1}$ হবে?",
+   "multi_statements": [],
+   "options": {
+    "ক": "$0.1$ সেকেন্ড",
+    "খ": "$1$ সেকেন্ড",
+    "গ": "$10$ সেকেন্ড",
+    "ঘ": "$90$ সেকেন্ড"
+   },
+   "correct_answer": "ক",
+   "chapter_no": 3,
+   "chapter_name": "বল",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 11,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "উদ্দীপকের আলোকে ১১ ও ১২ নং প্রশ্নের উত্তর দাও।",
+    "has_image": true,
+    "image_description": "বেগ-সময় লেখচিত্র: বেগ $v\\ \\text{ms}^{-1}$ বনাম সময় $t\\ \\text{(s)}$; OA অংশে বেগ $0$ থেকে $15\\ \\text{ms}^{-1}$, AB অংশে স্থির $15\\ \\text{ms}^{-1}$, BC অংশে কমে $10\\ \\text{ms}^{-1}$, CD অংশে স্থির $10\\ \\text{ms}^{-1}$, DE অংশে কমে E বিন্দুতে $5\\ \\text{ms}^{-1}$; বস্তুর ভর $500\\ \\text{kg}$",
+    "image_url": "images/mcq_MSB23_fig01.png"
+   },
+   "question_text": "লেখচিত্রের কোন অংশে গতিশক্তি স্থির থাকে?",
+   "multi_statements": [],
+   "options": {
+    "ক": "OA ও AB অংশে",
+    "খ": "AB ও CD অংশে",
+    "গ": "CD ও DE অংশে",
+    "ঘ": "BC ও DE অংশে"
+   },
+   "correct_answer": "খ",
+   "chapter_no": 2,
+   "chapter_name": "গতি",
+   "topic_code": "T-06",
+   "topic_name": "লেখচিত্র ও ছক",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 12,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "উদ্দীপকের আলোকে ১১ ও ১২ নং প্রশ্নের উত্তর দাও।",
+    "has_image": true,
+    "image_description": "বেগ-সময় লেখচিত্র: বেগ $v\\ \\text{ms}^{-1}$ বনাম সময় $t\\ \\text{(s)}$; OA অংশে বেগ $0$ থেকে $15\\ \\text{ms}^{-1}$, AB অংশে স্থির $15\\ \\text{ms}^{-1}$, BC অংশে কমে $10\\ \\text{ms}^{-1}$, CD অংশে স্থির $10\\ \\text{ms}^{-1}$, DE অংশে কমে E বিন্দুতে $5\\ \\text{ms}^{-1}$; বস্তুর ভর $500\\ \\text{kg}$",
+    "image_url": "images/mcq_MSB23_fig01.png"
+   },
+   "question_text": "E বিন্দুতে বস্তুটির গতিশক্তি কত?",
+   "multi_statements": [],
+   "options": {
+    "ক": "$12.5 \\times 10^{3}\\ \\text{J}$",
+    "খ": "$6.25 \\times 10^{3}\\ \\text{J}$",
+    "গ": "$25 \\times 10^{3}\\ \\text{J}$",
+    "ঘ": "$50 \\times 10^{3}\\ \\text{J}$"
+   },
+   "correct_answer": "খ",
+   "chapter_no": 4,
+   "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 13,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "স্থির অবস্থান থেকে পড়ন্ত বস্তুর ভূমি স্পর্শ করার পূর্ব মুহূর্তে সমস্ত শক্তিই—",
+   "multi_statements": [],
+   "options": {
+    "ক": "বিভবশক্তি",
+    "খ": "তাপশক্তি",
+    "গ": "শব্দশক্তি",
+    "ঘ": "গতিশক্তি"
+   },
+   "correct_answer": "ঘ",
+   "chapter_no": 4,
+   "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 14,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "লোহার ঘনত্ব কত $\\text{kgm}^{-3}$?",
+   "multi_statements": [],
+   "options": {
+    "ক": "$13600$",
+    "খ": "$19300$",
+    "গ": "$2600$",
+    "ঘ": "$7800$"
+   },
+   "correct_answer": "ঘ",
+   "chapter_no": 5,
+   "chapter_name": "পদার্থের অবস্থা ও চাপ",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 15,
+   "mcq_type": "Multiple Completion MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "বস্তুর ঘনত্ব কী কী বিষয়ের উপর নির্ভর করে? নিচের কোনটি সঠিক?",
+   "multi_statements": [
+    "i. বস্তুর উপাদান",
+    "ii. বস্তুর দৈর্ঘ্য",
+    "iii. বস্তুর তাপমাত্রা"
+   ],
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "correct_answer": "খ",
+   "chapter_no": 5,
+   "chapter_name": "পদার্থের অবস্থা ও চাপ",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 16,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "$200\\ \\text{g}$ ভরের $250\\ \\text{cm}^{3}$ আয়তনের একটি বস্তুকে পানিতে ছেড়ে দিলে কী হবে?",
+   "multi_statements": [],
+   "options": {
+    "ক": "বস্তুটি ডুবে যাবে",
+    "খ": "বস্তুটির $80\\%$ ডুবে থাকবে",
+    "গ": "বস্তুটি সম্পূর্ণ নিমজ্জিত অবস্থায় ভাসবে",
+    "ঘ": "বস্তুটির $50\\%$ ডুবে থাকবে"
+   },
+   "correct_answer": "খ",
+   "chapter_no": 5,
+   "chapter_name": "পদার্থের অবস্থা ও চাপ",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 17,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "শব্দের তীব্রতা $16$ গুণ বাড়াতে শব্দ তরঙ্গের বিস্তার কতগুণ বাড়াতে হবে?",
+   "multi_statements": [],
+   "options": {
+    "ক": "$\\dfrac{1}{4}$ গুণ",
+    "খ": "$\\dfrac{1}{16}$ গুণ",
+    "গ": "$4$ গুণ",
+    "ঘ": "$16$ গুণ"
+   },
+   "correct_answer": "গ",
+   "chapter_no": 7,
+   "chapter_name": "তরঙ্গ ও শব্দ",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 18,
+   "mcq_type": "Multiple Completion MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "যান্ত্রিক তরঙ্গের ক্ষেত্রে ঘটে— নিচের কোনটি সঠিক?",
+   "multi_statements": [
+    "i. প্রতিসরণ",
+    "ii. বিচ্ছুরণ",
+    "iii. উপরিপাতন"
+   ],
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "correct_answer": "খ",
+   "chapter_no": 7,
+   "chapter_name": "তরঙ্গ ও শব্দ",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "ছাপানো উত্তর খ (i ও iii); যান্ত্রিক তরঙ্গের বিচ্ছুরণও ঘটে, তাই বৈজ্ঞানিকভাবে i, ii ও iii (ঘ) হওয়ার কথা — ছাপানো key-ই রাখা হলো",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 19,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "শব্দের বেগ $340\\ \\text{ms}^{-1}$ এবং তরঙ্গ দৈর্ঘ্য $250\\ \\text{cm}$ হলে, পর্যায়কাল কত?",
+   "multi_statements": [],
+   "options": {
+    "ক": "$1.36$ সে.",
+    "খ": "$1.7 \\times 10^{2}$ সে.",
+    "গ": "$7.35 \\times 10^{-2}$ সে.",
+    "ঘ": "$7.35 \\times 10^{-3}$ সে."
+   },
+   "correct_answer": "ঘ",
+   "chapter_no": 7,
+   "chapter_name": "তরঙ্গ ও শব্দ",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 20,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "পিছনের গাড়ির ড্রাইভার সামনের গাড়ির গতি কমছে তা কোনটির আলো দেখে বুঝবে?",
+   "multi_statements": [],
+   "options": {
+    "ক": "ব্রেক লাইট",
+    "খ": "টার্ন লাইট",
+    "গ": "ব্যাক লাইট",
+    "ঘ": "গাড়ির রুম লাইট"
+   },
+   "correct_answer": "ক",
+   "chapter_no": 14,
+   "chapter_name": "জীবন বাঁচাতে পদার্থবিজ্ঞান",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 21,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": true,
+    "image_description": "অবতল দর্পণ P; প্রধান ফোকাস F মেরু থেকে $16\\ \\text{cm}$ দূরে, বক্রতার কেন্দ্র C; লক্ষ্যবস্তু AB মেরু থেকে $80\\ \\text{cm}$ দূরে",
+    "image_url": "images/mcq_MSB23_fig02.png"
+   },
+   "question_text": "উদ্দীপকের বস্তুটির মেরু থেকে প্রতিবিম্বের দূরত্ব কত?",
+   "multi_statements": [],
+   "options": {
+    "ক": "$80\\ \\text{cm}$",
+    "খ": "$40\\ \\text{cm}$",
+    "গ": "$20\\ \\text{cm}$",
+    "ঘ": "$16\\ \\text{cm}$"
+   },
+   "correct_answer": "গ",
+   "chapter_no": 8,
+   "chapter_name": "আলোর প্রতিফলন",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 22,
+   "mcq_type": "Multiple Completion MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "উত্তল দর্পণে গঠিত বিম্ব— নিচের কোনটি সঠিক?",
+   "multi_statements": [
+    "i. সবসময় বস্তুর আকারের চেয়ে ছোট হয়",
+    "ii. সবসময় অবাস্তব ও সোজা হয়",
+    "iii. সবসময় দর্পণের পিছনে গঠিত হয়"
+   ],
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "correct_answer": "ঘ",
+   "chapter_no": 8,
+   "chapter_name": "আলোর প্রতিফলন",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 23,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "নিচের চিত্রের আলোকে ২৩ ও ২৪নং প্রশ্নের উত্তর দাও :",
+    "has_image": true,
+    "image_description": "A-B-C-D বর্তনী: $R_1 = 4\\ \\Omega$ (A-B), $R_2 = 6\\ \\Omega$ (B-C), $R_3 = 5\\ \\Omega$ (C-D), $1.5\\ \\text{V}$ ব্যাটারি (D-A), D বিন্দু ভূমিসংযুক্ত (grounded)",
+    "image_url": "images/mcq_MSB23_fig03.png"
+   },
+   "question_text": "বর্তনীর তড়িৎ প্রবাহমাত্রা কত?",
+   "multi_statements": [],
+   "options": {
+    "ক": "$0.1\\ \\text{A}$",
+    "খ": "$10\\ \\text{A}$",
+    "গ": "$22.5\\ \\text{A}$",
+    "ঘ": "$225\\ \\text{A}$"
+   },
+   "correct_answer": "ক",
+   "chapter_no": 11,
+   "chapter_name": "চল তড়িৎ",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 24,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "নিচের চিত্রের আলোকে ২৩ ও ২৪নং প্রশ্নের উত্তর দাও :",
+    "has_image": true,
+    "image_description": "A-B-C-D বর্তনী: $R_1 = 4\\ \\Omega$ (A-B), $R_2 = 6\\ \\Omega$ (B-C), $R_3 = 5\\ \\Omega$ (C-D), $1.5\\ \\text{V}$ ব্যাটারি (D-A), D বিন্দু ভূমিসংযুক্ত (grounded)",
+    "image_url": "images/mcq_MSB23_fig03.png"
+   },
+   "question_text": "B বিন্দুর বিভব কত?",
+   "multi_statements": [],
+   "options": {
+    "ক": "$0.4\\ \\text{V}$",
+    "খ": "$0.7\\ \\text{V}$",
+    "গ": "$1.1\\ \\text{V}$",
+    "ঘ": "$1.5\\ \\text{V}$"
+   },
+   "correct_answer": "গ",
+   "chapter_no": 11,
+   "chapter_name": "চল তড়িৎ",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 25,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "$60\\ \\text{W}$ এর একটি বাল্ব প্রতিদিন $1$ ঘণ্টা করে $30$ দিন জ্বালালে কত বিদ্যুৎ শক্তি ব্যয় হবে?",
+   "multi_statements": [],
+   "options": {
+    "ক": "$1.8\\ \\text{kW h}$",
+    "খ": "$30\\ \\text{kW h}$",
+    "গ": "$60\\ \\text{kW h}$",
+    "ঘ": "$1800\\ \\text{kW h}$"
+   },
+   "correct_answer": "ক",
+   "chapter_no": 11,
+   "chapter_name": "চল তড়িৎ",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  }
+ ]
+}

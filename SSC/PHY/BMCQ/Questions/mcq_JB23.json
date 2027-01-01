@@ -1,0 +1,916 @@
+{
+  "metadata": {
+    "subject": "পদার্থবিজ্ঞান",
+    "paper": "",
+    "source": "যশোর বোর্ড",
+    "year": "২০২৩",
+    "exam_type": "বোর্ড বহুনির্বাচনি",
+    "total_marks": 25,
+    "time": "২৫ মিনিট"
+  },
+  "questions": [
+    {
+      "question_no": 1,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "নিচের কোনটির ঘনত্ব বেশি?",
+      "multi_statements": [],
+      "options": {
+        "ক": "বাতাস",
+        "খ": "পানি",
+        "গ": "লোহা",
+        "ঘ": "সোনা"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 5,
+      "chapter_name": "পদার্থের অবস্থা ও চাপ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 2,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "$\\frac{1}{2}at^2$ এর মাত্রা—",
+      "multi_statements": [],
+      "options": {
+        "ক": "$L$",
+        "খ": "$LT^2$",
+        "গ": "$LT^{-1}$",
+        "ঘ": "$LT^{-2}$"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 1,
+      "chapter_name": "ভৌত রাশি ও পরিমাপ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 3,
+      "mcq_type": "Multiple Completion MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "কোন দুটি রাশির একক অভিন্ন? নিচের কোনটি সঠিক?",
+      "multi_statements": [
+        "i. বল ও পীড়ন",
+        "ii. বল ও প্লবতা",
+        "iii. চাপ ও পীড়ন"
+      ],
+      "options": {
+        "ক": "i ও ii",
+        "খ": "ii ও iii",
+        "গ": "i ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 5,
+      "chapter_name": "পদার্থের অবস্থা ও চাপ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 4,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "নিচের উদ্দীপকটি পড়ে ৪ ও ৫নং প্রশ্নের উত্তর দাও :",
+        "has_image": true,
+        "image_description": "বর্তনী: $20\\ \\text{V}$ উৎসের সাথে শ্রেণিতে $6\\ \\Omega$ রোধ এবং সমান্তরালে $6\\ \\Omega$ রোধ ($V_1$, প্রবাহ $I_1$) ও $12\\ \\Omega$ রোধ ($V_2$, প্রবাহ $I_2$); মূল প্রবাহ $I$",
+        "image_url": "images/mcq_JB23_fig01.png"
+      },
+      "question_text": "বর্তনীর তুল্যরোধ কত?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$10\\ \\Omega$",
+        "খ": "$12\\ \\Omega$",
+        "গ": "$24\\ \\Omega$",
+        "ঘ": "$30\\ \\Omega$"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 11,
+      "chapter_name": "চল তড়িৎ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 5,
+      "mcq_type": "Multiple Completion MCQ",
+      "shared_stem": {
+        "text": "নিচের উদ্দীপকটি পড়ে ৪ ও ৫নং প্রশ্নের উত্তর দাও :",
+        "has_image": true,
+        "image_description": "বর্তনী: $20\\ \\text{V}$ উৎসের সাথে শ্রেণিতে $6\\ \\Omega$ রোধ এবং সমান্তরালে $6\\ \\Omega$ রোধ ($V_1$, প্রবাহ $I_1$) ও $12\\ \\Omega$ রোধ ($V_2$, প্রবাহ $I_2$); মূল প্রবাহ $I$",
+        "image_url": "images/mcq_JB23_fig01.png"
+      },
+      "question_text": "চিত্রানুযায়ী— নিচের কোনটি সঠিক?",
+      "multi_statements": [
+        "i. $I = I_2 + I_1$",
+        "ii. $I_1 > I_2$",
+        "iii. $V_1 = V_2$"
+      ],
+      "options": {
+        "ক": "i ও ii",
+        "খ": "ii ও iii",
+        "গ": "i ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 11,
+      "chapter_name": "চল তড়িৎ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 6,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "মানবদেহের ঘনত্ব কত $\\text{kg m}^{-1}$?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$995$",
+        "খ": "$1020$",
+        "গ": "$1095$",
+        "ঘ": "$1120$"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 5,
+      "chapter_name": "পদার্থের অবস্থা ও চাপ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "ছাপানো একক $\\text{kg m}^{-1}$; ঘনত্বের একক হওয়া উচিত $\\text{kg m}^{-3}$ — এককে ছাপার ভুল, ছাপানো রূপই রাখা হয়েছে",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 7,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "নিউটনের গতি বিষয়ক কয়টি সূত্র আছে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "১টি",
+        "খ": "২টি",
+        "গ": "৩টি",
+        "ঘ": "৪টি"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 3,
+      "chapter_name": "বল",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 8,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "গতিশক্তি $9$ গুণ হলে বস্তুর বেগ কত হবে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$2$ গুণ",
+        "খ": "$3$ গুণ",
+        "গ": "$4$ গুণ",
+        "ঘ": "$9$ গুণ"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 4,
+      "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 9,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "শব্দের তীব্রতার একক—",
+      "multi_statements": [],
+      "options": {
+        "ক": "$\\text{Wm}$",
+        "খ": "$\\text{Wm}^{-1}$",
+        "গ": "$\\text{Wm}^{-2}$",
+        "ঘ": "$\\text{W}^{-1}\\text{m}$"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 7,
+      "chapter_name": "তরঙ্গ ও শব্দ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 10,
+      "mcq_type": "Multiple Completion MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "নিচের কোন কোন সূত্র থেকে কাজ পরিমাপ করা যায়? নিচের কোনটি সঠিক?",
+      "multi_statements": [
+        "i. $W = Fs$",
+        "ii. $W = Pt$",
+        "iii. $W = mgh$"
+      ],
+      "options": {
+        "ক": "i ও ii",
+        "খ": "ii ও iii",
+        "গ": "i ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 4,
+      "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 11,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": true,
+        "image_description": "চারটি $s$-$t$ লেখচিত্র অপশন হিসেবে দেওয়া আছে: ক—মূলবিন্দু থেকে ঊর্ধ্বগামী সরলরেখা; খ—অনুভূমিক সরলরেখা; গ—নিম্নগামী সরলরেখা; ঘ—অর্ধবৃত্তাকার বক্ররেখা",
+        "image_url": "images/mcq_JB23_fig02.png"
+      },
+      "question_text": "নিচের কোনটি পড়ন্ত বস্তুর লেখচিত্র?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$s$-$t$ লেখচিত্র: মূলবিন্দু থেকে ঊর্ধ্বগামী সরলরেখা",
+        "খ": "$s$-$t$ লেখচিত্র: অনুভূমিক সরলরেখা",
+        "গ": "$s$-$t$ লেখচিত্র: নিম্নগামী সরলরেখা",
+        "ঘ": "$s$-$t$ লেখচিত্র: অর্ধবৃত্তাকার বক্ররেখা"
+      },
+      "correct_answer": "",
+      "chapter_no": 2,
+      "chapter_name": "গতি",
+      "topic_code": "T-06",
+      "topic_name": "লেখচিত্র ও ছক",
+      "type_no": null,
+      "type_name": "",
+      "note": "উত্তরমালায় * চিহ্নিত (ত্রুটিপূর্ণ/বিতর্কিত); পড়ন্ত বস্তুর ক্ষেত্রে $s \\propto t^2$ বলে $s$-$t$ লেখ ঊর্ধ্বমুখী বক্ররেখা (পরাবৃত্ত) হওয়ার কথা, যা কোনো অপশনেই নেই",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 12,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "নিচের উদ্দীপকটি পড়ে ১২ ও ১৩নং প্রশ্নের উত্তর দাও : একটি বৈদ্যুতিক বাল্বের গায়ে $60\\ \\text{W} - 220\\ \\text{V}$ লেখা আছে।",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "বাল্বটির রোধ কত?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$0.0012\\ \\Omega$",
+        "খ": "$0.273\\ \\Omega$",
+        "গ": "$3.667\\ \\Omega$",
+        "ঘ": "$806.67\\ \\Omega$"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 11,
+      "chapter_name": "চল তড়িৎ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 13,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "নিচের উদ্দীপকটি পড়ে ১২ ও ১৩নং প্রশ্নের উত্তর দাও : একটি বৈদ্যুতিক বাল্বের গায়ে $60\\ \\text{W} - 220\\ \\text{V}$ লেখা আছে।",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "বাল্বটিকে দৈনিক $6$ ঘণ্টা ব্যবহার করলে এপ্রিল মাসে কত ইউনিট বিদ্যুৎ খরচ হবে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$1.116$",
+        "খ": "$1.8$",
+        "গ": "$10.8$",
+        "ঘ": "$11.16$"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 11,
+      "chapter_name": "চল তড়িৎ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 14,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "স্বাভাবিক উচ্চতার একজন মানুষের মাটি থেকে পেট পর্যন্ত দূরত্ব কত মিটার?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$0.75\\ \\text{m}$",
+        "খ": "$1.0\\ \\text{m}$",
+        "গ": "$1.5\\ \\text{m}$",
+        "ঘ": "$1.75\\ \\text{m}$"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 1,
+      "chapter_name": "ভৌত রাশি ও পরিমাপ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 15,
+      "mcq_type": "Multiple Completion MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "একটি শিশু দোলনায় দুলছে। এর গতি— নিচের কোনটি সঠিক?",
+      "multi_statements": [
+        "i. ঘূর্ণন গতি",
+        "ii. পর্যায়বৃত্ত গতি",
+        "iii. স্পন্দন গতি"
+      ],
+      "options": {
+        "ক": "i ও ii",
+        "খ": "ii ও iii",
+        "গ": "i ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 2,
+      "chapter_name": "গতি",
+      "topic_code": "T-01",
+      "topic_name": "স্থিতি, গতি ও গতির প্রকার",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 16,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "এক টুকরা সাধারণ কাচে কী পরিমাণ আলো প্রতিফলিত হয়?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$2\\% - 3\\%$",
+        "খ": "$3\\% - 4\\%$",
+        "গ": "$4\\% - 5\\%$",
+        "ঘ": "$5\\% - 6\\%$"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 8,
+      "chapter_name": "আলোর প্রতিফলন",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 17,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "একটি পানিশূন্য কূপের গভীরতা $25\\ \\text{m}$। এতে সর্বোচ্চ কত উচ্চতায় পানি থাকলে প্রতিধ্বনি শোনা যাবে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$0\\ \\text{m}$",
+        "খ": "$8.5\\ \\text{m}$",
+        "গ": "$16.5\\ \\text{m}$",
+        "ঘ": "$25\\ \\text{m}$"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 7,
+      "chapter_name": "তরঙ্গ ও শব্দ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 18,
+      "mcq_type": "Multiple Completion MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "প্লাজমা— নিচের কোনটি সঠিক?",
+      "multi_statements": [
+        "i. পদার্থের চতুর্থ অবস্থা",
+        "ii. কণাগুলো তড়িৎ বহন করে",
+        "iii. কণাগুলোর নির্দিষ্ট আকার ও আয়তন আছে"
+      ],
+      "options": {
+        "ক": "i ও ii",
+        "খ": "ii ও iii",
+        "গ": "i ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 5,
+      "chapter_name": "পদার্থের অবস্থা ও চাপ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "ছাপানো উত্তর ঘ (i, ii ও iii) রাখা হয়েছে; তবে iii ভুল — প্লাজমার নির্দিষ্ট আকার ও আয়তন নেই, সঠিক হওয়ার কথা ক (i ও ii)",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 19,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "ব্যাটারি কত সালে আবিষ্কৃত হয়?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$1600$",
+        "খ": "$1700$",
+        "গ": "$1800$",
+        "ঘ": "$1900$"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 11,
+      "chapter_name": "চল তড়িৎ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 20,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "কোন দেশে বায়োফুয়েল ব্যাপক আকারে ব্যবহৃত হচ্ছে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "কানাডা",
+        "খ": "ব্রাজিল",
+        "গ": "চীন",
+        "ঘ": "জাপান"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 4,
+      "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 21,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "অবতল দর্পণে অবাস্তব প্রতিবিম্ব পেতে হলে লক্ষ্যবস্তুকে কোথায় রাখতে হবে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$2F$-এ",
+        "খ": "$F$ ও $2F$-এর মাঝে",
+        "গ": "$P$ ও $F$-এর মাঝে",
+        "ঘ": "$2F$ ও অসীমের মাঝে"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 8,
+      "chapter_name": "আলোর প্রতিফলন",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 22,
+      "mcq_type": "Multiple Completion MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "একটি পাথরকে সুতা দিয়ে বেঁধে মাথার উপর ঘুরালে— নিচের কোনটি সঠিক?",
+      "multi_statements": [
+        "i. ক্রমাগত দিক পরিবর্তন করবে",
+        "ii. ত্বরণ সৃষ্টি হবে",
+        "iii. সুষম বেগে চলতে থাকবে"
+      ],
+      "options": {
+        "ক": "i ও ii",
+        "খ": "ii ও iii",
+        "গ": "i ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 2,
+      "chapter_name": "গতি",
+      "topic_code": "T-01",
+      "topic_name": "স্থিতি, গতি ও গতির প্রকার",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 23,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "$72\\ \\text{km h}^{-1}$ = কত $\\text{m s}^{-1}$?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$10\\ \\text{m s}^{-1}$",
+        "খ": "$15\\ \\text{m s}^{-1}$",
+        "গ": "$18\\ \\text{m s}^{-1}$",
+        "ঘ": "$20\\ \\text{m s}^{-1}$"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 2,
+      "chapter_name": "গতি",
+      "topic_code": "T-03",
+      "topic_name": "দ্রুতি, বেগ, গড়বেগ",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 24,
+      "mcq_type": "Multiple Completion MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "বন্দুক দিয়ে গুলি ছোড়া হলে— নিচের কোনটি সঠিক?",
+      "multi_statements": [
+        "i. বন্দুকের পশ্চাৎবেগ গুলির তুলনায় কম হবে",
+        "ii. বন্দুক সামনের দিকে ধাক্কা দিবে",
+        "iii. গুলি ও বন্দুক এর ভরবেগ হবে সমান ও বিপরীতমুখী"
+      ],
+      "options": {
+        "ক": "i ও ii",
+        "খ": "ii ও iii",
+        "গ": "i ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 3,
+      "chapter_name": "বল",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 25,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "প্রকৃতিতে প্রাপ্ত ইউরেনিয়াম এর পরিমাণ কত?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$0.5\\%$",
+        "খ": "$0.6\\%$",
+        "গ": "$0.7\\%$",
+        "ঘ": "$0.8\\%$"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 13,
+      "chapter_name": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    }
+  ]
+}

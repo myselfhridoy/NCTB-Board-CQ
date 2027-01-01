@@ -1,0 +1,740 @@
+{
+  "metadata": {
+    "subject": "পদার্থবিজ্ঞান",
+    "paper": "",
+    "source": "ঢাকা বোর্ড",
+    "year": "২০২০",
+    "exam_type": "বোর্ড",
+    "question_type": "সৃজনশীল"
+  },
+  "questions": [
+    {
+      "question_no": 1,
+      "stem": {
+        "text": "একজন শরবত বিক্রেতা গরমের সময় $15\\ ^\\circ\\text{C}$ তাপমাত্রার শরবত তৈরির জন্য $35\\ ^\\circ\\text{C}$ তাপমাত্রার $20\\ \\text{kg}$ পানিতে $0\\ ^\\circ\\text{C}$ তাপমাত্রার কিছু পরিমাণ বরফ মিশায়। [বরফ গলনের আপেক্ষিক সুপ্ততাপ $3,36,000\\ J\\ kg^{-1}$, পানির আপেক্ষিক তাপ $4200\\ J\\ kg^{-1}\\ K^{-1}$]",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 6,
+          "chapter_name": "বস্তুর উপর তাপের প্রভাব",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "দৈর্ঘ্য প্রসারণ সহগ কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 6,
+          "chapter_name": "বস্তুর উপর তাপের প্রভাব",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "একটি গ্লাস ও একটি বালতির ভিতরে একই পরিমাণ পানি রাখলে কোনটির পানি দ্রুত বাষ্পায়িত হবে?",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 7,
+          "chapter_name": "তরঙ্গ ও শব্দ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "পানি ও শরবতের শব্দের বেগের অনুপাত নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 6,
+          "chapter_name": "বস্তুর উপর তাপের প্রভাব",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "উক্ত মিশ্রণের তাপমাত্রায় লোকটি শরবত তৈরিতে $6\\ \\text{kg}$ বরফ ব্যবহার করলে সম্পূর্ণ বরফ গলবে কি-না—গাণিতিকভাবে বিশ্লেষণ কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 2,
+      "stem": {
+        "text": "মিনার দাদীর চোখের লেন্সের ক্ষমতা কমে যাওয়ার কারণে চশমা ব্যবহার শুরু করলেন। চশমার কাচের উপাদানের প্রতিসরণাঙ্ক $1.56$।",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 8,
+          "chapter_name": "আলোর প্রতিফলন",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "দর্পণের প্রধান অক্ষ কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 8,
+          "chapter_name": "আলোর প্রতিফলন",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "সিনেমার পর্দা সাদা থাকে কেন? ব্যাখ্যা কর।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 9,
+          "chapter_name": "আলোর প্রতিসরণ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "চশমার উপাদানের ক্রান্তিকোণ নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 9,
+          "chapter_name": "আলোর প্রতিসরণ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "মিনার দাদীর চোখের সমস্যার কারণ, ফলাফল এবং প্রতিকার রশ্মিচিত্রের সাহায্যে বর্ণনা কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 3,
+      "stem": {
+        "text": "একটি ইটের দৈর্ঘ্য, প্রস্থ ও উচ্চতা যথাক্রমে $25\\ \\text{cm}$, $12\\ \\text{cm}$ এবং $6\\ \\text{cm}$। ইটটির ভর $2.25\\ \\text{kg}$। পানির ঘনত্ব $1000\\ kg\\ m^{-3}$। [$g = 9.8\\ ms^{-2}$]",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 5,
+          "chapter_name": "পদার্থের অবস্থা ও চাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "হুকের সূত্রটি লিখ।",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 6,
+          "chapter_name": "বস্তুর উপর তাপের প্রভাব",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "প্রচণ্ড রোদে পুকুরের উপরের ও নিচের পানির ঘনত্বের তারতম্য হয় কেন?",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 5,
+          "chapter_name": "পদার্থের অবস্থা ও চাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "ইটটি ভূ-পৃষ্ঠে সর্বোচ্চ কত চাপ প্রয়োগ করবে তা নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 5,
+          "chapter_name": "পদার্থের অবস্থা ও চাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "ইটটির সাথে সমআয়তনের এবং $400\\ kg\\ m^{-3}$ ঘনত্বের একটি কাঠের টুকরা জোড়া লাগিয়ে পানিতে ছেড়ে দিলে এটি পানিতে ভাসবে না ডুবে যাবে তা গাণিতিকভাবে বিশ্লেষণ কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 4,
+      "stem": {
+        "text": "বেগ-সময় লেখচিত্রে প্রথম গাড়ির জন্য OAB এবং দ্বিতীয় গাড়ির জন্য CD রেখা পাওয়া গেল।",
+        "has_image": true,
+        "image_description": "বেগ-সময় লেখচিত্র: X-অক্ষে সময়, t(s) $0$–$40$, Y-অক্ষে বেগ v ($ms^{-1}$) $0$–$60$; প্রথম গাড়ি O থেকে A ($20$ s, $40\\ ms^{-1}$) হয়ে B ($40$ s, $40\\ ms^{-1}$) পর্যন্ত সমবেগ, দ্বিতীয় গাড়ি C ($0$ s, $60\\ ms^{-1}$) থেকে D ($30$ s, $0$) পর্যন্ত মন্দন",
+        "image_url": "images/cq_DB20_fig01.png"
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 2,
+          "chapter_name": "গতি",
+          "topic_code": "T-01",
+          "topic_name": "স্থিতি, গতি ও গতির প্রকার",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "পর্যায়বৃত্ত গতি কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 3,
+          "chapter_name": "বল",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "ভিন্ন ভরের দুটি বস্তুর উপর একই পরিমাণ বল প্রয়োগ করলে তাদের অতিক্রান্ত দূরত্ব সমান হয় না কেন?",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 2,
+          "chapter_name": "গতি",
+          "topic_code": "T-06",
+          "topic_name": "লেখচিত্র ও ছক",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "প্রথম গাড়ির ত্বরণ নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 2,
+          "chapter_name": "গতি",
+          "topic_code": "T-06",
+          "topic_name": "লেখচিত্র ও ছক",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "$30\\ \\text{s}$-এ কোন গাড়িটি বেশি দূরত্ব অতিক্রম করবে? গাণিতিকভাবে বিশ্লেষণ কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 5,
+      "stem": {
+        "text": "বিদ্যালয়ের বিভিন্ন অনুষ্ঠানে 'A' ও 'B' এর দুটি ইলেকট্রনিক ডিভাইস ব্যবহার করা হয়। 'A' যন্ত্রটি শব্দ শক্তিকে তড়িৎ শক্তিতে এবং 'B' যন্ত্রটি তড়িৎ শক্তিকে শব্দ শক্তিতে রূপান্তর করতে পারে।",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 12,
+          "chapter_name": "তড়িতের চৌম্বক ক্রিয়া",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "সলিনয়েড কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 12,
+          "chapter_name": "তড়িতের চৌম্বক ক্রিয়া",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "দূর-দূরান্তে তড়িৎ প্রেরণে স্টেপ আপ ট্রান্সফরমার ব্যবহার করা হয় কেন?",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 12,
+          "chapter_name": "তড়িতের চৌম্বক ক্রিয়া",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "উদ্দীপকের 'A' ডিভাইসটির কার্যক্রম বর্ণনা কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 13,
+          "chapter_name": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "রেডিওতে অনুষ্ঠান সম্প্রচারের ক্ষেত্রে ডিভাইস দুটির অবদান আলোচনা কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 6,
+      "stem": {
+        "text": "দৃশ্য-১ : একটি যন্ত্রের সাহায্যে $500\\ \\text{kg}$ পানি $5$ মিনিটে $50\\ \\text{m}$ উচ্চতায় উঠানো হলো। যন্ত্রটির কর্মদক্ষতা $45\\%$। দৃশ্য-২ : $4\\ \\text{kg}$ ভরের একটি বস্তুকে $40\\ ms^{-1}$ বেগে খাড়া উপরে নিক্ষেপ করা হলো। [$g = 9.8\\ ms^{-2}$]",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 2,
+          "chapter_name": "গতি",
+          "topic_code": "T-04",
+          "topic_name": "ত্বরণ ও মন্দন",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "সুষম ত্বরণ কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 4,
+          "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "বায়োমাসকে নবায়নযোগ্য শক্তির উৎস বলার কারণ ব্যাখ্যা কর।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 4,
+          "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "দৃশ্য-২ থেকে কত উচ্চতায় বস্তুটির বিভবশক্তি গতিশক্তির দ্বিগুণ হবে?",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 4,
+          "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "দৃশ্য-১ থেকে যন্ত্রটির কর্মদক্ষতা $10\\%$ বেশি হলে ব্যয়িত শক্তির কী পরিমাণ পরিবর্তন হবে তা গাণিতিকভাবে বিশ্লেষণ কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 7,
+      "stem": {
+        "text": "",
+        "has_image": true,
+        "image_description": "বর্তনী: $R_1 = 8\\ \\Omega$, $R_2 = 8\\ \\Omega$, $R_3 = 8\\ \\Omega$ (কর্ণ বরাবর) ও $R_4 = 8\\ \\Omega$ রোধ, অভ্যন্তরীণ রোধ $r = 1\\ \\Omega$, তড়িচ্চালক শক্তি $E = 180\\ \\text{V}$; তীরচিহ্নে প্রবাহের দিক দেখানো",
+        "image_url": "images/cq_DB20_fig02.png"
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 11,
+          "chapter_name": "চল তড়িৎ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "ও’মের সূত্রটি লেখ।",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 12,
+          "chapter_name": "তড়িতের চৌম্বক ক্রিয়া",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "জেনারেটরকে মোটরের বিপরীত যন্ত্র বলা হয় কেন?",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 11,
+          "chapter_name": "চল তড়িৎ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "বর্তনীটির হারানো ভোল্টেজ নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 11,
+          "chapter_name": "চল তড়িৎ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "$R_1$, $R_2$ ও $R_3$ রোধক তিনটির রোধের মান একই হলেও ক্ষমতা একই হবে কি-না তা গাণিতিকভাবে বিশ্লেষণ কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 8,
+      "stem": {
+        "text": "স্থির অবস্থায় থাকা $5\\ \\text{kg}$ ভরের একটি বস্তুর উপর $5\\ \\text{N}$ বল $4\\ \\text{s}$ ধরে কাজ করছে। তার $4\\ \\text{s}$ পরে $10\\ \\text{N}$ বল আবার $4\\ \\text{s}$ ধরে কাজ করছে।",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 7,
+          "chapter_name": "তরঙ্গ ও শব্দ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "তরঙ্গ কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 8,
+          "chapter_name": "আলোর প্রতিফলন",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "সমতল দর্পণে সৃষ্ট প্রতিবিম্বের বৈশিষ্ট্যগুলো লিখ।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 2,
+          "chapter_name": "গতি",
+          "topic_code": "T-05",
+          "topic_name": "গতির সমীকরণ",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "বস্তুটির প্রথম $8\\ \\text{s}$-এ অতিক্রান্ত দূরত্ব নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 2,
+          "chapter_name": "গতি",
+          "topic_code": "T-06",
+          "topic_name": "লেখচিত্র ও ছক",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "উদ্দীপকের তথ্যের আলোকে বেগ-সময় লেখচিত্র এঁকে বস্তুটির গতি বিশ্লেষণ কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    }
+  ]
+}

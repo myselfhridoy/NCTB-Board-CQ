@@ -1,0 +1,904 @@
+{
+  "metadata": {
+    "subject": "পদার্থবিজ্ঞান",
+    "paper": "",
+    "source": "বরিশাল বোর্ড",
+    "year": "২০২০",
+    "exam_type": "বোর্ড বহুনির্বাচনি",
+    "total_marks": 25,
+    "time": "২৫ মিনিট"
+  },
+  "questions": [
+    {
+      "question_no": 1,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "পীড়ন ও বিকৃতির মধ্যে সম্পর্কে কোনটি?",
+      "multi_statements": [],
+      "options": {
+        "ক": "ব্যস্তানুপাতিক",
+        "খ": "সমানুপাতিক",
+        "গ": "বর্গমূলের সমানুপাতিক",
+        "ঘ": "বর্গের ব্যস্তানুপাতিক"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 5,
+      "chapter_name": "পদার্থের অবস্থা ও চাপ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 2,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "ও’মের সূত্রে কোনটি স্থির থাকে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "তাপমাত্রা",
+        "খ": "রোধ",
+        "গ": "তড়িৎ প্রবাহ",
+        "ঘ": "বিভব পার্থক্য"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 11,
+      "chapter_name": "চল তড়িৎ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 3,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "একটি ট্রান্সফর্মারের মুখ্য কুণ্ডলীর ভোল্টেজ $10\\\\ \\\\text{ V}$ এবং প্রবাহ $6\\\\ \\\\text{ A}$। গৌণ কুণ্ডলীর ভোল্টেজ $20\\\\ \\\\text{ V}$ হলে, গৌণ কুণ্ডলীতে প্রবাহ কত?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$1.4\\\\ \\\\text{ A}$",
+        "খ": "$0.3\\\\ \\\\text{ A}$",
+        "গ": "$2\\\\ \\\\text{ A}$",
+        "ঘ": "$3\\\\ \\\\text{ A}$"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 12,
+      "chapter_name": "তড়িতের চৌম্বক ক্রিয়া",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 4,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "অর্ধ-পরিবাহীর সাথে অপদ্রব্য মিশালে তড়িৎ পরিবাহকত্বের কী পরিবর্তন হয়?",
+      "multi_statements": [],
+      "options": {
+        "ক": "বৃদ্ধি পায়",
+        "খ": "হ্রাস পায়",
+        "গ": "অপরিবর্তিত থাকে",
+        "ঘ": "নষ্ট হয়"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 13,
+      "chapter_name": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 5,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "কোন পরীক্ষাটি অনুশীলনরত অবস্থায় করতে হয়?",
+      "multi_statements": [],
+      "options": {
+        "ক": "রেডিওথেরাপি",
+        "খ": "ইটিটি",
+        "গ": "এনজিওগ্রাফি",
+        "ঘ": "এমআরআই"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 14,
+      "chapter_name": "জীবন বাঁচাতে পদার্থবিজ্ঞান",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 6,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "স্ক্রু-এর সরণকে কী বলে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "স্ক্রু গজ",
+        "খ": "লঘিষ্ঠ গণন",
+        "গ": "ভার্নিয়ার ধ্রুবক",
+        "ঘ": "স্ক্রু পিচ"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 1,
+      "chapter_name": "ভৌত রাশি ও পরিমাপ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 7,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "কোন গতি বৃত্তাকার, উপবৃত্তাকার বা সরলরৈখিক হতে পারে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "রৈখিক গতি",
+        "খ": "চলন গতি",
+        "গ": "ঘূর্ণন গতি",
+        "ঘ": "পর্যায়বৃত্ত গতি"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 2,
+      "chapter_name": "গতি",
+      "topic_code": "T-01",
+      "topic_name": "স্থিতি, গতি ও গতির প্রকার",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 8,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "নিচের তথ্যের আলোকে ৮ ও ৯নং প্রশ্নের উত্তর দাও : $30\\\\ \\\\text{ km h}^{-1}$ বেগের একটি গাড়ি $1$ মিনিট পরে $50\\\\ \\\\text{ km h}^{-1}$ বেগ হয় এবং আরও $1$ মিনিট পরে $70\\\\ \\\\text{ km h}^{-1}$ বেগ প্রাপ্ত হয়।",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "গাড়িটির ত্বরণ কত?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$0.072\\\\ \\\\text{ m s}^{-2}$",
+        "খ": "$0.082\\\\ \\\\text{ m s}^{-2}$",
+        "গ": "$0.092\\\\ \\\\text{ m s}^{-2}$",
+        "ঘ": "$0.185\\\\ \\\\text{ m s}^{-2}$"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 2,
+      "chapter_name": "গতি",
+      "topic_code": "T-04",
+      "topic_name": "ত্বরণ ও মন্দন",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 9,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "নিচের তথ্যের আলোকে ৮ ও ৯নং প্রশ্নের উত্তর দাও : $30\\\\ \\\\text{ km h}^{-1}$ বেগের একটি গাড়ি $1$ মিনিট পরে $50\\\\ \\\\text{ km h}^{-1}$ বেগ হয় এবং আরও $1$ মিনিট পরে $70\\\\ \\\\text{ km h}^{-1}$ বেগ প্রাপ্ত হয়।",
+        "has_image": true,
+        "image_description": "চারটি অপশন চিত্র (ক, খ, গ, ঘ): প্রতিটিতে বেগ (km h⁻¹)–সময় (min) লেখচিত্র",
+        "image_url": "images/mcq_BB20_fig01.png"
+      },
+      "question_text": "গাড়িটি চলার ক্ষেত্রে কোন লেখচিত্রটি সঠিক?",
+      "multi_statements": [],
+      "options": {
+        "ক": "বেগ–সময় লেখ: $40$ মিনিটে বেগ $30\\\\ \\\\text{ km h}^{-1}$ থেকে খাড়াভাবে বেড়ে $42$ মিনিটে $70\\\\ \\\\text{ km h}^{-1}$",
+        "খ": "বেগ–সময় লেখ: $40$ মিনিটে বেগ $30\\\\ \\\\text{ km h}^{-1}$ থেকে খাড়াভাবে বেড়ে $42$ মিনিটে $70\\\\ \\\\text{ km h}^{-1}$",
+        "গ": "বেগ–সময় লেখ: $40$ মিনিটে $30\\\\ \\\\text{ km h}^{-1}$ থেকে সরলরেখায় বেড়ে $42$ মিনিটে $70\\\\ \\\\text{ km h}^{-1}$",
+        "ঘ": "বেগ–সময় লেখ: $40$ মিনিটে $30\\\\ \\\\text{ km h}^{-1}$ থেকে সরলরেখায় বেড়ে $44$ মিনিটে $60\\\\ \\\\text{ km h}^{-1}$-এর কাছাকাছি"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 2,
+      "chapter_name": "গতি",
+      "topic_code": "T-06",
+      "topic_name": "লেখচিত্র ও ছক",
+      "type_no": null,
+      "type_name": "",
+      "note": "ছাপানো চিত্রে ক ও খ অপশনের লেখচিত্র অভিন্ন দেখায়",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 10,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "নিউটনের গতির প্রথম সূত্র থেকে কোন দুটি বিষয়ের ধারণা পাওয়া যায়?",
+      "multi_statements": [],
+      "options": {
+        "ক": "বল ও জড়তা",
+        "খ": "বল ও ভরবেগ",
+        "গ": "জড়তা ও ভরবেগ",
+        "ঘ": "জড়তা ও শক্তি"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 3,
+      "chapter_name": "বল",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 11,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "বিদ্যুতের খুঁটি ও ট্রান্সফর্মারের মধ্যে আকর্ষণ বল কোনটি?",
+      "multi_statements": [],
+      "options": {
+        "ক": "মহাকর্ষ বল",
+        "খ": "বিদ্যুৎ চুম্বকীয় বল",
+        "গ": "ইলেকট্রো উইক",
+        "ঘ": "নিউক্লিয় বল"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 3,
+      "chapter_name": "বল",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 12,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "একক ভরের একটি বস্তুর বেগ এক একক হলে ঐ বস্তুর গতিশক্তি কত একক?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$\\frac{1}{4}$",
+        "খ": "$\\frac{1}{2}$",
+        "গ": "1",
+        "ঘ": "2"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 4,
+      "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 13,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "নিচের কোনটি বল ও বেগের গুণফল?",
+      "multi_statements": [],
+      "options": {
+        "ক": "কাজ",
+        "খ": "শক্তি",
+        "গ": "ক্ষমতা",
+        "ঘ": "ভরবেগ"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 4,
+      "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 14,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "তরলে নিমজ্জিত বস্তু ওজন হারায় কেন?",
+      "multi_statements": [],
+      "options": {
+        "ক": "ঊর্ধ্বমুখী বলের জন্য",
+        "খ": "নিম্নমুখী বলের জন্য",
+        "গ": "পৃষ্ঠটানের জন্য",
+        "ঘ": "বায়ু চাপের জন্য"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 5,
+      "chapter_name": "পদার্থের অবস্থা ও চাপ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 15,
+      "mcq_type": "Multiple Completion MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "গ্যাসকে প্লাজমা করা যায়— নিচের কোনটি সঠিক?",
+      "multi_statements": [
+        "i. শক্তিশালী চৌম্বক ক্ষেত্র প্রয়োগ করে",
+        "ii. প্রচণ্ড তাপ দিয়ে",
+        "iii. শক্তিশালী বৈদ্যুতিক ক্ষেত্র প্রয়োগ করে"
+      ],
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 5,
+      "chapter_name": "পদার্থের অবস্থা ও চাপ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 16,
+      "mcq_type": "Multiple Completion MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "$100\\\\ ^\\circ\\\\text{C}$ তাপমাত্রার বিশুদ্ধ পানিকে তাপ দিলে— নিচের কোনটি সঠিক?",
+      "multi_statements": [
+        "i. পানির তাপমাত্রা বাড়তে পারে",
+        "ii. পানির তাপমাত্রা অপরিবর্তিত থাকবে",
+        "iii. পানি বাষ্পে পরিণত হবে"
+      ],
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 6,
+      "chapter_name": "বস্তুর উপর তাপের প্রভাব",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 17,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "$0\\\\ ^\\circ\\\\text{C}$ তাপমাত্রার $1\\\\ \\\\text{ kg}$ বরফকে $0\\\\ ^\\circ\\\\text{C}$ তাপমাত্রার পানিতে পরিণতি করতে কী পরিমাণ তাপ লাগবে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$3.34 \\times 10^{5}\\\\ \\\\text{ J}$",
+        "খ": "$34 \\times 10^{3}\\\\ \\\\text{ J}$",
+        "গ": "$34 \\times 10^{2}\\\\ \\\\text{ J}$",
+        "ঘ": "$334\\\\ \\\\text{ J}$"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 6,
+      "chapter_name": "বস্তুর উপর তাপের প্রভাব",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 18,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "নিচের চিত্রের আলোকে ১৮ ও ১৯নং প্রশ্নের উত্তর দাও :",
+        "has_image": true,
+        "image_description": "বায়ু মাধ্যমে শব্দের উৎস $S$, সংকোচন–প্রসারণের চিত্রে $0.8\\\\ \\\\text{ m}$ দূরত্ব চিহ্নিত, শব্দের বেগ $340\\\\ \\\\text{ m s}^{-1}$",
+        "image_url": "images/mcq_BB20_fig02.png"
+      },
+      "question_text": "$S$ উৎসের কম্পাঙ্ক কত হার্জ?",
+      "multi_statements": [],
+      "options": {
+        "ক": "136",
+        "খ": "272",
+        "গ": "425",
+        "ঘ": "850"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 7,
+      "chapter_name": "তরঙ্গ ও শব্দ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 19,
+      "mcq_type": "Multiple Completion MCQ",
+      "shared_stem": {
+        "text": "নিচের চিত্রের আলোকে ১৮ ও ১৯নং প্রশ্নের উত্তর দাও :",
+        "has_image": true,
+        "image_description": "বায়ু মাধ্যমে শব্দের উৎস $S$, সংকোচন–প্রসারণের চিত্রে $0.8\\\\ \\\\text{ m}$ দূরত্ব চিহ্নিত, শব্দের বেগ $340\\\\ \\\\text{ m s}^{-1}$",
+        "image_url": "images/mcq_BB20_fig02.png"
+      },
+      "question_text": "শব্দের বেগ বৃদ্ধি পেলে উক্ত মাধ্যমে— নিচের কোনটি সঠিক?",
+      "multi_statements": [
+        "i. তাপমাত্রা বৃদ্ধি পাবে",
+        "ii. বায়ুর আর্দ্রতা বৃদ্ধি পাবে",
+        "iii. বায়ুর চাপ বৃদ্ধি পাবে"
+      ],
+      "options": {
+        "ক": "ii ও iii",
+        "খ": "i ও iii",
+        "গ": "ii",
+        "ঘ": "i ও ii"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 7,
+      "chapter_name": "তরঙ্গ ও শব্দ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 20,
+      "mcq_type": "Multiple Completion MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "তড়িতের নিরাপদ ব্যবহারের জন্য প্রয়োজন— নিচের কোনটি সঠিক?",
+      "multi_statements": [
+        "i. সার্কিট ব্রেকার",
+        "ii. ইন্টিগ্রেটেড সার্কিট",
+        "iii. সুইচের সঠিক সংযোগ"
+      ],
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 11,
+      "chapter_name": "চল তড়িৎ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 21,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "কোন মাধ্যমে আলোর বেগ সবচেয়ে বেশি?",
+      "multi_statements": [],
+      "options": {
+        "ক": "পানি",
+        "খ": "বায়ু",
+        "গ": "কাচ",
+        "ঘ": "বরফ"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 9,
+      "chapter_name": "আলোর প্রতিসরণ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 22,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "পূর্ণ অভ্যন্তরীণ প্রতিফলন হওয়ার শর্ত কোনটি?",
+      "multi_statements": [],
+      "options": {
+        "ক": "প্রতিফলন কোণ = ক্রান্তি কোণ",
+        "খ": "আপতন কোণ > ক্রান্তি কোণ",
+        "গ": "আপতন কোণ < ক্রান্তি কোণ",
+        "ঘ": "আপতন কোণ > প্রতিসরণ কোণ"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 9,
+      "chapter_name": "আলোর প্রতিসরণ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 23,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "নিচের চিত্রের আলোকে ২৩ ও ২৪নং প্রশ্নের উত্তর দাও : চিত্রে $PM = MF = 4\\\\ \\\\text{ cm}$",
+        "has_image": true,
+        "image_description": "অবতল দর্পণ, মেরু $P$, প্রধান অক্ষে $M$, $F$, $B$, $C$ বিন্দু; $B$ বিন্দুতে $BO$ লক্ষ্যবস্তু; $PM = MF = 4\\\\ \\\\text{ cm}$",
+        "image_url": "images/mcq_BB20_fig03.png"
+      },
+      "question_text": "দর্পণটির বক্রতার ব্যাসার্ধ কত cm?",
+      "multi_statements": [],
+      "options": {
+        "ক": "8",
+        "খ": "12",
+        "গ": "16",
+        "ঘ": "20"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 8,
+      "chapter_name": "আলোর প্রতিফলন",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 24,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "নিচের চিত্রের আলোকে ২৩ ও ২৪নং প্রশ্নের উত্তর দাও : চিত্রে $PM = MF = 4\\\\ \\\\text{ cm}$",
+        "has_image": true,
+        "image_description": "অবতল দর্পণ, মেরু $P$, প্রধান অক্ষে $M$, $F$, $B$, $C$ বিন্দু; $B$ বিন্দুতে $BO$ লক্ষ্যবস্তু; $PM = MF = 4\\\\ \\\\text{ cm}$",
+        "image_url": "images/mcq_BB20_fig03.png"
+      },
+      "question_text": "$BO$ বস্তুর প্রতিবিম্বের অবস্থান কোথায় হবে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "ফোকাস ও মেরুর মাঝে",
+        "খ": "প্রধান ফোকাসে",
+        "গ": "বক্রতার কেন্দ্রে",
+        "ঘ": "বক্রতার কেন্দ্র ও অসীমের মাঝে"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 8,
+      "chapter_name": "আলোর প্রতিফলন",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 25,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "বলরেখার সাথে তড়িৎ তীব্রতার সম্পর্ক কিরূপ?",
+      "multi_statements": [],
+      "options": {
+        "ক": "ব্যস্তানুপাতিক",
+        "খ": "বর্গের ব্যস্তানুপাতিক",
+        "গ": "সমানুপাতিক",
+        "ঘ": "সমান"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 10,
+      "chapter_name": "স্থির তড়িৎ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    }
+  ]
+}

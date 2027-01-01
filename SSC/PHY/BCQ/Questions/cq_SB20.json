@@ -1,0 +1,740 @@
+{
+  "metadata": {
+    "subject": "পদার্থবিজ্ঞান",
+    "paper": "",
+    "source": "সিলেট বোর্ড",
+    "year": "২০২০",
+    "exam_type": "বোর্ড",
+    "question_type": "সৃজনশীল"
+  },
+  "questions": [
+    {
+      "question_no": 1,
+      "stem": {
+        "text": "একটি $5000\\ \\text{ kg}$ ভরের গাড়ি স্থির অবস্থান থেকে যাত্রা শুরু করে 50 সেকেন্ডে বেগ 10 মিটার/সেকেন্ড হয়। এ ত্বরণে $1\\ \\text{ km}$ চলার পর $6000\\ \\text{ kg}$ ভরের একটি স্থির গাড়ির সাথে সংঘর্ষে লিপ্ত হয়। সংঘর্ষের পর গাড়ি দুটি একত্রে 9 মিটার/সেকেন্ড বেগে চলতে থাকে।",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 2,
+          "chapter_name": "গতি",
+          "topic_code": "T-07",
+          "topic_name": "মুক্ত পতন ও খাড়া নিক্ষেপ",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "পড়ন্ত বস্তুর ২য় সূত্রটি লিখ।",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 2,
+          "chapter_name": "গতি",
+          "topic_code": "T-02",
+          "topic_name": "দূরত্ব ও সরণ",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "গতিশীল বস্তুর অতিক্রান্ত দূরত্ব শূন্য হয় না কিন্তু সরণ শূন্য হতে পারে—ব্যাখ্যা কর।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 2,
+          "chapter_name": "গতি",
+          "topic_code": "T-04",
+          "topic_name": "ত্বরণ ও মন্দন",
+          "type_no": 1,
+          "type_name": "$a=(v-u)/t$",
+          "question_text": "গাড়িটির ত্বরণ নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 3,
+          "chapter_name": "বল",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "সংঘর্ষের ফলে গাড়ি দুটির ভরবেগের পরিবর্তন সমান ও বিপরীত না হওয়ার কারণ বিশ্লেষণ কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 2,
+      "stem": {
+        "text": "দৃশ্যকল্প-১ : একটি স্লাইড ক্যালিপার্সের ভার্নিয়ারের ভাগ সংখ্যা, $10$ ও প্রধান স্কেলের ক্ষুদ্রতম ভাগের মান $1\\ \\text{ mm}$। যন্ত্রটি দ্বারা পরিমাপে প্রাপ্ত দণ্ডের দৈর্ঘ্য $3.27\\ \\text{ cm}$, প্রধান স্কেল পাঠ $3.2\\ \\text{ cm}$। দৃশ্যকল্প-২ : $50\\ \\text{ g}$ ভরের ঢিলটি A অবস্থান হতে $20\\ \\text{ m s}^{-1}$ বেগে খাড়া উপরের দিকে ছোঁড়া হলো। স্থানটির অভিকর্ষজ ত্বরণ $9.8\\ \\text{ m s}^{-2}$।",
+        "has_image": true,
+        "image_description": "দৃশ্যকল্প-২: ভূমি থেকে $2\\ \\text{ m}$ উপরে A অবস্থানে ঢিল, সুতায় ঝুলানো বস্তু B ভূমি থেকে $20\\ \\text{ m}$ উপরে",
+        "image_url": "images/cq_SB20_fig01.png"
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 2,
+          "chapter_name": "গতি",
+          "topic_code": "T-01",
+          "topic_name": "স্থিতি, গতি ও গতির প্রকার",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "পর্যাবৃত্ত গতি কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 4,
+          "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "কর্মদক্ষতার মান 1 এর বেশি হয় না কেন? ব্যাখ্যা কর।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 1,
+          "chapter_name": "ভৌত রাশি ও পরিমাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "দৃশ্যকল্প-১ এর ক্ষেত্রে ভার্নিয়ার সমপাতন নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 4,
+          "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "দৃশ্যকল্প-২ এর ঢিলটির পক্ষে সুতায় ঝুলানো বস্তুটিকে স্থানচ্যুত করতে না পারার কারণ বিশ্লেষণ কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 3,
+      "stem": {
+        "text": "দৃশ্যকল্প-১ : দুটি তরল পদার্থ A ও B এর ঘনত্ব যথাক্রমে $1000\\ \\text{ kg m}^{-3}$ ও $13600\\ \\text{ kg m}^{-3}$ স্বাভাবিক বায়ুমণ্ডলীয় চাপ, $1.01 \\times 10^5\\ \\text{ Pa}$ ও $g = 9.8\\ \\text{ m s}^{-2}$। দৃশ্যকল্প-২ : $0\\ ^\\circ\\text{C}$ তাপমাত্রায় একটি দণ্ডের দৈর্ঘ্য $2\\ \\text{ m}$। দণ্ডটির উপাদানের ক্ষেত্র প্রসারণ সহগ, $22 \\times 10^{-6}\\ \\text{ K}^{-1}$।",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 6,
+          "chapter_name": "বস্তুর উপর তাপের প্রভাব",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "ঘনীভবন কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 6,
+          "chapter_name": "বস্তুর উপর তাপের প্রভাব",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "কোনো বস্তুর তাপধারণ ক্ষমতা কোন কোন বিষয়ের উপর নির্ভর করে?",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 6,
+          "chapter_name": "বস্তুর উপর তাপের প্রভাব",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "দণ্ডটির তাপমাত্রা $50\\ ^\\circ\\text{C}$ এ উন্নীত করা হলে এর পরিবর্তিত দৈর্ঘ্য দৃশ্যকল্প-২ এর আলোকে নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 5,
+          "chapter_name": "পদার্থের অবস্থা ও চাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "দৃশ্যকল্প-১ এর A ও B এর মধ্যে কোনটির ব্যবহার দ্বারা বায়ু চাপ পরিমাপক যন্ত্র গঠন করা সুবিধাজনক হবে? বিশ্লেষণের মাধ্যমে মতামত দাও।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 4,
+      "stem": {
+        "text": "দৃশ্যকল্প-১ : তরলে পূর্ণ একটি লোহার নলের দৈর্ঘ্য $550\\ \\text{ m}$। তরলটি ও লোহায় শব্দের বেগ যথাক্রমে $1450\\ \\text{ m s}^{-1}$ ও $5150\\ \\text{ m s}^{-1}$। দৃশ্যকল্প-২ : $50\\ \\text{ cm}$ দৈর্ঘ্যের একটি তারে দৈর্ঘ্য বরাবর বল প্রয়োগ করায় তারটির দৈর্ঘ্য হয় $50.02\\ \\text{ cm}$।",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 3,
+          "chapter_name": "বল",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "প্রবাহী ঘর্ষণ কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 4,
+          "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "কোন কোন ক্ষেত্রে কাজ সংঘটিত হয় না?",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 5,
+          "chapter_name": "পদার্থের অবস্থা ও চাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "দৃশ্যকল্প-২ এর আলোকে বিকৃতি নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 7,
+          "chapter_name": "তরঙ্গ ও শব্দ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "দৃশ্যকল্প-১ এর নলটির কোনো প্রান্তে একবার আঘাত করলে অপর প্রান্তে একাধিকবার শব্দ শোনার কারণ বিশ্লেষণ কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 5,
+      "stem": {
+        "text": "দৃশ্যকল্প-১ : একটি উত্তল দর্পণের বক্রতার ব্যাসার্ধ $30\\ \\text{ cm}$। দর্পণটির সামনে $60\\ \\text{ cm}$ দূরে একটি বস্তু রাখা হলো। দৃশ্যকল্প-২ : $$ \\begin{array}{|c|c|c|} \\hline \\text{লোক} & \\text{নিকট বিন্দু} & \\text{দূর বিন্দু} \\\\ \\hline A & 20\\ \\text{ cm} & 400\\ \\text{ cm} \\\\ \\hline B & 15\\ \\text{ cm} & 300\\ \\text{ cm} \\\\ \\hline \\end{array} $$ লেন্স (ক্ষমতা, $-0.33\\ \\text{ D}$)",
+        "has_image": true,
+        "image_description": "দৃশ্যকল্প-২: অবতল (অপসারী) লেন্সের চিত্র",
+        "image_url": "images/cq_SB20_fig02.png"
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 8,
+          "chapter_name": "আলোর প্রতিফলন",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "সমতল দর্পণ কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 9,
+          "chapter_name": "আলোর প্রতিসরণ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "কোন কোন ক্ষেত্রে আলোর প্রতিসরণ হয় না?",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 8,
+          "chapter_name": "আলোর প্রতিফলন",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "দৃশ্যকল্প-১ এর আলোকে বিম্ব দূরত্ব নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 9,
+          "chapter_name": "আলোর প্রতিসরণ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "দৃশ্যকল্প-২ এর লেন্সটি A ও B এর মধ্যে কোন লোকের চোখের ত্রুটি দূরীকরণে উপযুক্ত? বিশ্লেষণের মাধ্যমে মতামত ব্যক্ত কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 6,
+      "stem": {
+        "text": "দৃশ্যকল্প-১ : দৃশ্যকল্প-২ : $$ \\begin{array}{|c|c|c|} \\hline \\text{রোগী} & \\text{রোগের বিবরণ} & \\text{ডাক্তারের পরামর্শ} \\\\ \\hline A & \\text{হার্ট অ্যাটাক} & \\text{Test C} \\\\ \\hline B & \\text{রক্তনালী ব্লক} & \\text{Test D} \\\\ \\hline \\end{array} $$",
+        "has_image": true,
+        "image_description": "দৃশ্যকল্প-১: তরঙ্গচিত্র, পরপর দুটি শীর্ষের মধ্যে দূরত্ব $10^{-10}\\ \\text{ m}$, নিচে ‘তরঙ্গা’ লেখা",
+        "image_url": "images/cq_SB20_fig03.png"
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 13,
+          "chapter_name": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "আইসোটোপ কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 13,
+          "chapter_name": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "আলফা কণার চার্জ ধনাত্মক কেন? ব্যাখ্যা কর।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 13,
+          "chapter_name": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "দৃশ্যকল্প-১ এ উল্লিখিত তরঙ্গটির উৎপাদন পদ্ধতি বর্ণনা কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 14,
+          "chapter_name": "জীবন বাঁচাতে পদার্থবিজ্ঞান",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "ডাক্তার A কে Test C এবং B কে Test D দেয়ার কারণ তুলনামূলক বিশ্লেষণ কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 7,
+      "stem": {
+        "text": "ইলেকট্রনের চার্জ $1.6 \\times 10^{-19}$ কুলম্ব",
+        "has_image": true,
+        "image_description": "A গোলক: ব্যাসার্ধ $3\\ \\text{ cm}$, আধান $-10\\ \\text{ C}$; B গোলক: ব্যাসার্ধ $4\\ \\text{ cm}$, আধান $+31\\ \\text{ C}$; দুই গোলকের মধ্যে দূরত্ব $4\\ \\text{ m}$",
+        "image_url": "images/cq_SB20_fig04.png"
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 11,
+          "chapter_name": "চল তড়িৎ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "ওহমের সূত্রটি লিখ।",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 13,
+          "chapter_name": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "সামান্য পরিমাণ ত্রিযোজী মৌলযুক্ত অর্ধপরিবাহীকে P-টাইপ বলা হয় কেন?",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 10,
+          "chapter_name": "স্থির তড়িৎ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "A বস্তুতে কতটি ইলেকট্রন আছে নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 10,
+          "chapter_name": "স্থির তড়িৎ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "A ও B গোলকদ্বয় স্পর্শ করে যথাস্থানে রেখে দিলে এদের মধ্যকার বলের কী পরিবর্তন হবে? বিশ্লেষণপূর্বক মতামত দাও।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 8,
+      "stem": {
+        "text": "দৃশ্যকল্প-১ : একটি ট্রান্সফরমারের ক্ষেত্রে $$ \\begin{array}{|c|c|c|c|} \\hline E_p & E_s & n_s & n_p \\\\ \\hline 220\\ \\text{ V} & \\text{——} & 2000 & 40 \\\\ \\hline \\end{array} $$ দৃশ্যকল্প-২ :",
+        "has_image": true,
+        "image_description": "দৃশ্যকল্প-২: $220\\ \\text{ V}$ উৎসের সাথে সমান্তরালে যুক্ত দুটি $60\\ \\text{ W}$ বাল্বের বর্তনী",
+        "image_url": "images/cq_SB20_fig05.png"
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 7,
+          "chapter_name": "তরঙ্গ ও শব্দ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "বাহক তরঙ্গ কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 11,
+          "chapter_name": "চল তড়িৎ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "কোন পরিবাহীর আপেক্ষিক রোধ তাপমাত্রার পরিবর্তনে পরিবর্তিত হয়—ব্যাখ্যা কর।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 12,
+          "chapter_name": "তড়িতের চৌম্বক ক্রিয়া",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "দৃশ্যকল্প-১ এর আলোকে $E_s$ এর মান নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 11,
+          "chapter_name": "চল তড়িৎ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "দৃশ্যকল্প-২ এর বাল্বগুলোর সমবায়ের ধরন পাল্টালে তড়িৎ প্রবাহের পরিবর্তনই পূর্বাপেক্ষা কম আলো দেয়ার জন্য দায়ী। বিশ্লেষণের মাধ্যমে মতামত ব্যক্ত কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    }
+  ]
+}

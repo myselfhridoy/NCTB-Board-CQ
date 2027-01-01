@@ -1,0 +1,904 @@
+{
+  "metadata": {
+    "subject": "পদার্থবিজ্ঞান",
+    "paper": "",
+    "source": "দিনাজপুর বোর্ড",
+    "year": "২০২০",
+    "exam_type": "বোর্ড বহুনির্বাচনি",
+    "total_marks": 25,
+    "time": "২৫ মিনিট"
+  },
+  "questions": [
+    {
+      "question_no": 1,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "বাংলাদেশের কোথায় নিউক্লিয়ার বিদ্যুৎ কেন্দ্র তৈরি হবে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "সুন্দরবন",
+        "খ": "রামপাল",
+        "গ": "রূপপুর",
+        "ঘ": "বিজয়নগর"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 13,
+      "chapter_name": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 2,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "স্প্রিং থেকে দুলিয়ে দেওয়া বস্তুর গতি কোনটি?",
+      "multi_statements": [],
+      "options": {
+        "ক": "পর্যায়বৃত্ত গতি",
+        "খ": "সরল স্পন্দন গতি",
+        "গ": "চলন গতি",
+        "ঘ": "সরল রৈখিক গতি"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 2,
+      "chapter_name": "গতি",
+      "topic_code": "T-01",
+      "topic_name": "স্থিতি, গতি ও গতির প্রকার",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 3,
+      "mcq_type": "Multiple Completion MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "একটি পাথরকে সুতা দিয়ে বেঁধে মাথার উপর ঘোরাতে থাকলে পাথরটি—",
+      "multi_statements": [
+        "i. ক্রমাগত দিক পরিবর্তন করবে",
+        "ii. ত্বরণ হবে",
+        "iii. সমবেগে চলতে থাকবে"
+      ],
+      "options": {
+        "ক": "i ও ii",
+        "খ": "ii ও iii",
+        "গ": "i ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 2,
+      "chapter_name": "গতি",
+      "topic_code": "T-01",
+      "topic_name": "স্থিতি, গতি ও গতির প্রকার",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 4,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "ক্ষমতার মাত্রা কোনটি?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$ML^2T^{-3}$",
+        "খ": "$MLT^{-2}$",
+        "গ": "$ML^{-1}T^{-2}$",
+        "ঘ": "$ML^2T^{-2}$"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 1,
+      "chapter_name": "ভৌত রাশি ও পরিমাপ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 5,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "নিউটনের কোন সূত্র থেকে বল পরিমাপ করা যায়?",
+      "multi_statements": [],
+      "options": {
+        "ক": "মহাকর্ষ সূত্র",
+        "খ": "নিউটনের প্রথম সূত্র",
+        "গ": "নিউটনের দ্বিতীয় সূত্র",
+        "ঘ": "নিউটনের তৃতীয় সূত্র"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 3,
+      "chapter_name": "বল",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 6,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "প্রদত্ত চিত্রের আলোকে ৬ ও ৭নং প্রশ্নের উত্তর দাও :",
+        "has_image": true,
+        "image_description": "‘a’ মাধ্যমে ($n_1 = 1.50$) আপতিত রশ্মি, সংকট কোণ $\\theta_c$ ও আপতন কোণ $\\theta$; ‘b’ মাধ্যমের প্রতিসরণাঙ্ক $n_2 = 1.45$, একটি রশ্মি বিভেদতল বরাবর নির্গত",
+        "image_url": "images/mcq_DinB20_fig01.png"
+      },
+      "question_text": "চিত্রে আপতন কোণের মান কত?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$60^\\circ$",
+        "খ": "$70^\\circ$",
+        "গ": "$72^\\circ$",
+        "ঘ": "$75^\\circ$"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 9,
+      "chapter_name": "আলোর প্রতিসরণ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "ছাপানো উত্তর ঘ ($75^\\circ$); হিসাব অনুযায়ী সংকট কোণ $\\theta_c = \\sin^{-1}(1.45/1.50) \\approx 75.2^\\circ$, কিন্তু চিত্রে আপতন কোণ $\\theta > \\theta_c$ দেখানো হয়েছে — আপতন কোণের নির্দিষ্ট মান দেওয়া নেই বলে প্রশ্নটি অস্পষ্ট, ছাপানো key-ই রাখা হলো",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 7,
+      "mcq_type": "Multiple Completion MCQ",
+      "shared_stem": {
+        "text": "প্রদত্ত চিত্রের আলোকে ৬ ও ৭নং প্রশ্নের উত্তর দাও :",
+        "has_image": true,
+        "image_description": "‘a’ মাধ্যমে ($n_1 = 1.50$) আপতিত রশ্মি, সংকট কোণ $\\theta_c$ ও আপতন কোণ $\\theta$; ‘b’ মাধ্যমের প্রতিসরণাঙ্ক $n_2 = 1.45$, একটি রশ্মি বিভেদতল বরাবর নির্গত",
+        "image_url": "images/mcq_DinB20_fig01.png"
+      },
+      "question_text": "উক্ত চিত্রে পূর্ণ অভ্যন্তরীণ প্রতিফলনের ক্ষেত্রে—",
+      "multi_statements": [
+        "i. $\\theta > \\theta_c$",
+        "ii. $n_1 > n_2$",
+        "iii. আলো ‘b’ মাধ্যমে আপতিত হবে"
+      ],
+      "options": {
+        "ক": "i",
+        "খ": "ii",
+        "গ": "i ও ii",
+        "ঘ": "ii ও iii"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 9,
+      "chapter_name": "আলোর প্রতিসরণ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 8,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "কোন ধরনের তরঙ্গ আমাদের কানে শ্রবণের অনুভূতি জন্মায়?",
+      "multi_statements": [],
+      "options": {
+        "ক": "তাড়িত চৌম্বক তরঙ্গ",
+        "খ": "যান্ত্রিক তরঙ্গ",
+        "গ": "বেতার তরঙ্গ",
+        "ঘ": "আলোক তরঙ্গ"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 7,
+      "chapter_name": "তরঙ্গ ও শব্দ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 9,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "শব্দানুভূতির স্থায়িত্বকাল কত?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$0.03\\ \\text{sec}$",
+        "খ": "$0.01\\ \\text{sec}$",
+        "গ": "$0.1\\ \\text{sec}$",
+        "ঘ": "$0.3\\ \\text{sec}$"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 7,
+      "chapter_name": "তরঙ্গ ও শব্দ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 10,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "বড় বড় টেলিস্কোপে কোনটি ব্যবহার করা হয়?",
+      "multi_statements": [],
+      "options": {
+        "ক": "উত্তল আয়না",
+        "খ": "অবতল আয়না",
+        "গ": "সমতল আয়না",
+        "ঘ": "উত্তল লেন্স"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 8,
+      "chapter_name": "আলোর প্রতিফলন",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 11,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": true,
+        "image_description": "অবতল দর্পণ, মেরু P, প্রধান ফোকাস F, বক্রতার কেন্দ্র 2F এবং 2F-এর বাইরে লক্ষ্যবস্তু O",
+        "image_url": "images/mcq_DinB20_fig02.png"
+      },
+      "question_text": "প্রদত্ত চিত্রে প্রতিবিম্বের অবস্থান কোথায়?",
+      "multi_statements": [],
+      "options": {
+        "ক": "প্রধান ফোকাসে",
+        "খ": "বক্রতার কেন্দ্রে",
+        "গ": "প্রধান ফোকাস ও বক্রতার কেন্দ্রের মাঝে",
+        "ঘ": "মেরু ও প্রধান ফোকাসের মধ্যে"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 8,
+      "chapter_name": "আলোর প্রতিফলন",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 12,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "লেন্সের ক্ষমতার একক কোনটি?",
+      "multi_statements": [],
+      "options": {
+        "ক": "ওয়াট",
+        "খ": "অশ্বক্ষমতা",
+        "গ": "কিলোওয়াট-ঘণ্টা",
+        "ঘ": "ডায়াপ্টার"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 9,
+      "chapter_name": "আলোর প্রতিসরণ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 13,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "$1\\ \\text{N/C}$ তড়িৎ তীব্রতার কোনো বিন্দুতে $10\\ \\text{C}$ চার্জ স্থাপন করলে বলের মান কত হবে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$0.1\\ \\text{N}$",
+        "খ": "$10\\ \\text{N}$",
+        "গ": "$1\\ \\text{N}$",
+        "ঘ": "$20\\ \\text{N}$"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 10,
+      "chapter_name": "স্থির তড়িৎ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 14,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "চোখের সাহায্যে বিভিন্ন দূরত্বের বস্তু দেখতে পারার কারণ কোনটি?",
+      "multi_statements": [],
+      "options": {
+        "ক": "অ্যাকুয়াস হিউমার পরিবর্তিত হয়",
+        "খ": "লেন্সের ফোকাস দূরত্ব পরিবর্তিত হয়",
+        "গ": "রেটিনার আকৃতি পরিবর্তিত হয়",
+        "ঘ": "রেটিনা ও লেন্সের মধ্যবর্তী দূরত্ব পরিবর্তিত হয়"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 9,
+      "chapter_name": "আলোর প্রতিসরণ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 15,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "$R_1 = R_2 = R_3 = R_4 = 4\\ \\Omega$ এই রোধগুলো কিভাবে সাজালে তুল্য রোধের মান $5.33$ হবে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "চারটিকে সমান্তরালে যুক্ত করলে",
+        "খ": "দুটি সমান্তরাল ও দুটি শ্রেণিতে যুক্ত করলে",
+        "গ": "তিনটি সমান্তরাল ও একটি শ্রেণিতে যুক্ত করলে",
+        "ঘ": "তিনটি শ্রেণি ও একটি সমান্তরালে যুক্ত করলে"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 11,
+      "chapter_name": "চল তড়িৎ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 16,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "কোনটি পরিবাহকত্বের একক?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$(\\Omega\\text{m})^{-1}$",
+        "খ": "$\\text{m}$",
+        "গ": "$\\Omega$",
+        "ঘ": "$\\Omega\\text{m}$"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 11,
+      "chapter_name": "চল তড়িৎ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 17,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "বাতাসে আলফা কণার গতিপথ কীরূপ?",
+      "multi_statements": [],
+      "options": {
+        "ক": "সর্পিলাকার",
+        "খ": "সরলরৈখিক",
+        "গ": "এলোমেলো",
+        "ঘ": "বৃত্তাকার"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 13,
+      "chapter_name": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 18,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "পরিবাহী তারের কুণ্ডলীর মধ্যে চৌম্বকক্ষেত্রের পরিবর্তন করে কোনটি তৈরি করা হয়েছে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "বৈদ্যুতিক মোটর",
+        "খ": "ট্রান্সফর্মার",
+        "গ": "বিদ্যুৎ জেনারেটর",
+        "ঘ": "ট্রানজিস্টর"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 12,
+      "chapter_name": "তড়িতের চৌম্বক ক্রিয়া",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 19,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "একটি ট্রান্সফর্মারে মুখ্য কুণ্ডলীর পাকসংখ্যা $18$ এবং গৌণ কুণ্ডলীর পাকসংখ্যা $90$। গৌণ কুণ্ডলীর তড়িৎ প্রবাহ $0.5\\ \\text{A}$। মুখ্য কুণ্ডলীর প্রবাহ কত?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$0.1\\ \\text{A}$",
+        "খ": "$0.5\\ \\text{A}$",
+        "গ": "$2\\ \\text{A}$",
+        "ঘ": "$2.5\\ \\text{A}$"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 12,
+      "chapter_name": "তড়িতের চৌম্বক ক্রিয়া",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 20,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "কোনটিতে শরীরে রেডিও ফ্রিকোয়েন্সির বিদ্যুৎ চুম্বকীয় তরঙ্গ দেওয়া হয়?",
+      "multi_statements": [],
+      "options": {
+        "ক": "এক্সরে",
+        "খ": "আল্ট্রাসনোগ্রাফি",
+        "গ": "সিটি স্ক্যান",
+        "ঘ": "এমআরআই"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 14,
+      "chapter_name": "জীবন বাঁচাতে পদার্থবিজ্ঞান",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 21,
+      "mcq_type": "Multiple Completion MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "এনালগ সংকেত ব্যবহারের ফলে—",
+      "multi_statements": [
+        "i. নয়েজ বাড়ে",
+        "ii. সংকেত বিবর্ধিত হয়",
+        "iii. সংকেত হারিয়ে যাওয়ার সম্ভাবনা থাকে"
+      ],
+      "options": {
+        "ক": "i ও ii",
+        "খ": "ii ও iii",
+        "গ": "i ও iii",
+        "ঘ": "iii"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 13,
+      "chapter_name": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 22,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "নিচের তথ্যের আলোকে ২২ ও ২৩নং প্রশ্নের উত্তর দাও :",
+        "has_image": true,
+        "image_description": "উত্তল লেন্স, আলোক কেন্দ্র থেকে প্রধান ফোকাস F-এর দূরত্ব 15 cm, উভয় পাশে F ও 2F চিহ্নিত",
+        "image_url": "images/mcq_DinB20_fig03.png"
+      },
+      "question_text": "লেন্সটির ক্ষমতা কত?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$+6.66\\ \\text{D}$",
+        "খ": "$-6.66\\ \\text{D}$",
+        "গ": "$+0.06\\ \\text{D}$",
+        "ঘ": "$-0.06\\ \\text{D}$"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 9,
+      "chapter_name": "আলোর প্রতিসরণ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 23,
+      "mcq_type": "Multiple Completion MCQ",
+      "shared_stem": {
+        "text": "নিচের তথ্যের আলোকে ২২ ও ২৩নং প্রশ্নের উত্তর দাও :",
+        "has_image": true,
+        "image_description": "উত্তল লেন্স, আলোক কেন্দ্র থেকে প্রধান ফোকাস F-এর দূরত্ব 15 cm, উভয় পাশে F ও 2F চিহ্নিত",
+        "image_url": "images/mcq_DinB20_fig03.png"
+      },
+      "question_text": "আলোক কেন্দ্র থেকে $20\\ \\text{cm}$ দূরে লক্ষ্যবস্তু রাখলে—",
+      "multi_statements": [
+        "i. প্রকৃতি বাস্তব ও উল্টা",
+        "ii. আকার ছোট",
+        "iii. প্রতিবিম্বের দূরত্ব $60\\ \\text{cm}$ হবে"
+      ],
+      "options": {
+        "ক": "iii",
+        "খ": "i ও ii",
+        "গ": "ii ও iii",
+        "ঘ": "i ও iii"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 9,
+      "chapter_name": "আলোর প্রতিসরণ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 24,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "মাইক্রোফোনে শক্তির কী রকম রূপান্তর হয়?",
+      "multi_statements": [],
+      "options": {
+        "ক": "তড়িৎ শক্তি $\\rightarrow$ শব্দ শক্তি",
+        "খ": "শব্দ শক্তি $\\rightarrow$ যান্ত্রিক শক্তি",
+        "গ": "যান্ত্রিক শক্তি $\\rightarrow$ শব্দ শক্তি",
+        "ঘ": "শব্দ শক্তি $\\rightarrow$ তড়িৎ শক্তি"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 12,
+      "chapter_name": "তড়িতের চৌম্বক ক্রিয়া",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 25,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": true,
+        "image_description": "চারটি অপশন বর্তনী (ক, খ, গ, ঘ), প্রতিটিতে ব্যাটারিসহ তিনটি রোধ বিভিন্নভাবে সংযুক্ত",
+        "image_url": "images/mcq_DinB20_fig04.png"
+      },
+      "question_text": "কোন চিত্রে তিনটি রোধ সমান্তরালে সংযুক্ত?",
+      "multi_statements": [],
+      "options": {
+        "ক": "ক নং চিত্র",
+        "খ": "খ নং চিত্র",
+        "গ": "গ নং চিত্র",
+        "ঘ": "ঘ নং চিত্র"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 11,
+      "chapter_name": "চল তড়িৎ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    }
+  ]
+}

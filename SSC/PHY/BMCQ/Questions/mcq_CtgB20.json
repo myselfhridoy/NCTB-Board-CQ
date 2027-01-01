@@ -1,0 +1,904 @@
+{
+  "metadata": {
+    "subject": "পদার্থবিজ্ঞান",
+    "paper": "",
+    "source": "চট্টগ্রাম বোর্ড",
+    "year": "২০২০",
+    "exam_type": "বোর্ড বহুনির্বাচনি",
+    "total_marks": 25,
+    "time": "২৫ মিনিট"
+  },
+  "questions": [
+    {
+      "question_no": 1,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "কে দেখিয়েছিলেন, বিশ্বব্রহ্মাণ্ডের সবগুলো গ্যালাক্সি একে অন্য থেকে দূরে সরে যাচ্ছে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "ডিরাক",
+        "খ": "হাবল",
+        "গ": "বেকেরেল",
+        "ঘ": "রন্টজেন"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 1,
+      "chapter_name": "ভৌত রাশি ও পরিমাপ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 2,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "দোলনায় দুলতে থাকা শিশুর গতি হলো—",
+      "multi_statements": [],
+      "options": {
+        "ক": "ঘূর্ণন গতি",
+        "খ": "চলন গতি",
+        "গ": "পর্যায়বৃত্ত গতি",
+        "ঘ": "সরল স্পন্দন গতি"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 2,
+      "chapter_name": "গতি",
+      "topic_code": "T-01",
+      "topic_name": "স্থিতি, গতি ও গতির প্রকার",
+      "type_no": null,
+      "type_name": "",
+      "note": "দোলনার গতি পর্যায়বৃত্তও (গ) বটে; ছাপানো উত্তরমালার ঘ (সরল স্পন্দন গতি) রাখা হলো।",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 3,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "নিচের কোনটি অনবায়নযোগ্য শক্তির উৎস?",
+      "multi_statements": [],
+      "options": {
+        "ক": "নিউক্লিয়ার শক্তি",
+        "খ": "বায়োমাস",
+        "গ": "সৌরশক্তি",
+        "ঘ": "বায়ুশক্তি"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 4,
+      "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 4,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "মানবদেহের স্বাভাবিক তাপমাত্রা হলো—",
+      "multi_statements": [],
+      "options": {
+        "ক": "$98.4\\ \\text{K}$",
+        "খ": "$98.4^\\circ\\text{C}$",
+        "গ": "$36.89^\\circ\\text{C}$",
+        "ঘ": "$36.89^\\circ\\text{F}$"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 6,
+      "chapter_name": "বস্তুর উপর তাপের প্রভাব",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 5,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "বাতাসের প্রবাহ দিয়ে তৈরি বাদ্যযন্ত্র কোনটি?",
+      "multi_statements": [],
+      "options": {
+        "ক": "বেহালা",
+        "খ": "ঢোল",
+        "গ": "তবলা",
+        "ঘ": "হারমোনিয়াম"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 7,
+      "chapter_name": "তরঙ্গ ও শব্দ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 6,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "পানিতে আলোর বেগ হলো—",
+      "multi_statements": [],
+      "options": {
+        "ক": "$1.24 \\times 10^{8}\\ \\text{m s}^{-1}$",
+        "খ": "$2 \\times 10^{8}\\ \\text{m s}^{-1}$",
+        "গ": "$2.26 \\times 10^{8}\\ \\text{m s}^{-1}$",
+        "ঘ": "$3 \\times 10^{8}\\ \\text{m s}^{-1}$"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 9,
+      "chapter_name": "আলোর প্রতিসরণ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 7,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "বলের মাত্রা হচ্ছে—",
+      "multi_statements": [],
+      "options": {
+        "ক": "$MLT^{-2}$",
+        "খ": "$MLT^{-1}$",
+        "গ": "$ML^{2}T^{-3}$",
+        "ঘ": "$ML^{2}T^{-2}$"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 1,
+      "chapter_name": "ভৌত রাশি ও পরিমাপ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 8,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "নিচের কোন যন্ত্রে এক্স-রে ব্যবহার করা হয়?",
+      "multi_statements": [],
+      "options": {
+        "ক": "আলট্রাসনোগ্রাফি",
+        "খ": "সিটিস্ক্যান",
+        "গ": "এন্ডোসকপি",
+        "ঘ": "ইসিজি"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 13,
+      "chapter_name": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 9,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "নিচের কোনটি অপরিবাহী পদার্থ?",
+      "multi_statements": [],
+      "options": {
+        "ক": "অ্যালুমিনিয়াম",
+        "খ": "সিলিকন",
+        "গ": "রাবার",
+        "ঘ": "জার্মেনিয়াম"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 10,
+      "chapter_name": "স্থির তড়িৎ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 10,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "একটি ইলেকট্রনের চার্জ কত?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$-1.6 \\times 10^{-19}\\ \\text{C}$",
+        "খ": "$-9 \\times 10^{9}\\ \\text{C}$",
+        "গ": "$1.6 \\times 10^{-19}\\ \\text{C}$",
+        "ঘ": "$9 \\times 10^{9}\\ \\text{C}$"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 10,
+      "chapter_name": "স্থির তড়িৎ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 11,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "ভর একই হলে নিচের কোন পদার্থটির আয়তন বেশি হবে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "কাঠ",
+        "খ": "কাচ",
+        "গ": "পানি",
+        "ঘ": "পারদ"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 5,
+      "chapter_name": "পদার্থের অবস্থা ও চাপ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 12,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "কোনটি সবচেয়ে ছোট একক?",
+      "multi_statements": [],
+      "options": {
+        "ক": "মাইক্রোমিটার",
+        "খ": "ন্যানোমিটার",
+        "গ": "পিকোমিটার",
+        "ঘ": "ফেমটোমিটার"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 1,
+      "chapter_name": "ভৌত রাশি ও পরিমাপ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 13,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "নিচের চিত্র ও তথ্যের আলোকে ১৩ ও ১৪নং প্রশ্নের উত্তর দাও : AB লক্ষ্যবস্তুটি প্রধান ফোকাস ও বক্রতার কেন্দ্রের ঠিক মাঝখানে রাখা আছে।",
+        "has_image": true,
+        "image_description": "অবতল দর্পণ MM′-এর প্রধান অক্ষে O (মেরু), F, A, C বিন্দু; A বিন্দুতে AB বস্তু; F থেকে A-এর দূরত্ব $5\\ \\text{cm}$",
+        "image_url": "images/mcq_CtgB20_fig01.png"
+      },
+      "question_text": "দর্পণের মেরু হতে কত দূরে বিম্ব গঠন হবে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$-10\\ \\text{cm}$",
+        "খ": "$7.5\\ \\text{cm}$",
+        "গ": "$30\\ \\text{cm}$",
+        "ঘ": "$60\\ \\text{cm}$"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 8,
+      "chapter_name": "আলোর প্রতিফলন",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 14,
+      "mcq_type": "Multiple Completion MCQ",
+      "shared_stem": {
+        "text": "নিচের চিত্র ও তথ্যের আলোকে ১৩ ও ১৪নং প্রশ্নের উত্তর দাও : AB লক্ষ্যবস্তুটি প্রধান ফোকাস ও বক্রতার কেন্দ্রের ঠিক মাঝখানে রাখা আছে।",
+        "has_image": true,
+        "image_description": "অবতল দর্পণ MM′-এর প্রধান অক্ষে O (মেরু), F, A, C বিন্দু; A বিন্দুতে AB বস্তু; F থেকে A-এর দূরত্ব $5\\ \\text{cm}$",
+        "image_url": "images/mcq_CtgB20_fig01.png"
+      },
+      "question_text": "AB কে দর্পণের দিকে $10\\ \\text{cm}$ সরালে— নিচের কোনটি সঠিক?",
+      "multi_statements": [
+        "i. অবাস্তব বিম্ব গঠন হবে",
+        "ii. লক্ষ্যবস্তুর দ্বিগুণ আকারের বিম্ব গঠন হবে",
+        "iii. উল্টো বিম্ব গঠন হবে"
+      ],
+      "options": {
+        "ক": "i",
+        "খ": "ii",
+        "গ": "i ও ii",
+        "ঘ": "ii ও iii"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 8,
+      "chapter_name": "আলোর প্রতিফলন",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "AB-কে $10\\ \\text{cm}$ সরালে বস্তু প্রধান ফোকাসে পৌঁছায়, যেখানে বিম্ব অসীমে গঠিত হয়; ছাপানো উত্তরমালার গ (i ও ii) রাখা হলো।",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 15,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": true,
+        "image_description": "চারটি সরণ–সময় লেখচিত্র: ক—ঊর্ধ্বমুখী বক্ররেখা, খ—ঊর্ধ্বমুখী সরলরেখা, গ—অনুভূমিক রেখা, ঘ—নিম্নমুখী সরলরেখা",
+        "image_url": "images/mcq_CtgB20_fig02.png"
+      },
+      "question_text": "নিচের সরণ (s) – সময় (t) লেখচিত্রের কোনটি সুষম ত্বরণে চলমান বস্তুর লেখচিত্র নির্দেশ করে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "ক চিত্র (ঊর্ধ্বমুখী বক্ররেখা)",
+        "খ": "খ চিত্র (সরলরেখা)",
+        "গ": "গ চিত্র (অনুভূমিক রেখা)",
+        "ঘ": "ঘ চিত্র (নিম্নমুখী সরলরেখা)"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 2,
+      "chapter_name": "গতি",
+      "topic_code": "T-06",
+      "topic_name": "লেখচিত্র ও ছক",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 16,
+      "mcq_type": "Multiple Completion MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "একটি ট্রান্সফর্মারের মুখ্য কুণ্ডলীর পাকসংখ্যা, গৌণ কুণ্ডলীর পাকসংখ্যা অপেক্ষা বেশি হলে— নিচের কোনটি সঠিক?",
+      "multi_statements": [
+        "i. এটি স্টেপ-ডাউন ট্রান্সফর্মার",
+        "ii. এর প্রাইমারি প্রবাহ, সেকেন্ডারি প্রবাহ অপেক্ষা কম",
+        "iii. এর প্রাইমারি ভোল্টেজ, সেকেন্ডারি ভোল্টেজ অপেক্ষা বেশি"
+      ],
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 12,
+      "chapter_name": "তড়িতের চৌম্বক ক্রিয়া",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 17,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "একজন বালক $50\\ \\text{N}$ বল দ্বারা ঘর্ষণহীন মেঝেতে একটি $2 \\times 10^{4}\\ \\text{g}$ ভরের বাক্সকে ধাক্কা দেয়। বাক্সটির ত্বরণ কত হবে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$400\\ \\text{m s}^{-2}$",
+        "খ": "$2.5\\ \\text{m s}^{-2}$",
+        "গ": "$0.4\\ \\text{m s}^{-2}$",
+        "ঘ": "$0.0025\\ \\text{m s}^{-2}$"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 3,
+      "chapter_name": "বল",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 18,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "$A_n \\longrightarrow B_{n-4} + \\text{He}_4$ A ও B দুটি তেজস্ক্রিয় মৌল যাদের অর্ধায়ু যথাক্রমে $100$ বছর ও $200$ বছর। উপরোক্ত তথ্যের আলোকে নিচের ১৮ ও ১৯নং প্রশ্নের উত্তর দাও :",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "$400$ বছর পর—",
+      "multi_statements": [],
+      "options": {
+        "ক": "A মৌল $6.25\\%$ ও B মৌল $25\\%$ অবশিষ্ট থাকবে",
+        "খ": "A মৌল $25\\%$ ও B মৌল $6.25\\%$ অবশিষ্ট থাকবে",
+        "গ": "A মৌল $12.5\\%$ ও B মৌল $25\\%$ অবশিষ্ট থাকবে",
+        "ঘ": "A মৌল $25\\%$ ও B মৌল $12.5\\%$ অবশিষ্ট থাকবে"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 13,
+      "chapter_name": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 19,
+      "mcq_type": "Multiple Completion MCQ",
+      "shared_stem": {
+        "text": "$A_n \\longrightarrow B_{n-4} + \\text{He}_4$ A ও B দুটি তেজস্ক্রিয় মৌল যাদের অর্ধায়ু যথাক্রমে $100$ বছর ও $200$ বছর। উপরোক্ত তথ্যের আলোকে নিচের ১৮ ও ১৯নং প্রশ্নের উত্তর দাও :",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "A হতে B তে রূপান্তরের ক্ষেত্রে নির্গত কণা— নিচের কোনটি সঠিক?",
+      "multi_statements": [
+        "i. একটি হিলিয়াম নিউক্লিয়াস",
+        "ii. এর চার্জ হলো $+3.2 \\times 10^{-19}\\ \\text{C}$",
+        "iii. বায়ুতে আয়নিত করে"
+      ],
+      "options": {
+        "ক": "i",
+        "খ": "ii",
+        "গ": "i ও ii",
+        "ঘ": "i, ii ও iii"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 13,
+      "chapter_name": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 20,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "$500\\ \\text{kg}$ ভরের একটি বস্তু $20\\ \\text{m s}^{-1}$ বেগে চলছে। বস্তুটিতে $0.5\\ \\text{m s}^{-2}$ মন্দন সৃষ্টি করলে $10\\ \\text{s}$ পরে এর গতিশক্তি হবে—",
+      "multi_statements": [],
+      "options": {
+        "ক": "$5.625 \\times 10^{4}\\ \\text{J}$",
+        "খ": "$1 \\times 10^{5}\\ \\text{J}$",
+        "গ": "$1.125 \\times 10^{5}\\ \\text{J}$",
+        "ঘ": "$1.5625 \\times 10^{5}\\ \\text{J}$"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 4,
+      "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 21,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "একটি শব্দ তরঙ্গের বিস্তার কতগুণ করলে এর শক্তি $9$ গুণ বৃদ্ধি হবে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$81$ গুণ",
+        "খ": "$3$ গুণ",
+        "গ": "$\\frac{1}{9}$ গুণ",
+        "ঘ": "$\\frac{1}{81}$ গুণ"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 7,
+      "chapter_name": "তরঙ্গ ও শব্দ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 22,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "সর্বদা অবাস্তব বিম্ব গঠন হয়—",
+      "multi_statements": [],
+      "options": {
+        "ক": "উত্তল দর্পণ ও উত্তল লেন্সে",
+        "খ": "অবতল দর্পণ ও অবতল লেন্সে",
+        "গ": "উত্তল দর্পণ ও অবতল লেন্সে",
+        "ঘ": "অবতল দর্পণ ও উত্তল লেন্সে"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 8,
+      "chapter_name": "আলোর প্রতিফলন",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 23,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "চাপ অপরিবর্তিত রেখে একই তাপমাত্রার পার্থক্যের জন্য নিচের কোন পদার্থটির প্রসারণ সবচেয়ে বেশি হবে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "বিশুদ্ধ পানি",
+        "খ": "কেরোসিন",
+        "গ": "বরফ",
+        "ঘ": "অক্সিজেন"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 6,
+      "chapter_name": "বস্তুর উপর তাপের প্রভাব",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 24,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": true,
+        "image_description": "বর্তনী: B–C অংশে দুটি $10\\ \\Omega$ রোধ সমান্তরালে, তার সঙ্গে শ্রেণিতে $5\\ \\Omega$ রোধ; A–D অংশে $30\\ \\text{V}$ উৎস",
+        "image_url": "images/mcq_CtgB20_fig03.png"
+      },
+      "question_text": "উপরের বর্তনীতে কত তড়িৎ প্রবাহিত হবে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$0.33\\ \\text{A}$",
+        "খ": "$1.2\\ \\text{A}$",
+        "গ": "$3\\ \\text{A}$",
+        "ঘ": "$12\\ \\text{A}$"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 11,
+      "chapter_name": "চল তড়িৎ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 25,
+      "mcq_type": "Multiple Completion MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "একটা $40\\ \\mu\\text{F}$ ক্যাপাসিটরে $3.2 \\times 10^{-4}\\ \\text{C}$ চার্জ দেওয়া হলে— নিচের কোনটি সঠিক?",
+      "multi_statements": [
+        "i. সেখানে ইলেকট্রিক ফিল্ড তৈরি হবে",
+        "ii. এর বিভব হবে $8\\ \\text{V}$",
+        "iii. সেখানে $0.5\\ \\text{mJ}$ শক্তি সঞ্চিত হবে"
+      ],
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 10,
+      "chapter_name": "স্থির তড়িৎ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    }
+  ]
+}

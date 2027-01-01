@@ -726,9 +726,9 @@
       "mcq_type": "Simple MCQ",
       "shared_stem": {
         "text": "নিচের বর্তনীটি লক্ষ কর এবং ২১ ও ২২নং প্রশ্নের উত্তর দাও : [R1=6Ω, R2=4Ω, R3=2Ω, 6V]",
-        "has_image": false,
+        "has_image": true,
         "image_description": "",
-        "image_url": ""
+        "image_url": "images/mcq_DB23_fig01.png"
       },
       "question_text": "বর্তনীতে কী পরিমাণ তড়িৎ প্রবাহিত হচ্ছে?",
       "multi_statements": [],
@@ -761,9 +761,9 @@
       "mcq_type": "Simple MCQ",
       "shared_stem": {
         "text": "নিচের বর্তনীটি লক্ষ কর এবং ২১ ও ২২নং প্রশ্নের উত্তর দাও : [R1=6Ω, R2=4Ω, R3=2Ω, 6V]",
-        "has_image": false,
+        "has_image": true,
         "image_description": "",
-        "image_url": ""
+        "image_url": "images/mcq_DB23_fig01.png"
       },
       "question_text": "সবকটি রোধকে সমান্তরালে সাজালে তুল্য রোধ 'Rp' কেমন হবে?",
       "multi_statements": [],

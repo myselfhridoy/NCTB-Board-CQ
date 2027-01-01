@@ -1,916 +1,916 @@
 {
-  "metadata": {
-    "subject": "পদার্থবিজ্ঞান",
-    "paper": "",
-    "source": "কুমিল্লা বোর্ড",
-    "year": "২০২২",
-    "exam_type": "বোর্ড বহুনির্বাচনি",
-    "total_marks": 15,
-    "time": "২০ মিনিট"
+ "metadata": {
+  "subject": "পদার্থবিজ্ঞান",
+  "paper": "",
+  "source": "কুমিল্লা বোর্ড",
+  "year": "২০২২",
+  "exam_type": "বোর্ড বহুনির্বাচনি",
+  "total_marks": 15,
+  "time": "২০ মিনিট"
+ },
+ "questions": [
+  {
+   "question_no": 1,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "মানুষের হৃৎপিণ্ডের ভিতর দিয়ে কত $\\text{mA}$ বিদ্যুৎ প্রবাহিত হলে মানুষ মারা যায়?",
+   "multi_statements": [],
+   "options": {
+    "ক": "$240$",
+    "খ": "$220$",
+    "গ": "$10$",
+    "ঘ": "$1.5$"
+   },
+   "correct_answer": "গ",
+   "chapter_no": 11,
+   "chapter_name": "চল তড়িৎ",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
   },
-  "questions": [
-    {
-      "question_no": 1,
-      "mcq_type": "Simple MCQ",
-      "shared_stem": {
-        "text": "",
-        "has_image": false,
-        "image_description": "",
-        "image_url": ""
-      },
-      "question_text": "মানুষের হৃৎপিণ্ডের ভিতর দিয়ে কত $\\text{mA}$ বিদ্যুৎ প্রবাহিত হলে মানুষ মারা যায়?",
-      "multi_statements": [],
-      "options": {
-        "ক": "$240$",
-        "খ": "$220$",
-        "গ": "$10$",
-        "ঘ": "$1.5$"
-      },
-      "correct_answer": "গ",
-      "chapter_no": 11,
-      "chapter_name": "চল তড়িৎ",
-      "topic_code": "",
-      "topic_name": "",
-      "type_no": null,
-      "type_name": "",
-      "note": "",
-      "answer_explanation": {
-        "full_explanation": "",
-        "final_answer": "",
-        "shortcut": "",
-        "calculator_hacks": "",
-        "steps": [],
-        "has_image": false,
-        "image_url": ""
-      }
-    },
-    {
-      "question_no": 2,
-      "mcq_type": "Simple MCQ",
-      "shared_stem": {
-        "text": "",
-        "has_image": false,
-        "image_description": "",
-        "image_url": ""
-      },
-      "question_text": "$500\\ \\text{W}$ ক্ষমতার একটি তড়িৎ মোটর দ্বারা $10\\ \\text{sec}$-এ একটি $15\\ \\text{kg}$ ভরের বস্তুকে $20\\ \\text{m}$ উচ্চতায় তোলা হলো। শক্তির অপচয় কত?",
-      "multi_statements": [],
-      "options": {
-        "ক": "$2060\\text{J}$",
-        "খ": "$2940\\text{J}$",
-        "গ": "$5000\\text{J}$",
-        "ঘ": "$7500\\text{J}$"
-      },
-      "correct_answer": "ক",
-      "chapter_no": 4,
-      "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
-      "topic_code": "",
-      "topic_name": "",
-      "type_no": null,
-      "type_name": "",
-      "note": "",
-      "answer_explanation": {
-        "full_explanation": "",
-        "final_answer": "",
-        "shortcut": "",
-        "calculator_hacks": "",
-        "steps": [],
-        "has_image": false,
-        "image_url": ""
-      }
-    },
-    {
-      "question_no": 3,
-      "mcq_type": "Simple MCQ",
-      "shared_stem": {
-        "text": "",
-        "has_image": false,
-        "image_description": "",
-        "image_url": ""
-      },
-      "question_text": "তরঙ্গ ভিন্ন ভিন্ন মাধ্যমের ভিতর দিয়ে যাওয়ার সময় নিচের কোনটি অপরিবর্তিত থাকে?",
-      "multi_statements": [],
-      "options": {
-        "ক": "তরঙ্গ দৈর্ঘ্য",
-        "খ": "তরঙ্গ বেগ",
-        "গ": "তরঙ্গ দ্রুতি",
-        "ঘ": "কম্পাঙ্ক"
-      },
-      "correct_answer": "ঘ",
-      "chapter_no": 7,
-      "chapter_name": "তরঙ্গ ও শব্দ",
-      "topic_code": "",
-      "topic_name": "",
-      "type_no": null,
-      "type_name": "",
-      "note": "",
-      "answer_explanation": {
-        "full_explanation": "",
-        "final_answer": "",
-        "shortcut": "",
-        "calculator_hacks": "",
-        "steps": [],
-        "has_image": false,
-        "image_url": ""
-      }
-    },
-    {
-      "question_no": 4,
-      "mcq_type": "Simple MCQ",
-      "shared_stem": {
-        "text": "",
-        "has_image": false,
-        "image_description": "",
-        "image_url": ""
-      },
-      "question_text": "কোন বলের লব্ধি শূন্য হয়?",
-      "multi_statements": [],
-      "options": {
-        "ক": "সাম্যবল",
-        "খ": "অসাম্যবল",
-        "গ": "স্পর্শবল",
-        "ঘ": "অস্পর্শ বল"
-      },
-      "correct_answer": "ক",
-      "chapter_no": 3,
-      "chapter_name": "বল",
-      "topic_code": "",
-      "topic_name": "",
-      "type_no": null,
-      "type_name": "",
-      "note": "",
-      "answer_explanation": {
-        "full_explanation": "",
-        "final_answer": "",
-        "shortcut": "",
-        "calculator_hacks": "",
-        "steps": [],
-        "has_image": false,
-        "image_url": ""
-      }
-    },
-    {
-      "question_no": 5,
-      "mcq_type": "Simple MCQ",
-      "shared_stem": {
-        "text": "",
-        "has_image": false,
-        "image_description": "",
-        "image_url": ""
-      },
-      "question_text": "অতিক্রান্ত দূরত্ব পরিবর্তনের হারকে কী বলে?",
-      "multi_statements": [],
-      "options": {
-        "ক": "সরণ",
-        "খ": "বেগ",
-        "গ": "দ্রুতি",
-        "ঘ": "ত্বরণ"
-      },
-      "correct_answer": "গ",
-      "chapter_no": 2,
-      "chapter_name": "গতি",
-      "topic_code": "T-04",
-      "topic_name": "গতি সংক্রান্ত বিভিন্ন রাশি",
-      "type_no": null,
-      "type_name": "",
-      "note": "",
-      "answer_explanation": {
-        "full_explanation": "",
-        "final_answer": "",
-        "shortcut": "",
-        "calculator_hacks": "",
-        "steps": [],
-        "has_image": false,
-        "image_url": ""
-      }
-    },
-    {
-      "question_no": 6,
-      "mcq_type": "Multiple Completion MCQ",
-      "shared_stem": {
-        "text": "",
-        "has_image": false,
-        "image_description": "",
-        "image_url": ""
-      },
-      "question_text": "পরিবাহীর আধান প্রবাহ অপরিবর্তিত রেখে সময় বৃদ্ধি করলে তড়িৎ প্রবাহ— নিচের কোনটি সঠিক?",
-      "multi_statements": [
-        "i. বৃদ্ধি পাবে",
-        "ii. হ্রাস পাবে",
-        "iii. অপরিবর্তিত থাকবে"
-      ],
-      "options": {
-        "ক": "i",
-        "খ": "ii",
-        "গ": "i ও ii",
-        "ঘ": "ii ও iii"
-      },
-      "correct_answer": "খ",
-      "chapter_no": 11,
-      "chapter_name": "চল তড়িৎ",
-      "topic_code": "",
-      "topic_name": "",
-      "type_no": null,
-      "type_name": "",
-      "note": "",
-      "answer_explanation": {
-        "full_explanation": "",
-        "final_answer": "",
-        "shortcut": "",
-        "calculator_hacks": "",
-        "steps": [],
-        "has_image": false,
-        "image_url": ""
-      }
-    },
-    {
-      "question_no": 7,
-      "mcq_type": "Simple MCQ",
-      "shared_stem": {
-        "text": "উদ্দীপকের আলোকে ৭ ও ৮নং প্রশ্নের উত্তর দাও :",
-        "has_image": true,
-        "image_description": "বেগ–সময় লেখচিত্র: $O$ থেকে $P$ ($10\\ \\text{s}$, $5\\ ms^{-1}$) পর্যন্ত বেগ সরলরেখায় বাড়ে, $P$ থেকে $Q$ ($20\\ \\text{s}$) পর্যন্ত বেগ স্থির $5\\ ms^{-1}$, $Q$ থেকে $R$ পর্যন্ত বেগ বেড়ে $10\\ ms^{-1}$ হয়",
-        "image_url": "images/mcq_CB22_fig01.png"
-      },
-      "question_text": "দূরত্ব OP-এর মান কত মিটার?",
-      "multi_statements": [],
-      "options": {
-        "ক": "$100$",
-        "খ": "$50$",
-        "গ": "$25$",
-        "ঘ": "$4$"
-      },
-      "correct_answer": "গ",
-      "chapter_no": 2,
-      "chapter_name": "গতি",
-      "topic_code": "T-07",
-      "topic_name": "গতি ও লেখচিত্র",
-      "type_no": null,
-      "type_name": "",
-      "note": "",
-      "answer_explanation": {
-        "full_explanation": "",
-        "final_answer": "",
-        "shortcut": "",
-        "calculator_hacks": "",
-        "steps": [],
-        "has_image": false,
-        "image_url": ""
-      }
-    },
-    {
-      "question_no": 8,
-      "mcq_type": "Multiple Completion MCQ",
-      "shared_stem": {
-        "text": "উদ্দীপকের আলোকে ৭ ও ৮নং প্রশ্নের উত্তর দাও :",
-        "has_image": true,
-        "image_description": "বেগ–সময় লেখচিত্র: $O$ থেকে $P$ ($10\\ \\text{s}$, $5\\ ms^{-1}$) পর্যন্ত বেগ সরলরেখায় বাড়ে, $P$ থেকে $Q$ ($20\\ \\text{s}$) পর্যন্ত বেগ স্থির $5\\ ms^{-1}$, $Q$ থেকে $R$ পর্যন্ত বেগ বেড়ে $10\\ ms^{-1}$ হয়",
-        "image_url": "images/mcq_CB22_fig01.png"
-      },
-      "question_text": "উপরের চিত্রে— নিচের কোনটি সঠিক?",
-      "multi_statements": [
-        "i. OP ও PQ তে গাড়ির সমত্বরণ বিদ্যমান",
-        "ii. P, R বিন্দুতে গাড়ির বেগের পরিবর্তন সমান",
-        "iii. দূরত্ব $PQ = 50\\ \\text{m}$"
-      ],
-      "options": {
-        "ক": "ii",
-        "খ": "i ও ii",
-        "গ": "ii ও iii",
-        "ঘ": "i, ii ও iii"
-      },
-      "correct_answer": "",
-      "chapter_no": 2,
-      "chapter_name": "গতি",
-      "topic_code": "T-07",
-      "topic_name": "গতি ও লেখচিত্র",
-      "type_no": null,
-      "type_name": "",
-      "note": "উত্তরমালায় * চিহ্নিত (ত্রুটিপূর্ণ/বিতর্কিত); ii ও iii সত্য, কিন্তু i-তে PQ অংশে ত্বরণ শূন্য—'সমত্বরণ' বলা যায় কিনা তা অস্পষ্ট, তাই কোনো অপশন নিশ্চিতভাবে সঠিক নয়",
-      "answer_explanation": {
-        "full_explanation": "",
-        "final_answer": "",
-        "shortcut": "",
-        "calculator_hacks": "",
-        "steps": [],
-        "has_image": false,
-        "image_url": ""
-      }
-    },
-    {
-      "question_no": 9,
-      "mcq_type": "Multiple Completion MCQ",
-      "shared_stem": {
-        "text": "",
-        "has_image": false,
-        "image_description": "",
-        "image_url": ""
-      },
-      "question_text": "সম্পূর্ণ ঘর আলোকিত হওয়ার কারণ— নিচের কোনটি সঠিক?",
-      "multi_statements": [
-        "i. নিয়মিত প্রতিফলন",
-        "ii. পূর্ণ অভ্যন্তরীণ প্রতিফলন",
-        "iii. ব্যাপ্ত প্রতিফলন"
-      ],
-      "options": {
-        "ক": "i",
-        "খ": "ii",
-        "গ": "iii",
-        "ঘ": "i, ii ও iii"
-      },
-      "correct_answer": "গ",
-      "chapter_no": 8,
-      "chapter_name": "আলোর প্রতিফলন",
-      "topic_code": "",
-      "topic_name": "",
-      "type_no": null,
-      "type_name": "",
-      "note": "",
-      "answer_explanation": {
-        "full_explanation": "",
-        "final_answer": "",
-        "shortcut": "",
-        "calculator_hacks": "",
-        "steps": [],
-        "has_image": false,
-        "image_url": ""
-      }
-    },
-    {
-      "question_no": 10,
-      "mcq_type": "Multiple Completion MCQ",
-      "shared_stem": {
-        "text": "",
-        "has_image": true,
-        "image_description": "$m = 2\\ \\text{kg}$ ভরের বস্তু A বিন্দু থেকে পড়ছে; A ভূমি থেকে $60\\ \\text{m}$ উপরে, B বিন্দু A থেকে $40\\ \\text{m}$ নিচে",
-        "image_url": "images/mcq_CB22_fig02.png"
-      },
-      "question_text": "নিচের কোনটি সঠিক?",
-      "multi_statements": [
-        "i. A বিন্দুর বিভবশক্তি $>$ B বিন্দুর বিভবশক্তি",
-        "ii. A বিন্দুতে গতিশক্তি $<$ B বিন্দুতে গতিশক্তি",
-        "iii. A বিন্দুর বিভবশক্তি $=$ B বিন্দুর গতিশক্তি"
-      ],
-      "options": {
-        "ক": "i ও ii",
-        "খ": "i ও iii",
-        "গ": "ii ও iii",
-        "ঘ": "i, ii ও iii"
-      },
-      "correct_answer": "ক",
-      "chapter_no": 4,
-      "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
-      "topic_code": "",
-      "topic_name": "",
-      "type_no": null,
-      "type_name": "",
-      "note": "",
-      "answer_explanation": {
-        "full_explanation": "",
-        "final_answer": "",
-        "shortcut": "",
-        "calculator_hacks": "",
-        "steps": [],
-        "has_image": false,
-        "image_url": ""
-      }
-    },
-    {
-      "question_no": 11,
-      "mcq_type": "Simple MCQ",
-      "shared_stem": {
-        "text": "",
-        "has_image": false,
-        "image_description": "",
-        "image_url": ""
-      },
-      "question_text": "কোনটির স্থিতিস্থাপকতা সবচেয়ে কম?",
-      "multi_statements": [],
-      "options": {
-        "ক": "হাড়",
-        "খ": "কাঠ",
-        "গ": "কাচ",
-        "ঘ": "অ্যালুমিনিয়াম"
-      },
-      "correct_answer": "ক",
-      "chapter_no": 5,
-      "chapter_name": "পদার্থের অবস্থা ও চাপ",
-      "topic_code": "",
-      "topic_name": "",
-      "type_no": null,
-      "type_name": "",
-      "note": "",
-      "answer_explanation": {
-        "full_explanation": "",
-        "final_answer": "",
-        "shortcut": "",
-        "calculator_hacks": "",
-        "steps": [],
-        "has_image": false,
-        "image_url": ""
-      }
-    },
-    {
-      "question_no": 12,
-      "mcq_type": "Simple MCQ",
-      "shared_stem": {
-        "text": "উদ্দীপকের আলোকে ১২ ও ১৩নং প্রশ্নের উত্তর দাও :",
-        "has_image": true,
-        "image_description": "বর্তনী: $12\\ \\text{V}$ ব্যাটারি (ঋণাত্মক প্রান্ত $D$ বিন্দুর দিকে, ধনাত্মক প্রান্ত $A$ বিন্দুর দিকে); $D$–$C$ অংশে $R_4 = 2\\ \\Omega$, $C$–$B$ অংশে $R_2 = 4\\ \\Omega$ ও $R_3 = 4\\ \\Omega$ সমান্তরালে, $A$–$B$ অংশে $R_1 = 2\\ \\Omega$",
-        "image_url": "images/mcq_CB22_fig03.png"
-      },
-      "question_text": "D বিন্দুর বিভব পার্থক্য কত?",
-      "multi_statements": [],
-      "options": {
-        "ক": "$0\\text{V}$",
-        "খ": "$4\\text{V}$",
-        "গ": "$8\\text{V}$",
-        "ঘ": "$12\\text{V}$"
-      },
-      "correct_answer": "ক",
-      "chapter_no": 11,
-      "chapter_name": "চল তড়িৎ",
-      "topic_code": "",
-      "topic_name": "",
-      "type_no": null,
-      "type_name": "",
-      "note": "",
-      "answer_explanation": {
-        "full_explanation": "",
-        "final_answer": "",
-        "shortcut": "",
-        "calculator_hacks": "",
-        "steps": [],
-        "has_image": false,
-        "image_url": ""
-      }
-    },
-    {
-      "question_no": 13,
-      "mcq_type": "Multiple Completion MCQ",
-      "shared_stem": {
-        "text": "উদ্দীপকের আলোকে ১২ ও ১৩নং প্রশ্নের উত্তর দাও :",
-        "has_image": true,
-        "image_description": "বর্তনী: $12\\ \\text{V}$ ব্যাটারি (ঋণাত্মক প্রান্ত $D$ বিন্দুর দিকে, ধনাত্মক প্রান্ত $A$ বিন্দুর দিকে); $D$–$C$ অংশে $R_4 = 2\\ \\Omega$, $C$–$B$ অংশে $R_2 = 4\\ \\Omega$ ও $R_3 = 4\\ \\Omega$ সমান্তরালে, $A$–$B$ অংশে $R_1 = 2\\ \\Omega$",
-        "image_url": "images/mcq_CB22_fig03.png"
-      },
-      "question_text": "চিত্রের আলোকে— নিচের কোনটি সঠিক?",
-      "multi_statements": [
-        "i. C বিন্দুর বিভব B বিন্দুর অর্ধেক",
-        "ii. $R_2$ এর প্রবাহমাত্রা $R_3$ এর দ্বিগুণ",
-        "iii. বর্তনীর ক্ষমতা $24\\ \\text{W}$"
-      ],
-      "options": {
-        "ক": "i",
-        "খ": "ii",
-        "গ": "i ও iii",
-        "ঘ": "i, ii ও iii"
-      },
-      "correct_answer": "গ",
-      "chapter_no": 11,
-      "chapter_name": "চল তড়িৎ",
-      "topic_code": "",
-      "topic_name": "",
-      "type_no": null,
-      "type_name": "",
-      "note": "",
-      "answer_explanation": {
-        "full_explanation": "",
-        "final_answer": "",
-        "shortcut": "",
-        "calculator_hacks": "",
-        "steps": [],
-        "has_image": false,
-        "image_url": ""
-      }
-    },
-    {
-      "question_no": 14,
-      "mcq_type": "Simple MCQ",
-      "shared_stem": {
-        "text": "",
-        "has_image": false,
-        "image_description": "",
-        "image_url": ""
-      },
-      "question_text": "বাতাসের প্রবাহ দ্বারা তৈরি বাদ্যযন্ত্র কোনটি?",
-      "multi_statements": [],
-      "options": {
-        "ক": "বেহালা",
-        "খ": "হারমোনিয়াম",
-        "গ": "সেতার",
-        "ঘ": "ঢোল"
-      },
-      "correct_answer": "খ",
-      "chapter_no": 7,
-      "chapter_name": "তরঙ্গ ও শব্দ",
-      "topic_code": "",
-      "topic_name": "",
-      "type_no": null,
-      "type_name": "",
-      "note": "",
-      "answer_explanation": {
-        "full_explanation": "",
-        "final_answer": "",
-        "shortcut": "",
-        "calculator_hacks": "",
-        "steps": [],
-        "has_image": false,
-        "image_url": ""
-      }
-    },
-    {
-      "question_no": 15,
-      "mcq_type": "Simple MCQ",
-      "shared_stem": {
-        "text": "",
-        "has_image": false,
-        "image_description": "",
-        "image_url": ""
-      },
-      "question_text": "স্ক্রু-গজের স্ক্রুয়ের সরণকে কী বলে?",
-      "multi_statements": [],
-      "options": {
-        "ক": "যান্ত্রিক ত্রুটি",
-        "খ": "লঘিষ্ঠ গণন",
-        "গ": "ভার্নিয়ার ধ্রুবক",
-        "ঘ": "পিচ"
-      },
-      "correct_answer": "ঘ",
-      "chapter_no": 1,
-      "chapter_name": "ভৌত রাশি ও পরিমাপ",
-      "topic_code": "",
-      "topic_name": "",
-      "type_no": null,
-      "type_name": "",
-      "note": "",
-      "answer_explanation": {
-        "full_explanation": "",
-        "final_answer": "",
-        "shortcut": "",
-        "calculator_hacks": "",
-        "steps": [],
-        "has_image": false,
-        "image_url": ""
-      }
-    },
-    {
-      "question_no": 16,
-      "mcq_type": "Simple MCQ",
-      "shared_stem": {
-        "text": "",
-        "has_image": false,
-        "image_description": "",
-        "image_url": ""
-      },
-      "question_text": "নিচের কোনটি বল ও বেগের গুণফল?",
-      "multi_statements": [],
-      "options": {
-        "ক": "কাজ",
-        "খ": "শক্তি",
-        "গ": "ক্ষমতা",
-        "ঘ": "ভরবেগ"
-      },
-      "correct_answer": "গ",
-      "chapter_no": 4,
-      "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
-      "topic_code": "",
-      "topic_name": "",
-      "type_no": null,
-      "type_name": "",
-      "note": "",
-      "answer_explanation": {
-        "full_explanation": "",
-        "final_answer": "",
-        "shortcut": "",
-        "calculator_hacks": "",
-        "steps": [],
-        "has_image": false,
-        "image_url": ""
-      }
-    },
-    {
-      "question_no": 17,
-      "mcq_type": "Simple MCQ",
-      "shared_stem": {
-        "text": "",
-        "has_image": false,
-        "image_description": "",
-        "image_url": ""
-      },
-      "question_text": "বিনা বাধায় পড়ন্ত বস্তু $5$ সেকেন্ডে $50$ মিটার পথ অতিক্রম করলে $72$ মিটার পথ অতিক্রম করতে কত সেকেন্ড সময় লাগবে?",
-      "multi_statements": [],
-      "options": {
-        "ক": "$6$",
-        "খ": "$7.2$",
-        "গ": "$9.5$",
-        "ঘ": "$12$"
-      },
-      "correct_answer": "ক",
-      "chapter_no": 2,
-      "chapter_name": "গতি",
-      "topic_code": "T-06",
-      "topic_name": "পড়ন্ত বস্তুর গতি",
-      "type_no": null,
-      "type_name": "",
-      "note": "ছাপানো উত্তর ক ($6$ সেকেন্ড) রাখা হলো; তবে $5$ সেকেন্ডে $50$ মিটার থেকে $g = 4\\ ms^{-2}$ পাওয়া যায়, যা প্রকৃত $g$-এর মানের সাথে মেলে না—প্রশ্নের সংখ্যাগুলো অসঙ্গতিপূর্ণ",
-      "answer_explanation": {
-        "full_explanation": "",
-        "final_answer": "",
-        "shortcut": "",
-        "calculator_hacks": "",
-        "steps": [],
-        "has_image": false,
-        "image_url": ""
-      }
-    },
-    {
-      "question_no": 18,
-      "mcq_type": "Simple MCQ",
-      "shared_stem": {
-        "text": "",
-        "has_image": false,
-        "image_description": "",
-        "image_url": ""
-      },
-      "question_text": "S.I এককে ব্যবহৃত সবচেয়ে ছোট উপসর্গ কোনটি?",
-      "multi_statements": [],
-      "options": {
-        "ক": "পেটা",
-        "খ": "ফেমটো",
-        "গ": "ন্যানো",
-        "ঘ": "মাইক্রো"
-      },
-      "correct_answer": "খ",
-      "chapter_no": 1,
-      "chapter_name": "ভৌত রাশি ও পরিমাপ",
-      "topic_code": "",
-      "topic_name": "",
-      "type_no": null,
-      "type_name": "",
-      "note": "",
-      "answer_explanation": {
-        "full_explanation": "",
-        "final_answer": "",
-        "shortcut": "",
-        "calculator_hacks": "",
-        "steps": [],
-        "has_image": false,
-        "image_url": ""
-      }
-    },
-    {
-      "question_no": 19,
-      "mcq_type": "Multiple Completion MCQ",
-      "shared_stem": {
-        "text": "",
-        "has_image": false,
-        "image_description": "",
-        "image_url": ""
-      },
-      "question_text": "ভূ-পৃষ্ঠের সমুদ্র সমতল থেকে যত উপরে উঠা যায়— নিচের কোনটি সঠিক?",
-      "multi_statements": [
-        "i. বায়ুমণ্ডলের ওজন তত বৃদ্ধি পায়",
-        "ii. বায়ুর ঘনত্ব ততহ্রাস পায়",
-        "iii. বায়ুর চাপ ততহ্রাস পায়"
-      ],
-      "options": {
-        "ক": "i ও ii",
-        "খ": "i ও iii",
-        "গ": "ii ও iii",
-        "ঘ": "i, ii ও iii"
-      },
-      "correct_answer": "গ",
-      "chapter_no": 5,
-      "chapter_name": "পদার্থের অবস্থা ও চাপ",
-      "topic_code": "",
-      "topic_name": "",
-      "type_no": null,
-      "type_name": "",
-      "note": "",
-      "answer_explanation": {
-        "full_explanation": "",
-        "final_answer": "",
-        "shortcut": "",
-        "calculator_hacks": "",
-        "steps": [],
-        "has_image": false,
-        "image_url": ""
-      }
-    },
-    {
-      "question_no": 20,
-      "mcq_type": "Simple MCQ",
-      "shared_stem": {
-        "text": "",
-        "has_image": false,
-        "image_description": "",
-        "image_url": ""
-      },
-      "question_text": "নিচের কোনটির পরিবাহকত্ব বেশি?",
-      "multi_statements": [],
-      "options": {
-        "ক": "তামা",
-        "খ": "রুপা",
-        "গ": "টাংস্টেন",
-        "ঘ": "নাইক্রোম"
-      },
-      "correct_answer": "খ",
-      "chapter_no": 11,
-      "chapter_name": "চল তড়িৎ",
-      "topic_code": "",
-      "topic_name": "",
-      "type_no": null,
-      "type_name": "",
-      "note": "",
-      "answer_explanation": {
-        "full_explanation": "",
-        "final_answer": "",
-        "shortcut": "",
-        "calculator_hacks": "",
-        "steps": [],
-        "has_image": false,
-        "image_url": ""
-      }
-    },
-    {
-      "question_no": 21,
-      "mcq_type": "Simple MCQ",
-      "shared_stem": {
-        "text": "",
-        "has_image": false,
-        "image_description": "",
-        "image_url": ""
-      },
-      "question_text": "কোনো স্লাইড ক্যালিপার্সে ভার্নিয়ার ধ্রুবকের মান $0.005$ সেমি হলে ভার্নিয়ার স্কেলের ভাগ সংখ্যা কত? [প্রধান স্কেলের ক্ষুদ্রতম $1$ ঘর $= 1\\text{mm}$]",
-      "multi_statements": [],
-      "options": {
-        "ক": "$5$",
-        "খ": "$10$",
-        "গ": "$20$",
-        "ঘ": "$200$"
-      },
-      "correct_answer": "গ",
-      "chapter_no": 1,
-      "chapter_name": "ভৌত রাশি ও পরিমাপ",
-      "topic_code": "",
-      "topic_name": "",
-      "type_no": null,
-      "type_name": "",
-      "note": "",
-      "answer_explanation": {
-        "full_explanation": "",
-        "final_answer": "",
-        "shortcut": "",
-        "calculator_hacks": "",
-        "steps": [],
-        "has_image": false,
-        "image_url": ""
-      }
-    },
-    {
-      "question_no": 22,
-      "mcq_type": "Simple MCQ",
-      "shared_stem": {
-        "text": "",
-        "has_image": false,
-        "image_description": "",
-        "image_url": ""
-      },
-      "question_text": "নিচের কোনটির সাথে অবতল দর্পণের অসম্পৃক্ততা আছে?",
-      "multi_statements": [],
-      "options": {
-        "ক": "ভিউ মিরর",
-        "খ": "দাঁত পরীক্ষায়",
-        "গ": "টর্চ লাইটে",
-        "ঘ": "টেলিস্কোপ"
-      },
-      "correct_answer": "ক",
-      "chapter_no": 8,
-      "chapter_name": "আলোর প্রতিফলন",
-      "topic_code": "",
-      "topic_name": "",
-      "type_no": null,
-      "type_name": "",
-      "note": "",
-      "answer_explanation": {
-        "full_explanation": "",
-        "final_answer": "",
-        "shortcut": "",
-        "calculator_hacks": "",
-        "steps": [],
-        "has_image": false,
-        "image_url": ""
-      }
-    },
-    {
-      "question_no": 23,
-      "mcq_type": "Simple MCQ",
-      "shared_stem": {
-        "text": "উদ্দীপকের আলোকে ২৩ ও ২৪নং প্রশ্নের উত্তর দাও :",
-        "has_image": true,
-        "image_description": "তরঙ্গচিত্র: শীর্ষবিন্দু $A$, $B$, $C$, পাদবিন্দু $M$, $N$, অক্ষের উপর $P$, $Q$, $R$, $S$, $T$ বিন্দু; মোট দৈর্ঘ্য $10\\ \\text{cm}$-এ $2.5$টি পূর্ণ তরঙ্গ",
-        "image_url": "images/mcq_CB22_fig04.png"
-      },
-      "question_text": "তরঙ্গটির তরঙ্গদৈর্ঘ্য কত সে. মি.?",
-      "multi_statements": [],
-      "options": {
-        "ক": "$2$",
-        "খ": "$4$",
-        "গ": "$5$",
-        "ঘ": "$10$"
-      },
-      "correct_answer": "খ",
-      "chapter_no": 7,
-      "chapter_name": "তরঙ্গ ও শব্দ",
-      "topic_code": "",
-      "topic_name": "",
-      "type_no": null,
-      "type_name": "",
-      "note": "",
-      "answer_explanation": {
-        "full_explanation": "",
-        "final_answer": "",
-        "shortcut": "",
-        "calculator_hacks": "",
-        "steps": [],
-        "has_image": false,
-        "image_url": ""
-      }
-    },
-    {
-      "question_no": 24,
-      "mcq_type": "Multiple Completion MCQ",
-      "shared_stem": {
-        "text": "উদ্দীপকের আলোকে ২৩ ও ২৪নং প্রশ্নের উত্তর দাও :",
-        "has_image": true,
-        "image_description": "তরঙ্গচিত্র: শীর্ষবিন্দু $A$, $B$, $C$, পাদবিন্দু $M$, $N$, অক্ষের উপর $P$, $Q$, $R$, $S$, $T$ বিন্দু; মোট দৈর্ঘ্য $10\\ \\text{cm}$-এ $2.5$টি পূর্ণ তরঙ্গ",
-        "image_url": "images/mcq_CB22_fig04.png"
-      },
-      "question_text": "চিত্রের কোন বিন্দুতে তরঙ্গ সৃষ্টিকারী কণার শক্তি সর্বাধিক? নিচের কোনটি সঠিক?",
-      "multi_statements": [
-        "i. A, Q",
-        "ii. P, R",
-        "iii. M, C"
-      ],
-      "options": {
-        "ক": "i",
-        "খ": "ii",
-        "গ": "iii",
-        "ঘ": "i, iii"
-      },
-      "correct_answer": "গ",
-      "chapter_no": 7,
-      "chapter_name": "তরঙ্গ ও শব্দ",
-      "topic_code": "",
-      "topic_name": "",
-      "type_no": null,
-      "type_name": "",
-      "note": "",
-      "answer_explanation": {
-        "full_explanation": "",
-        "final_answer": "",
-        "shortcut": "",
-        "calculator_hacks": "",
-        "steps": [],
-        "has_image": false,
-        "image_url": ""
-      }
-    },
-    {
-      "question_no": 25,
-      "mcq_type": "Simple MCQ",
-      "shared_stem": {
-        "text": "",
-        "has_image": false,
-        "image_description": "",
-        "image_url": ""
-      },
-      "question_text": "নিচের কোনটি স্প্রিং ধ্রুবকের একক?",
-      "multi_statements": [],
-      "options": {
-        "ক": "$Nm^{-1}$",
-        "খ": "$Js^{-2}$",
-        "গ": "$kgm^{-2}$",
-        "ঘ": "$Jm^{-2}$"
-      },
-      "correct_answer": "",
-      "chapter_no": 3,
-      "chapter_name": "বল",
-      "topic_code": "",
-      "topic_name": "",
-      "type_no": null,
-      "type_name": "",
-      "note": "উত্তরমালায় * চিহ্নিত (ত্রুটিপূর্ণ); ক ($Nm^{-1}$) ও ঘ ($Jm^{-2}$) উভয়ই স্প্রিং ধ্রুবকের এককের সমান, তাই একাধিক অপশন সঠিক",
-      "answer_explanation": {
-        "full_explanation": "",
-        "final_answer": "",
-        "shortcut": "",
-        "calculator_hacks": "",
-        "steps": [],
-        "has_image": false,
-        "image_url": ""
-      }
-    }
-  ]
+  {
+   "question_no": 2,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "$500\\ \\text{W}$ ক্ষমতার একটি তড়িৎ মোটর দ্বারা $10\\ \\text{sec}$-এ একটি $15\\ \\text{kg}$ ভরের বস্তুকে $20\\ \\text{m}$ উচ্চতায় তোলা হলো। শক্তির অপচয় কত?",
+   "multi_statements": [],
+   "options": {
+    "ক": "$2060\\text{J}$",
+    "খ": "$2940\\text{J}$",
+    "গ": "$5000\\text{J}$",
+    "ঘ": "$7500\\text{J}$"
+   },
+   "correct_answer": "ক",
+   "chapter_no": 4,
+   "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 3,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "তরঙ্গ ভিন্ন ভিন্ন মাধ্যমের ভিতর দিয়ে যাওয়ার সময় নিচের কোনটি অপরিবর্তিত থাকে?",
+   "multi_statements": [],
+   "options": {
+    "ক": "তরঙ্গ দৈর্ঘ্য",
+    "খ": "তরঙ্গ বেগ",
+    "গ": "তরঙ্গ দ্রুতি",
+    "ঘ": "কম্পাঙ্ক"
+   },
+   "correct_answer": "ঘ",
+   "chapter_no": 7,
+   "chapter_name": "তরঙ্গ ও শব্দ",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 4,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "কোন বলের লব্ধি শূন্য হয়?",
+   "multi_statements": [],
+   "options": {
+    "ক": "সাম্যবল",
+    "খ": "অসাম্যবল",
+    "গ": "স্পর্শবল",
+    "ঘ": "অস্পর্শ বল"
+   },
+   "correct_answer": "ক",
+   "chapter_no": 3,
+   "chapter_name": "বল",
+   "topic_code": "T-03",
+   "topic_name": "সাম্য ও অসাম্য বল",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 5,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "অতিক্রান্ত দূরত্ব পরিবর্তনের হারকে কী বলে?",
+   "multi_statements": [],
+   "options": {
+    "ক": "সরণ",
+    "খ": "বেগ",
+    "গ": "দ্রুতি",
+    "ঘ": "ত্বরণ"
+   },
+   "correct_answer": "গ",
+   "chapter_no": 2,
+   "chapter_name": "গতি",
+   "topic_code": "T-04",
+   "topic_name": "গতি সংক্রান্ত বিভিন্ন রাশি",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 6,
+   "mcq_type": "Multiple Completion MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "পরিবাহীর আধান প্রবাহ অপরিবর্তিত রেখে সময় বৃদ্ধি করলে তড়িৎ প্রবাহ— নিচের কোনটি সঠিক?",
+   "multi_statements": [
+    "i. বৃদ্ধি পাবে",
+    "ii. হ্রাস পাবে",
+    "iii. অপরিবর্তিত থাকবে"
+   ],
+   "options": {
+    "ক": "i",
+    "খ": "ii",
+    "গ": "i ও ii",
+    "ঘ": "ii ও iii"
+   },
+   "correct_answer": "খ",
+   "chapter_no": 11,
+   "chapter_name": "চল তড়িৎ",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 7,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "উদ্দীপকের আলোকে ৭ ও ৮নং প্রশ্নের উত্তর দাও :",
+    "has_image": true,
+    "image_description": "বেগ–সময় লেখচিত্র: $O$ থেকে $P$ ($10\\ \\text{s}$, $5\\ ms^{-1}$) পর্যন্ত বেগ সরলরেখায় বাড়ে, $P$ থেকে $Q$ ($20\\ \\text{s}$) পর্যন্ত বেগ স্থির $5\\ ms^{-1}$, $Q$ থেকে $R$ পর্যন্ত বেগ বেড়ে $10\\ ms^{-1}$ হয়",
+    "image_url": "images/mcq_CB22_fig01.png"
+   },
+   "question_text": "দূরত্ব OP-এর মান কত মিটার?",
+   "multi_statements": [],
+   "options": {
+    "ক": "$100$",
+    "খ": "$50$",
+    "গ": "$25$",
+    "ঘ": "$4$"
+   },
+   "correct_answer": "গ",
+   "chapter_no": 2,
+   "chapter_name": "গতি",
+   "topic_code": "T-07",
+   "topic_name": "গতি ও লেখচিত্র",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 8,
+   "mcq_type": "Multiple Completion MCQ",
+   "shared_stem": {
+    "text": "উদ্দীপকের আলোকে ৭ ও ৮নং প্রশ্নের উত্তর দাও :",
+    "has_image": true,
+    "image_description": "বেগ–সময় লেখচিত্র: $O$ থেকে $P$ ($10\\ \\text{s}$, $5\\ ms^{-1}$) পর্যন্ত বেগ সরলরেখায় বাড়ে, $P$ থেকে $Q$ ($20\\ \\text{s}$) পর্যন্ত বেগ স্থির $5\\ ms^{-1}$, $Q$ থেকে $R$ পর্যন্ত বেগ বেড়ে $10\\ ms^{-1}$ হয়",
+    "image_url": "images/mcq_CB22_fig01.png"
+   },
+   "question_text": "উপরের চিত্রে— নিচের কোনটি সঠিক?",
+   "multi_statements": [
+    "i. OP ও PQ তে গাড়ির সমত্বরণ বিদ্যমান",
+    "ii. P, R বিন্দুতে গাড়ির বেগের পরিবর্তন সমান",
+    "iii. দূরত্ব $PQ = 50\\ \\text{m}$"
+   ],
+   "options": {
+    "ক": "ii",
+    "খ": "i ও ii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "correct_answer": "",
+   "chapter_no": 2,
+   "chapter_name": "গতি",
+   "topic_code": "T-07",
+   "topic_name": "গতি ও লেখচিত্র",
+   "type_no": null,
+   "type_name": "",
+   "note": "উত্তরমালায় * চিহ্নিত (ত্রুটিপূর্ণ/বিতর্কিত); ii ও iii সত্য, কিন্তু i-তে PQ অংশে ত্বরণ শূন্য—'সমত্বরণ' বলা যায় কিনা তা অস্পষ্ট, তাই কোনো অপশন নিশ্চিতভাবে সঠিক নয়",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 9,
+   "mcq_type": "Multiple Completion MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "সম্পূর্ণ ঘর আলোকিত হওয়ার কারণ— নিচের কোনটি সঠিক?",
+   "multi_statements": [
+    "i. নিয়মিত প্রতিফলন",
+    "ii. পূর্ণ অভ্যন্তরীণ প্রতিফলন",
+    "iii. ব্যাপ্ত প্রতিফলন"
+   ],
+   "options": {
+    "ক": "i",
+    "খ": "ii",
+    "গ": "iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "correct_answer": "গ",
+   "chapter_no": 8,
+   "chapter_name": "আলোর প্রতিফলন",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 10,
+   "mcq_type": "Multiple Completion MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": true,
+    "image_description": "$m = 2\\ \\text{kg}$ ভরের বস্তু A বিন্দু থেকে পড়ছে; A ভূমি থেকে $60\\ \\text{m}$ উপরে, B বিন্দু A থেকে $40\\ \\text{m}$ নিচে",
+    "image_url": "images/mcq_CB22_fig02.png"
+   },
+   "question_text": "নিচের কোনটি সঠিক?",
+   "multi_statements": [
+    "i. A বিন্দুর বিভবশক্তি $>$ B বিন্দুর বিভবশক্তি",
+    "ii. A বিন্দুতে গতিশক্তি $<$ B বিন্দুতে গতিশক্তি",
+    "iii. A বিন্দুর বিভবশক্তি $=$ B বিন্দুর গতিশক্তি"
+   ],
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "correct_answer": "ক",
+   "chapter_no": 4,
+   "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 11,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "কোনটির স্থিতিস্থাপকতা সবচেয়ে কম?",
+   "multi_statements": [],
+   "options": {
+    "ক": "হাড়",
+    "খ": "কাঠ",
+    "গ": "কাচ",
+    "ঘ": "অ্যালুমিনিয়াম"
+   },
+   "correct_answer": "ক",
+   "chapter_no": 5,
+   "chapter_name": "পদার্থের অবস্থা ও চাপ",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 12,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "উদ্দীপকের আলোকে ১২ ও ১৩নং প্রশ্নের উত্তর দাও :",
+    "has_image": true,
+    "image_description": "বর্তনী: $12\\ \\text{V}$ ব্যাটারি (ঋণাত্মক প্রান্ত $D$ বিন্দুর দিকে, ধনাত্মক প্রান্ত $A$ বিন্দুর দিকে); $D$–$C$ অংশে $R_4 = 2\\ \\Omega$, $C$–$B$ অংশে $R_2 = 4\\ \\Omega$ ও $R_3 = 4\\ \\Omega$ সমান্তরালে, $A$–$B$ অংশে $R_1 = 2\\ \\Omega$",
+    "image_url": "images/mcq_CB22_fig03.png"
+   },
+   "question_text": "D বিন্দুর বিভব পার্থক্য কত?",
+   "multi_statements": [],
+   "options": {
+    "ক": "$0\\text{V}$",
+    "খ": "$4\\text{V}$",
+    "গ": "$8\\text{V}$",
+    "ঘ": "$12\\text{V}$"
+   },
+   "correct_answer": "ক",
+   "chapter_no": 11,
+   "chapter_name": "চল তড়িৎ",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 13,
+   "mcq_type": "Multiple Completion MCQ",
+   "shared_stem": {
+    "text": "উদ্দীপকের আলোকে ১২ ও ১৩নং প্রশ্নের উত্তর দাও :",
+    "has_image": true,
+    "image_description": "বর্তনী: $12\\ \\text{V}$ ব্যাটারি (ঋণাত্মক প্রান্ত $D$ বিন্দুর দিকে, ধনাত্মক প্রান্ত $A$ বিন্দুর দিকে); $D$–$C$ অংশে $R_4 = 2\\ \\Omega$, $C$–$B$ অংশে $R_2 = 4\\ \\Omega$ ও $R_3 = 4\\ \\Omega$ সমান্তরালে, $A$–$B$ অংশে $R_1 = 2\\ \\Omega$",
+    "image_url": "images/mcq_CB22_fig03.png"
+   },
+   "question_text": "চিত্রের আলোকে— নিচের কোনটি সঠিক?",
+   "multi_statements": [
+    "i. C বিন্দুর বিভব B বিন্দুর অর্ধেক",
+    "ii. $R_2$ এর প্রবাহমাত্রা $R_3$ এর দ্বিগুণ",
+    "iii. বর্তনীর ক্ষমতা $24\\ \\text{W}$"
+   ],
+   "options": {
+    "ক": "i",
+    "খ": "ii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "correct_answer": "গ",
+   "chapter_no": 11,
+   "chapter_name": "চল তড়িৎ",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 14,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "বাতাসের প্রবাহ দ্বারা তৈরি বাদ্যযন্ত্র কোনটি?",
+   "multi_statements": [],
+   "options": {
+    "ক": "বেহালা",
+    "খ": "হারমোনিয়াম",
+    "গ": "সেতার",
+    "ঘ": "ঢোল"
+   },
+   "correct_answer": "খ",
+   "chapter_no": 7,
+   "chapter_name": "তরঙ্গ ও শব্দ",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 15,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "স্ক্রু-গজের স্ক্রুয়ের সরণকে কী বলে?",
+   "multi_statements": [],
+   "options": {
+    "ক": "যান্ত্রিক ত্রুটি",
+    "খ": "লঘিষ্ঠ গণন",
+    "গ": "ভার্নিয়ার ধ্রুবক",
+    "ঘ": "পিচ"
+   },
+   "correct_answer": "ঘ",
+   "chapter_no": 1,
+   "chapter_name": "ভৌত রাশি ও পরিমাপ",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 16,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "নিচের কোনটি বল ও বেগের গুণফল?",
+   "multi_statements": [],
+   "options": {
+    "ক": "কাজ",
+    "খ": "শক্তি",
+    "গ": "ক্ষমতা",
+    "ঘ": "ভরবেগ"
+   },
+   "correct_answer": "গ",
+   "chapter_no": 4,
+   "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 17,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "বিনা বাধায় পড়ন্ত বস্তু $5$ সেকেন্ডে $50$ মিটার পথ অতিক্রম করলে $72$ মিটার পথ অতিক্রম করতে কত সেকেন্ড সময় লাগবে?",
+   "multi_statements": [],
+   "options": {
+    "ক": "$6$",
+    "খ": "$7.2$",
+    "গ": "$9.5$",
+    "ঘ": "$12$"
+   },
+   "correct_answer": "ক",
+   "chapter_no": 2,
+   "chapter_name": "গতি",
+   "topic_code": "T-06",
+   "topic_name": "পড়ন্ত বস্তুর গতি",
+   "type_no": null,
+   "type_name": "",
+   "note": "ছাপানো উত্তর ক ($6$ সেকেন্ড) রাখা হলো; তবে $5$ সেকেন্ডে $50$ মিটার থেকে $g = 4\\ ms^{-2}$ পাওয়া যায়, যা প্রকৃত $g$-এর মানের সাথে মেলে না—প্রশ্নের সংখ্যাগুলো অসঙ্গতিপূর্ণ",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 18,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "S.I এককে ব্যবহৃত সবচেয়ে ছোট উপসর্গ কোনটি?",
+   "multi_statements": [],
+   "options": {
+    "ক": "পেটা",
+    "খ": "ফেমটো",
+    "গ": "ন্যানো",
+    "ঘ": "মাইক্রো"
+   },
+   "correct_answer": "খ",
+   "chapter_no": 1,
+   "chapter_name": "ভৌত রাশি ও পরিমাপ",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 19,
+   "mcq_type": "Multiple Completion MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "ভূ-পৃষ্ঠের সমুদ্র সমতল থেকে যত উপরে উঠা যায়— নিচের কোনটি সঠিক?",
+   "multi_statements": [
+    "i. বায়ুমণ্ডলের ওজন তত বৃদ্ধি পায়",
+    "ii. বায়ুর ঘনত্ব ততহ্রাস পায়",
+    "iii. বায়ুর চাপ ততহ্রাস পায়"
+   ],
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "correct_answer": "গ",
+   "chapter_no": 5,
+   "chapter_name": "পদার্থের অবস্থা ও চাপ",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 20,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "নিচের কোনটির পরিবাহকত্ব বেশি?",
+   "multi_statements": [],
+   "options": {
+    "ক": "তামা",
+    "খ": "রুপা",
+    "গ": "টাংস্টেন",
+    "ঘ": "নাইক্রোম"
+   },
+   "correct_answer": "খ",
+   "chapter_no": 11,
+   "chapter_name": "চল তড়িৎ",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 21,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "কোনো স্লাইড ক্যালিপার্সে ভার্নিয়ার ধ্রুবকের মান $0.005$ সেমি হলে ভার্নিয়ার স্কেলের ভাগ সংখ্যা কত? [প্রধান স্কেলের ক্ষুদ্রতম $1$ ঘর $= 1\\text{mm}$]",
+   "multi_statements": [],
+   "options": {
+    "ক": "$5$",
+    "খ": "$10$",
+    "গ": "$20$",
+    "ঘ": "$200$"
+   },
+   "correct_answer": "গ",
+   "chapter_no": 1,
+   "chapter_name": "ভৌত রাশি ও পরিমাপ",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 22,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "নিচের কোনটির সাথে অবতল দর্পণের অসম্পৃক্ততা আছে?",
+   "multi_statements": [],
+   "options": {
+    "ক": "ভিউ মিরর",
+    "খ": "দাঁত পরীক্ষায়",
+    "গ": "টর্চ লাইটে",
+    "ঘ": "টেলিস্কোপ"
+   },
+   "correct_answer": "ক",
+   "chapter_no": 8,
+   "chapter_name": "আলোর প্রতিফলন",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 23,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "উদ্দীপকের আলোকে ২৩ ও ২৪নং প্রশ্নের উত্তর দাও :",
+    "has_image": true,
+    "image_description": "তরঙ্গচিত্র: শীর্ষবিন্দু $A$, $B$, $C$, পাদবিন্দু $M$, $N$, অক্ষের উপর $P$, $Q$, $R$, $S$, $T$ বিন্দু; মোট দৈর্ঘ্য $10\\ \\text{cm}$-এ $2.5$টি পূর্ণ তরঙ্গ",
+    "image_url": "images/mcq_CB22_fig04.png"
+   },
+   "question_text": "তরঙ্গটির তরঙ্গদৈর্ঘ্য কত সে. মি.?",
+   "multi_statements": [],
+   "options": {
+    "ক": "$2$",
+    "খ": "$4$",
+    "গ": "$5$",
+    "ঘ": "$10$"
+   },
+   "correct_answer": "খ",
+   "chapter_no": 7,
+   "chapter_name": "তরঙ্গ ও শব্দ",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 24,
+   "mcq_type": "Multiple Completion MCQ",
+   "shared_stem": {
+    "text": "উদ্দীপকের আলোকে ২৩ ও ২৪নং প্রশ্নের উত্তর দাও :",
+    "has_image": true,
+    "image_description": "তরঙ্গচিত্র: শীর্ষবিন্দু $A$, $B$, $C$, পাদবিন্দু $M$, $N$, অক্ষের উপর $P$, $Q$, $R$, $S$, $T$ বিন্দু; মোট দৈর্ঘ্য $10\\ \\text{cm}$-এ $2.5$টি পূর্ণ তরঙ্গ",
+    "image_url": "images/mcq_CB22_fig04.png"
+   },
+   "question_text": "চিত্রের কোন বিন্দুতে তরঙ্গ সৃষ্টিকারী কণার শক্তি সর্বাধিক? নিচের কোনটি সঠিক?",
+   "multi_statements": [
+    "i. A, Q",
+    "ii. P, R",
+    "iii. M, C"
+   ],
+   "options": {
+    "ক": "i",
+    "খ": "ii",
+    "গ": "iii",
+    "ঘ": "i, iii"
+   },
+   "correct_answer": "গ",
+   "chapter_no": 7,
+   "chapter_name": "তরঙ্গ ও শব্দ",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 25,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "নিচের কোনটি স্প্রিং ধ্রুবকের একক?",
+   "multi_statements": [],
+   "options": {
+    "ক": "$Nm^{-1}$",
+    "খ": "$Js^{-2}$",
+    "গ": "$kgm^{-2}$",
+    "ঘ": "$Jm^{-2}$"
+   },
+   "correct_answer": "",
+   "chapter_no": 3,
+   "chapter_name": "বল",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "উত্তরমালায় * চিহ্নিত (ত্রুটিপূর্ণ); ক ($Nm^{-1}$) ও ঘ ($Jm^{-2}$) উভয়ই স্প্রিং ধ্রুবকের এককের সমান, তাই একাধিক অপশন সঠিক",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  }
+ ]
 }

@@ -1,0 +1,900 @@
+{
+  "metadata": {
+    "subject": "পদার্থবিজ্ঞান",
+    "paper": "",
+    "source": "যশোর বোর্ড",
+    "year": "২০১৯",
+    "exam_type": "বোর্ড বহুনির্বাচনি",
+    "total_marks": 25,
+    "time": "২৫ মিনিট"
+  },
+  "questions": [
+    {
+      "question_no": 1,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "নিউটনের প্রথম সূত্র পদার্থের কোন ধর্মকে প্রকাশ করে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "বল",
+        "খ": "জড়তা",
+        "গ": "ত্বরণ",
+        "ঘ": "বেগ"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 3,
+      "chapter_name": "বল",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 2,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "$1$ পেটামিটার কত মিটারের সমান?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$10^{9}$",
+        "খ": "$10^{12}$",
+        "গ": "$10^{15}$",
+        "ঘ": "$10^{18}$"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 1,
+      "chapter_name": "ভৌত রাশি ও পরিমাপ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 3,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "কোন পদার্থের আপেক্ষিক তাপ সবচেয়ে বেশি?",
+      "multi_statements": [],
+      "options": {
+        "ক": "বরফ",
+        "খ": "জলীয় বাষ্প",
+        "গ": "তামা",
+        "ঘ": "রুপা"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 6,
+      "chapter_name": "বস্তুর উপর তাপের প্রভাব",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 4,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "অপটিক্যাল ফাইবার পদার্থের প্রতিসরণাঙ্ক কত?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$1.33$",
+        "খ": "$1.50$",
+        "গ": "$1.70$",
+        "ঘ": "$2.25$"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 9,
+      "chapter_name": "আলোর প্রতিসরণ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 5,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "নিচের কোন আইসোটোপটি ক্যান্সার চিকিৎসায় ব্যবহৃত হয়?",
+      "multi_statements": [],
+      "options": {
+        "ক": "কার্বন – $14$",
+        "খ": "ফসফরাস – $32$",
+        "গ": "কোবাল্ট – $60$",
+        "ঘ": "আয়োডিন – $131$"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 13,
+      "chapter_name": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 6,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "নিচের তথ্যের আলোকে ৬নং প্রশ্নের উত্তর দাও :",
+        "has_image": true,
+        "image_description": "ঘন মাধ্যম (নিচে) থেকে হালকা মাধ্যমে (উপরে) আপতিত রশ্মি বিভেদতল বরাবর প্রতিসরিত হয়েছে; আপতিত রশ্মি ও বিভেদতলের মধ্যবর্তী কোণ $48^\\circ$ চিহ্নিত",
+        "image_url": "images/mcq_JB19_fig01.png"
+      },
+      "question_text": "ক্রান্তি কোণের মান কত?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$42^\\circ$",
+        "খ": "$48^\\circ$",
+        "গ": "$90^\\circ$",
+        "ঘ": "$132^\\circ$"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 9,
+      "chapter_name": "আলোর প্রতিসরণ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 7,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "নিচের উদ্দীপকের আলোকে ৭ ও ৮নং প্রশ্নের উত্তর দাও :",
+        "has_image": true,
+        "image_description": "A বস্তুতে $+10\\text{C}$ ও B বস্তুতে $+20\\text{C}$ আধান, কেন্দ্রদ্বয়ের দূরত্ব $50\\ \\text{cm}$, পারস্পরিক বল $F$, $C = 9 \\times 10^{9}\\ \\text{Nm}^{2}\\text{C}^{-2}$",
+        "image_url": "images/mcq_JB19_fig02.png"
+      },
+      "question_text": "$F$ এর মান কত?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$7.8 \\times 10^{8}\\ \\text{N}$",
+        "খ": "$3.6 \\times 10^{10}\\ \\text{N}$",
+        "গ": "$3.6 \\times 10^{12}\\ \\text{N}$",
+        "ঘ": "$7.2 \\times 10^{12}\\ \\text{N}$"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 10,
+      "chapter_name": "স্থির তড়িৎ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 8,
+      "mcq_type": "Multiple Completion MCQ",
+      "shared_stem": {
+        "text": "নিচের উদ্দীপকের আলোকে ৭ ও ৮নং প্রশ্নের উত্তর দাও :",
+        "has_image": true,
+        "image_description": "A বস্তুতে $+10\\text{C}$ ও B বস্তুতে $+20\\text{C}$ আধান, কেন্দ্রদ্বয়ের দূরত্ব $50\\ \\text{cm}$, পারস্পরিক বল $F$, $C = 9 \\times 10^{9}\\ \\text{Nm}^{2}\\text{C}^{-2}$",
+        "image_url": "images/mcq_JB19_fig02.png"
+      },
+      "question_text": "উদ্দীপকের— নিচের কোনটি সঠিক?",
+      "multi_statements": [
+        "i. A ও B বস্তুদ্বয়কে স্পর্শ করিয়ে পূর্বস্থানে ফিরিয়ে আনলে $F$ বৃদ্ধি পাবে",
+        "ii. স্থানটিতে জলীয় বাষ্পের পরিমাণ বৃদ্ধি পেলে $F$ বৃদ্ধি পাবে।",
+        "iii. বস্তুদ্বয়ের আধানের গুণফল এবং মধ্যবর্তী দূরত্ব দ্বিগুণ করা হলে $F$ অপরিবর্তিত থাকে।"
+      ],
+      "options": {
+        "ক": "i",
+        "খ": "i ও ii",
+        "গ": "i ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 10,
+      "chapter_name": "স্থির তড়িৎ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 9,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "ভোল্টমিটারের সাহায্যে একটি ড্রাইসেলের দুইপ্রান্তের বিভব পার্থক্য পাওয়া গেল $12\\ \\text{V}$, কোষটি দিয়ে বালব জ্বালানো হলে $10\\ \\text{C}$ আধান প্রবাহিত হলো। কৃতকাজের পরিমাণ কত?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$1.2\\ \\text{J}$",
+        "খ": "$2\\ \\text{J}$",
+        "গ": "$22\\ \\text{J}$",
+        "ঘ": "$120\\ \\text{J}$"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 11,
+      "chapter_name": "চল তড়িৎ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 10,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "নিচের তথ্যের আলোকে ১০ ও ১১নং প্রশ্নের উত্তর দাও :\nনিচের সারণিতে $5\\ \\text{sec}$ পর পর গাড়ির বেগ দেওয়া হলো—\n$$ \\begin{array}{|c|c|c|c|c|c|c|c|} \\hline \\text{সময় (s)} & 0 & 5 & 10 & 15 & 20 & 25 & 30 \\\\ \\hline \\text{বেগ (m s}^{-1}\\text{)} & 0 & 20 & 40 & 60 & 60 & 50 & 40 \\\\ \\hline \\end{array} $$",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "প্রথম $10$ সেকেন্ডে গাড়িটির অতিক্রান্ত দূরত্ব কত মিটার?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$38$",
+        "খ": "$42$",
+        "গ": "$162$",
+        "ঘ": "$200$"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 2,
+      "chapter_name": "গতি",
+      "topic_code": "T-06",
+      "topic_name": "লেখচিত্র ও ছক",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 11,
+      "mcq_type": "Multiple Completion MCQ",
+      "shared_stem": {
+        "text": "নিচের তথ্যের আলোকে ১০ ও ১১নং প্রশ্নের উত্তর দাও :\nনিচের সারণিতে $5\\ \\text{sec}$ পর পর গাড়ির বেগ দেওয়া হলো—\n$$ \\begin{array}{|c|c|c|c|c|c|c|c|} \\hline \\text{সময় (s)} & 0 & 5 & 10 & 15 & 20 & 25 & 30 \\\\ \\hline \\text{বেগ (m s}^{-1}\\text{)} & 0 & 20 & 40 & 60 & 60 & 50 & 40 \\\\ \\hline \\end{array} $$",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "গাড়িটির— নিচের কোনটি সঠিক?",
+      "multi_statements": [
+        "i. সমবেগে অতিক্রান্ত দূরত্ব $12\\ \\text{m}$",
+        "ii. শেষ $10$ সেকেন্ডে মন্দন $2\\ \\text{m s}^{-2}$",
+        "iii. আদি ভরবেগ শূন্য"
+      ],
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 2,
+      "chapter_name": "গতি",
+      "topic_code": "T-06",
+      "topic_name": "লেখচিত্র ও ছক",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 12,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "সমতল দর্পণ থেকে কোনো বস্তুর দূরত্ব $2\\ \\text{m}$ হলে বস্তু থেকে প্রতিবিম্বের দূরত্ব কত?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$1\\ \\text{m}$",
+        "খ": "$2\\ \\text{m}$",
+        "গ": "$3\\ \\text{m}$",
+        "ঘ": "$4\\ \\text{m}$"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 8,
+      "chapter_name": "আলোর প্রতিফলন",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 13,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "আপেক্ষিক রোধের ক্ষেত্রে নিচের কোনটি সঠিক?",
+      "multi_statements": [],
+      "options": {
+        "ক": "তামা $>$ টাংস্টেন $<$ নাইক্রোম",
+        "খ": "তামা $>$ টাংস্টেন $>$ নাইক্রোম",
+        "গ": "নাইক্রোম $>$ টাংস্টেন $>$ তামা",
+        "ঘ": "টাংস্টেন $>$ নাইক্রোম $>$ তামা"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 11,
+      "chapter_name": "চল তড়িৎ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 14,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "$1\\text{kWh} =$ কত জুল?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$3.6 \\times 10^{5}$",
+        "খ": "$3.6 \\times 10^{6}$",
+        "গ": "$3.6 \\times 10^{7}$",
+        "ঘ": "$3.6 \\times 10^{8}$"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 4,
+      "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 15,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "পর পর দুইটি তরঙ্গ শীর্ষের দূরত্ব $2\\ \\text{cm}$ একটি তরঙ্গ শীর্ষ ও পরবর্তী তরঙ্গ পাদের দূরত্ব কত সে.মি.?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$2$",
+        "খ": "$1.5$",
+        "গ": "$1$",
+        "ঘ": "$0.5$"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 7,
+      "chapter_name": "তরঙ্গ ও শব্দ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 16,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "একটি অবতল দর্পণের ফোকাস দূরত্ব $10$ সে.মি. দর্পণটির বক্রতার কেন্দ্রে লক্ষ্যবস্তু স্থাপন করলে প্রতিবিম্বের দূরত্ব কত হবে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$0.08$ সে.মি.",
+        "খ": "$12$ সে.মি",
+        "গ": "$12.5$ সে.মি",
+        "ঘ": "$20$ সে.মি"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 8,
+      "chapter_name": "আলোর প্রতিফলন",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 17,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "থোরিয়ামের সাথে নিচের কোনটি মিশালে ঘড়ির কাঁটা অন্ধকারে জ্বল জ্বল করে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "ফেরাস সালফাইড",
+        "খ": "জিংক সালফাইড",
+        "গ": "কিউপ্রাস সালফাইড",
+        "ঘ": "সোডিয়াম সালফাইড"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 13,
+      "chapter_name": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 18,
+      "mcq_type": "Multiple Completion MCQ",
+      "shared_stem": {
+        "text": "নিচের উদ্দীপকটি লক্ষ করে ১৮নং প্রশ্নের উত্তর দাও :",
+        "has_image": true,
+        "image_description": "ট্রান্সফরমার: মুখ্যকুণ্ডলীতে এসি উৎস $E_p$, গৌণকুণ্ডলীর প্রান্তে Output $E_s$; গৌণকুণ্ডলীর পাকসংখ্যা মুখ্যকুণ্ডলীর চেয়ে বেশি",
+        "image_url": "images/mcq_JB19_fig03.png"
+      },
+      "question_text": "ট্রান্সফরমারটির— নিচের কোনটি সঠিক?",
+      "multi_statements": [
+        "i. $E_s > E_p$",
+        "ii. ব্যবহার দেখা যায় শিল্প কারখানায়",
+        "iii. $\\frac{E_p}{E_s} > \\frac{I_p}{I_s}$"
+      ],
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 12,
+      "chapter_name": "তড়িতের চৌম্বক ক্রিয়া",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "ছাপানো উত্তরমালায় ঘ (i, ii ও iii) দেওয়া হলেও iii সঠিক নয়: আদর্শ ট্রান্সফরমারে $E_p/E_s = I_s/I_p$ এবং $E_s > E_p$ হলে $E_p/E_s < 1 < I_p/I_s$, অর্থাৎ ছাপানো অসমতাটি উল্টো; প্রশ্নটি ত্রুটিপূর্ণ",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 19,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "ওজনের মাত্রা কোনটি?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$MLT^{-2}$",
+        "খ": "$MLT^{-1}$",
+        "গ": "$ML^{-2}T^{-2}$",
+        "ঘ": "$M^{-1}LT^{-2}$"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 1,
+      "chapter_name": "ভৌত রাশি ও পরিমাপ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 20,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "পৃথিবীপৃষ্ঠে প্রতি বর্গমিটারে বায়ুর চাপ কত?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$10^{4}\\ \\text{N}$",
+        "খ": "$10^{5}\\ \\text{N}$",
+        "গ": "$10^{6}\\ \\text{N}$",
+        "ঘ": "$10^{7}\\ \\text{N}$"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 5,
+      "chapter_name": "পদার্থের অবস্থা ও চাপ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 21,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "নিচের কোনটির কারণে চোখের মধ্যে আলোর প্রতিফলন ঘটে না?",
+      "multi_statements": [],
+      "options": {
+        "ক": "কৃষ্ণমণ্ডল",
+        "খ": "আইরিশ",
+        "গ": "শ্বেতমণ্ডল",
+        "ঘ": "কর্ণিয়া"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 9,
+      "chapter_name": "আলোর প্রতিসরণ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 22,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "যদি ${}_{a}\\mu_{b} = 1.52$ এবং $\\angle i = 60^\\circ$ হলে $\\angle r = ?$",
+      "multi_statements": [],
+      "options": {
+        "ক": "$30.73$",
+        "খ": "$31.73$",
+        "গ": "$32.73$",
+        "ঘ": "$34.73$"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 9,
+      "chapter_name": "আলোর প্রতিসরণ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 23,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "একটি দর্পণের রৈখিক বিবর্ধন সর্বদা এক অপেক্ষা ছোট। উক্ত দর্পণে বিম্ব হয়—",
+      "multi_statements": [],
+      "options": {
+        "ক": "সদ",
+        "খ": "সোজা",
+        "গ": "উল্টো",
+        "ঘ": "বিবর্ধিত"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 8,
+      "chapter_name": "আলোর প্রতিফলন",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 24,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "কিডনির ধমনীর অবস্থা বুঝার জন্য ডাক্তার নিচের কোন পরীক্ষা করার জন্য পরামর্শ দেন?",
+      "multi_statements": [],
+      "options": {
+        "ক": "এনজিওগ্রাফি",
+        "খ": "ইটিটি",
+        "গ": "এমআরআই",
+        "ঘ": "আল্ট্রাসনোগ্রাফি"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 14,
+      "chapter_name": "জীবন বাঁচাতে পদার্থবিজ্ঞান",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 25,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "শব্দের তীব্রতা $I$ এবং তরঙ্গের বিস্তার $A$ হলে নিচের কোনটি সঠিক?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$AI = 1$",
+        "খ": "$A \\propto \\sqrt{I}$",
+        "গ": "$A \\propto \\frac{1}{\\sqrt{I}}$",
+        "ঘ": "$A \\propto \\frac{1}{I}$"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 7,
+      "chapter_name": "তরঙ্গ ও শব্দ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    }
+  ]
+}

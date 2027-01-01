@@ -1,0 +1,908 @@
+{
+  "metadata": {
+    "subject": "পদার্থবিজ্ঞান",
+    "paper": "",
+    "source": "চট্টগ্রাম বোর্ড",
+    "year": "২০১৯",
+    "exam_type": "বোর্ড বহুনির্বাচনি",
+    "total_marks": 25,
+    "time": "২৫ মিনিট"
+  },
+  "questions": [
+    {
+      "question_no": 1,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "সম্পূর্ণ ঘর আলোকিত হয় নিচের কোনটির কারণে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "নিয়মিত প্রতিফলন",
+        "খ": "পূর্ণ অভ্যন্তরীণ প্রতিফলন",
+        "গ": "ব্যাপ্ত প্রতিফলন",
+        "ঘ": "প্রতিসরণ"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 8,
+      "chapter_name": "আলোর প্রতিফলন",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 2,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": true,
+        "image_description": "বিন্দু লক্ষ্যবস্তু B (ঊর্ধ্বমুখী তীরচিহ্নসহ), অবতল দর্পণ MM' (P মেরু), প্রধান অক্ষ XY-তে C ও F বিন্দু; B বিন্দু F ও P-এর মাঝে অক্ষের উপরে",
+        "image_url": "images/mcq_CtgB19_fig01.png"
+      },
+      "question_text": "উপরের চিত্রের তথ্যের আলোকে কোনটি সঠিক?",
+      "multi_statements": [],
+      "options": {
+        "ক": "প্রতিফলিত রশ্মি অপসারী রশ্মিতে পরিণত করে",
+        "খ": "B -এর বিম্বের জন্য কমপক্ষে দুটি রশ্মি লাগবে",
+        "গ": "PC - কে ফোকাস দূরত্ব বলা হয়",
+        "ঘ": "XY- কে গৌণ অক্ষ বলা হয়"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 8,
+      "chapter_name": "আলোর প্রতিফলন",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 3,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "নিচের তথ্যের আলোকে ৩ ও ৪নং প্রশ্নের উত্তর দাও : দশম শ্রেণির একজন শিক্ষার্থী $1.5\\ \\text{m}$ দৈর্ঘ্যের তক্তাকে উচ্চতা কম-বেশি করে থামা ঘড়ির সাহায্যে মার্বেলের পতনের সময় $0.3\\ \\text{s}$ এবং $0.2\\ \\text{s}$ নির্ণয় করলো। আবার সে স্লাইড ক্যালিপার্স ও স্ক্রু-গজ নিয়ে দেখলো, ভার্নিয়ার স্কেলের $20$ ভাগ প্রধান স্কেলের $19\\ \\text{mm}$ দাগের সাথে মিলে যায় এবং $50$ ভাগের বৃত্তাকার স্কেলটি এক পাক ঘুরালে রৈখিক স্কেল বরাবর $0.5\\ \\text{mm}$ সরণ ঘটে। সে তারের ব্যাস নির্ণয় করে এর ক্ষেত্রফল নির্ণয় করল।",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "মার্বেলটির গড় দ্রুতি কত হবে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$3\\ \\text{m}\\ \\text{s}^{-1}$",
+        "খ": "$5\\ \\text{m}\\ \\text{s}^{-1}$",
+        "গ": "$6.25\\ \\text{m}\\ \\text{s}^{-1}$",
+        "ঘ": "$7.5\\ \\text{m}\\ \\text{s}^{-1}$"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 2,
+      "chapter_name": "গতি",
+      "topic_code": "T-03",
+      "topic_name": "দ্রুতি, বেগ, গড়বেগ",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 4,
+      "mcq_type": "Multiple Completion MCQ",
+      "shared_stem": {
+        "text": "নিচের তথ্যের আলোকে ৩ ও ৪নং প্রশ্নের উত্তর দাও : দশম শ্রেণির একজন শিক্ষার্থী $1.5\\ \\text{m}$ দৈর্ঘ্যের তক্তাকে উচ্চতা কম-বেশি করে থামা ঘড়ির সাহায্যে মার্বেলের পতনের সময় $0.3\\ \\text{s}$ এবং $0.2\\ \\text{s}$ নির্ণয় করলো। আবার সে স্লাইড ক্যালিপার্স ও স্ক্রু-গজ নিয়ে দেখলো, ভার্নিয়ার স্কেলের $20$ ভাগ প্রধান স্কেলের $19\\ \\text{mm}$ দাগের সাথে মিলে যায় এবং $50$ ভাগের বৃত্তাকার স্কেলটি এক পাক ঘুরালে রৈখিক স্কেল বরাবর $0.5\\ \\text{mm}$ সরণ ঘটে। সে তারের ব্যাস নির্ণয় করে এর ক্ষেত্রফল নির্ণয় করল।",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "উদ্দীপকের তথ্যের আলোকে— নিচের কোনটি সঠিক?",
+      "multi_statements": [
+        "i. স্ক্রু-গজ, স্লাইড ক্যালিপার্সের চেয়ে $5$ গুণ বেশি সূক্ষ্ম",
+        "ii. তারের ক্ষেত্রফলের ত্রুটির পরিমাণ ব্যাসের মানের উপর নির্ভর করে না",
+        "iii. লঘিষ্ঠ গণনের মান $10\\ \\mu\\text{m}$"
+      ],
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 1,
+      "chapter_name": "ভৌত রাশি ও পরিমাপ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 5,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": true,
+        "image_description": "অবতল লেন্স, প্রধান অক্ষ XY, বামে C₁, F₁ ও ডানে F₂, C₂, লেন্সের কেন্দ্র O; বামে Q লক্ষ্যবস্তু (P বিন্দুতে ঊর্ধ্বমুখী তীর) থেকে অনুভূমিক রশ্মি লেন্সের M বিন্দুতে আপতিত",
+        "image_url": "images/mcq_CtgB19_fig02.png"
+      },
+      "question_text": "উপরের চিত্রের আলোকে কোনটি সঠিক?",
+      "multi_statements": [],
+      "options": {
+        "ক": "প্রতিবিম্ব সব সময় বিবর্ধিত হবে",
+        "খ": "ফোকাস দূরত্ব ঋণাত্মক হবে",
+        "গ": "প্রতিসরিত রশ্মি $F_2$ -এর মধ্য দিয়ে যাবে",
+        "ঘ": "$F_2O$ কে বক্রতার ব্যাসার্ধ বলা হয়"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 9,
+      "chapter_name": "আলোর প্রতিসরণ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 6,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "কোন যন্ত্রে ট্রান্সডিউসার দেখা যায়?",
+      "multi_statements": [],
+      "options": {
+        "ক": "আল্ট্রাসনোগ্রাফি",
+        "খ": "X-ray",
+        "গ": "এন্ডোসকোপি",
+        "ঘ": "MRI"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 14,
+      "chapter_name": "জীবন বাঁচাতে পদার্থবিজ্ঞান",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 7,
+      "mcq_type": "Multiple Completion MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "এনজিওগ্রাফি ব্যবহার করা হয়— নিচের কোনটি সঠিক?",
+      "multi_statements": [
+        "i. জরায়ুর টিউমার নির্ণয়ে",
+        "ii. হৃৎপিণ্ডের ধমনীতে রোগ নির্ণয়ে",
+        "iii. শিরার ব্লক নির্ণয়ে"
+      ],
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 14,
+      "chapter_name": "জীবন বাঁচাতে পদার্থবিজ্ঞান",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 8,
+      "mcq_type": "Multiple Completion MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": true,
+        "image_description": "বিস্তার বনাম দূরত্বের তরঙ্গ লেখ: শীর্ষ B, F, J, N; অন্যান্য বিন্দু A, C, D, E, G, H, I, K, L, M, O; শুরু থেকে J-এর উল্লম্ব রেখা পর্যন্ত দূরত্ব 10 m",
+        "image_url": "images/mcq_CtgB19_fig03.png"
+      },
+      "question_text": "উপরের চিত্রের আলোকে তরঙ্গটির— নিচের কোনটি সঠিক?",
+      "multi_statements": [
+        "i. তরঙ্গ দৈর্ঘ্য $4.44\\ \\text{m}$",
+        "ii. B ও N সমদশাসম্পন্ন",
+        "iii. প্রকৃতি অনুপ্রস্থ তরঙ্গ"
+      ],
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 7,
+      "chapter_name": "তরঙ্গ ও শব্দ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 9,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": true,
+        "image_description": "চিত্র : A: ডিজিটাল (বর্গাকার) সংকেতের লেখ; চিত্র : B: ডায়োডের প্রতীক; চিত্র : C: ট্রানজিস্টরের প্রতীক (বৃত্তে তিনটি প্রান্ত ও তীরচিহ্ন)",
+        "image_url": "images/mcq_CtgB19_fig04.png"
+      },
+      "question_text": "চিত্র : A -এর ক্ষেত্রে নিচের কোনটি সঠিক?",
+      "multi_statements": [],
+      "options": {
+        "ক": "নিরবচ্ছিন্নভাবে পরিবর্তিত হয়",
+        "খ": "ছিন্নায়িত মানে পরিবর্তিত হতে পারে",
+        "গ": "ক্রস কানেকশন হতে পারে",
+        "ঘ": "বাঁচিয়ে রাখতে পুনর্বিবর্ধন করতে হয়"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 13,
+      "chapter_name": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 10,
+      "mcq_type": "Multiple Completion MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": true,
+        "image_description": "চিত্র : A: ডিজিটাল (বর্গাকার) সংকেতের লেখ; চিত্র : B: ডায়োডের প্রতীক; চিত্র : C: ট্রানজিস্টরের প্রতীক (বৃত্তে তিনটি প্রান্ত ও তীরচিহ্ন)",
+        "image_url": "images/mcq_CtgB19_fig04.png"
+      },
+      "question_text": "চিত্র : B এবং চিত্র : C-এর তথ্যের আলোকে— নিচের কোনটি সঠিক?",
+      "multi_statements": [
+        "i. চিত্র : B একমুখিকারক হিসেবে কাজ করে",
+        "ii. চিত্র : C তড়িৎ প্রবাহ ও ভোল্টেজকে রূপান্তর করতে পারে",
+        "iii. চিত্র : C উচ্চ দ্রুতি সুইচ হিসেবে কাজ করে"
+      ],
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 13,
+      "chapter_name": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 11,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "শক্তির মাত্রা কোনটি?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$ML^{2}T^{-3}$",
+        "খ": "$ML^{2}T^{-2}$",
+        "গ": "$MLT^{-2}$",
+        "ঘ": "$MLT^{-1}$"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 1,
+      "chapter_name": "ভৌত রাশি ও পরিমাপ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 12,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "নিচের কোন রাশিটি ছাড়া হুকের সূত্র অকার্যকর হবে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "বস্তুর পীড়ন",
+        "খ": "স্থিতিস্থাপক গুণাঙ্ক",
+        "গ": "বস্তুর বিকৃতি",
+        "ঘ": "স্থিতিস্থাপক সীমা"
+      },
+      "correct_answer": "",
+      "chapter_no": 5,
+      "chapter_name": "পদার্থের অবস্থা ও চাপ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "উত্তরমালায় * চিহ্নিত (ত্রুটিপূর্ণ/বিতর্কিত); হুকের সূত্রে পীড়ন, বিকৃতি ও স্থিতিস্থাপক সীমা সবই প্রাসঙ্গিক — একটিমাত্র সঠিক অপশন নির্দিষ্ট করা যায় না",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 13,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "এভারেস্ট পর্বতশৃঙ্গের উপর বায়ুমণ্ডলীয় পারদ চাপ কত হবে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$76\\ \\text{cm}$",
+        "খ": "$53.2\\ \\text{cm}$",
+        "গ": "$24\\ \\text{cm}$",
+        "ঘ": "$22.8\\ \\text{cm}$"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 5,
+      "chapter_name": "পদার্থের অবস্থা ও চাপ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 14,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "একটি তড়িচ্চালক শক্তি $10\\ \\text{V}$ এবং অভ্যন্তরীণ রোধ $1\\Omega$। $2\\Omega$ এবং $4\\Omega$ মানের রোধ দুটি শ্রেণি এবং সমান্তরালে পৃথকভাবে বর্তনীর সাথে যুক্ত করলে তড়িৎ প্রবাহের পার্থক্য কত হবে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$\\frac{40}{7}\\ \\text{A}$",
+        "খ": "$\\frac{30}{7}\\ \\text{A}$",
+        "গ": "$\\frac{20}{7}\\ \\text{A}$",
+        "ঘ": "$\\frac{10}{7}\\ \\text{A}$"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 11,
+      "chapter_name": "চল তড়িৎ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 15,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "স্পন্দনরত কণার গতির সামগ্রিক অবস্থাকে কি বলে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "দশা",
+        "খ": "বিস্তার",
+        "গ": "পর্যায়কাল",
+        "ঘ": "কম্পাঙ্ক"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 7,
+      "chapter_name": "তরঙ্গ ও শব্দ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 16,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "নিচের কোন শর্তটি পড়ন্ত বস্তুর সূত্রের ক্ষেত্রে বেশি গুরুত্বপূর্ণ?",
+      "multi_statements": [],
+      "options": {
+        "ক": "স্থির অবস্থান থেকে পড়া",
+        "খ": "বেগ সময়ের সমানুপাতিক",
+        "গ": "বায়ু অপরিহার্য",
+        "ঘ": "দূরত্ব সময়ের বর্গের সমানুপাতিক"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 2,
+      "chapter_name": "গতি",
+      "topic_code": "T-07",
+      "topic_name": "মুক্ত পতন ও খাড়া নিক্ষেপ",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 17,
+      "mcq_type": "Multiple Completion MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "তীর ধনুকের তারকে টেনে রাখলে সৃষ্টি হয়— নিচের কোনটি সঠিক?",
+      "multi_statements": [
+        "i. বিভব শক্তি",
+        "ii. সাম্য বল",
+        "iii. পীড়ন"
+      ],
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 4,
+      "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 18,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "সুমন কর্দমাক্ত রাস্তায় হাঁটতে গিয়ে পড়ে গেলে কোন ঘর্ষণের সৃষ্টি হয়?",
+      "multi_statements": [],
+      "options": {
+        "ক": "পিছলানো ঘর্ষণ",
+        "খ": "আবর্ত ঘর্ষণ",
+        "গ": "প্রবাহী ঘর্ষণ",
+        "ঘ": "স্থিতি ঘর্ষণ"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 3,
+      "chapter_name": "বল",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 19,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "জড়তার পরিমাপ কোনটি?",
+      "multi_statements": [],
+      "options": {
+        "ক": "গতি",
+        "খ": "স্থিতি",
+        "গ": "ভর",
+        "ঘ": "বল"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 3,
+      "chapter_name": "বল",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 20,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "কোনো পদার্থের মোট তাপের পরিমাণ অণুগুলোর মোট গতিশক্তির সাথে কিভাবে সম্পর্কযুক্ত?",
+      "multi_statements": [],
+      "options": {
+        "ক": "সমানুপাতিক",
+        "খ": "ব্যস্তানুপাতিক",
+        "গ": "বর্গের সমানুপাতিক",
+        "ঘ": "বর্গের ব্যস্তানুপাতিক"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 6,
+      "chapter_name": "বস্তুর উপর তাপের প্রভাব",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 21,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "তড়িৎ আধানরূপে শক্তি সঞ্চয় করে রাখার যান্ত্রিক কৌশলকে কী বলে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "বিভব",
+        "খ": "ডায়োড",
+        "গ": "ধারক",
+        "ঘ": "ব্যাটারি"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 10,
+      "chapter_name": "স্থির তড়িৎ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 22,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "কোনো তড়িৎক্ষেত্রের কোনো বিন্দুতে $15\\ \\text{C}$ এর একটি আহিত বস্তু স্থাপন করে ঐ বিন্দুতে তড়িৎ তীব্রতার মান $20\\ \\text{NC}^{-1}$ পেতে হলে কত বল প্রয়োগ করতে হবে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$0.75\\ \\text{N}$",
+        "খ": "$1.33\\ \\text{N}$",
+        "গ": "$5\\ \\text{N}$",
+        "ঘ": "$300\\ \\text{N}$"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 10,
+      "chapter_name": "স্থির তড়িৎ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 23,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "নির্দিষ্ট তাপমাত্রায় কোন শর্তের উপর আপেক্ষিক রোধ নির্ভর করে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "ভৌত অবস্থার উপর",
+        "খ": "তাপের উপর",
+        "গ": "পরিবাহীর উপাদানের উপর",
+        "ঘ": "পরিবাহীর বিশুদ্ধতার উপর"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 11,
+      "chapter_name": "চল তড়িৎ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 24,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "কম্যুটেটর কি দিয়ে তৈরি করা হয়?",
+      "multi_statements": [],
+      "options": {
+        "ক": "অ্যালুমিনিয়াম",
+        "খ": "তামা",
+        "গ": "ইস্পাত",
+        "ঘ": "লোহা"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 12,
+      "chapter_name": "তড়িতের চৌম্বক ক্রিয়া",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 25,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "একটি ট্রান্সফরমারের মুখ্যকুণ্ডলীর পাকসংখ্যা $50$ এবং তড়িৎ প্রবাহ $5\\text{A}$। গৌণকুণ্ডলীর পাকসংখ্যা $500$ হলে গৌণকুণ্ডলীর তড়িৎ প্রবাহ কত হবে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$5000\\ \\text{A}$",
+        "খ": "$50\\ \\text{A}$",
+        "গ": "$2\\text{A}$",
+        "ঘ": "$0.5\\ \\text{A}$"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 12,
+      "chapter_name": "তড়িতের চৌম্বক ক্রিয়া",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    }
+  ]
+}

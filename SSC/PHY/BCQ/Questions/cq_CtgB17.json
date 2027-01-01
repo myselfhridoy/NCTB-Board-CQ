@@ -1,0 +1,740 @@
+{
+  "metadata": {
+    "subject": "পদার্থবিজ্ঞান",
+    "paper": "",
+    "source": "চট্টগ্রাম বোর্ড",
+    "year": "২০১৭",
+    "exam_type": "বোর্ড",
+    "question_type": "সৃজনশীল"
+  },
+  "questions": [
+    {
+      "question_no": 1,
+      "stem": {
+        "text": "$15\\\\ \\text{kW}$ এর একটি মোটর $2$ কুইন্টাল পানি $1$ মিনিটে $300\\\\ \\text{m}$ উঁচুতে উঠাতে পারে।",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 1,
+          "chapter_name": "ভৌত রাশি ও পরিমাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "বৈজ্ঞানিক প্রতীক কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 2,
+          "chapter_name": "গতি",
+          "topic_code": "T-01",
+          "topic_name": "স্থিতি, গতি ও গতির প্রকার",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "চলন গতি ও ঘূর্ণন গতির মধ্যে দুইটি পার্থক্য লিখ।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 4,
+          "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "মোটরটির কার্যকর ক্ষমতা কত?",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 4,
+          "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "মোটরটির কর্মদক্ষতা $5\\%$ বৃদ্ধি হলে ব্যয়িত শক্তির কী পরিমাণ পরিবর্তন হবে— গাণিতিকভাবে বিশ্লেষণ কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 2,
+      "stem": {
+        "text": "গতিশক্তি এক প্রকার যান্ত্রিক শক্তি। রহিমের ভর $30\\\\ \\text{kg}$ এবং এবং করিমের ভর $20\\\\ \\text{kg}$। একটি দৌড় প্রতিযোগিতায় রহিম $5\\\\ \\text{m/s}$ এবং করিম $6\\\\ \\text{m/s}$ বেগে দৌড়ায়। এ বেগ অর্জন করতে কৃতকাজই তাদের গতিশক্তি।",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 3,
+          "chapter_name": "বল",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "নিউটনের দ্বিতীয় সূত্রটি লিখ।",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 4,
+          "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "রহিমের গতিশক্তি ঋণাত্মক হতে পারে কি-না? ব্যাখ্যা কর।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 4,
+          "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "দৌড়ের সময় কার গতিশক্তি কম ছিল— নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 3,
+          "chapter_name": "বল",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "যদি রহিম ও করিমের ভরবেগ সমান হতো তাহলে কার গতিশক্তি অপেক্ষাকৃত বেশি হতো? বিশ্লেষণ কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 3,
+      "stem": {
+        "text": "পলাশ একটি পাহাড়ের সামনে দাঁড়িয়ে শব্দ করল এবং $0.15\\\\ \\text{s}$ পর প্রতিধ্বনি শুনতে পেল। ঐ স্থানের বায়ুর তাপমাত্রা $30\\\\ ^\\circ\\text{C}$।",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 7,
+          "chapter_name": "তরঙ্গ ও শব্দ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "তরঙ্গ কী?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 7,
+          "chapter_name": "তরঙ্গ ও শব্দ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "সকল প্রতিফলিত শব্দ শোনা যায় না কেন?",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 7,
+          "chapter_name": "তরঙ্গ ও শব্দ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "পলাশের নিকট থেকে পাহাড়ের দূরত্ব কত?",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 7,
+          "chapter_name": "তরঙ্গ ও শব্দ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "পলাশ ক্রমাগত শব্দ করতে করতে পাহাড়ের দিকে এগিয়ে যেতে থাকলে সর্বোচ্চ কত দূরত্ব পর্যন্ত প্রতিধ্বনি শুনতে পাবে? গাণিতিকভাবে বিশ্লেষণ কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 4,
+      "stem": {
+        "text": "একটি আয়তাকার ব্লকের তলদেশের ক্ষেত্রফল $25\\\\ \\text{cm}^{3}$, একে পানির মধ্যে ডুবানো হলো। পানির ঘনত্ব $1,000\\\\ \\text{kg m}^{-3}$। পানির উপরিতল থেকে ব্লকের উপরের পৃষ্ঠের গভীরতা $5\\\\ \\text{cm}$, ব্লকের উচ্চতা $2\\\\ \\text{cm}$। ব্লকের ভর $200\\\\ \\text{g}$ এবং পানিতে ওজন $1.47\\\\ \\text{N}$।",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 5,
+          "chapter_name": "পদার্থের অবস্থা ও চাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "ঘনত্ব কী?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 5,
+          "chapter_name": "পদার্থের অবস্থা ও চাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "কঠিন বস্তুর কোনো তরলে ভাসন ও নিমজ্জনের কারণ ব্যাখ্যা কর।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 5,
+          "chapter_name": "পদার্থের অবস্থা ও চাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "ব্লকের তলদেশে পানির চাপ নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 5,
+          "chapter_name": "পদার্থের অবস্থা ও চাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "এটি আর্কিমিডিসের সূত্রকে সমর্থন করে কি-না— বিশ্লেষণ কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 5,
+      "stem": {
+        "text": "",
+        "has_image": true,
+        "image_description": "১নং চিত্র: অবতল লেন্স, প্রধান অক্ষের বাম দিকে C ও F বিন্দু, C থেকে লেন্সের আলোক কেন্দ্রের দূরত্ব $60\\\\ \\text{cm}$; ২নং চিত্র: ডানদিকে অবতল দর্পণ, প্রধান অক্ষে বাম থেকে ডানে যথাক্রমে C, B, F ও A বিন্দু, তারপর দর্পণের মেরু",
+        "image_url": "images/cq_CtgB17_fig01.png"
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 9,
+          "chapter_name": "আলোর প্রতিসরণ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "লেন্সের আলোক কেন্দ্র কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 9,
+          "chapter_name": "আলোর প্রতিসরণ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "চোখের উপযোজন ক্ষমতা ব্যাখ্যা কর।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 9,
+          "chapter_name": "আলোর প্রতিসরণ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "১নং চিত্রে লেন্সটির ক্ষমতা নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 8,
+          "chapter_name": "আলোর প্রতিফলন",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "২নং চিত্রে A ও B অবস্থানে লক্ষ্যবস্তু রাখলে প্রতিবিম্ব কেমন হবে? রশ্মি চিত্রসহ বিশ্লেষণ কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 6,
+      "stem": {
+        "text": "চিত্রে বর্তনীর তড়িৎ প্রবাহ $1.5\\\\ \\text{A}$।",
+        "has_image": true,
+        "image_description": "বর্তনী: নিচে A বিন্দুতে $V = 12\\\\ \\text{V}$ কোষ; A থেকে উপরে D পর্যন্ত $10\\\\ \\Omega$ রোধ, D থেকে বামে C পর্যন্ত $5\\\\ \\Omega$ রোধ, C থেকে নিচে B পর্যন্ত $5\\\\ \\Omega$ রোধ, B থেকে A পর্যন্ত তার; D থেকে ডানে E পর্যন্ত $5\\\\ \\Omega$ রোধ, E থেকে নিচে F পর্যন্ত তার, F থেকে A পর্যন্ত কোষসহ তার; তড়িৎ প্রবাহের দিক D থেকে E ও E থেকে F অভিমুখে তীরচিহ্নিত",
+        "image_url": "images/cq_CtgB17_fig02.png"
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 11,
+          "chapter_name": "চল তড়িৎ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "তড়িৎ বর্তনী কী?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 11,
+          "chapter_name": "চল তড়িৎ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "তড়িতের সিস্টেম লস ব্যাখ্যা কর।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 11,
+          "chapter_name": "চল তড়িৎ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "$5$ মিনিটে উক্ত কোষটির ব্যয়িত শক্তি নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 11,
+          "chapter_name": "চল তড়িৎ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "AD ও DE অংশের দুই প্রান্তের বিভব পার্থক্য সমান হবে কী? গাণিতিক যুক্তি দাও।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 7,
+      "stem": {
+        "text": "",
+        "has_image": true,
+        "image_description": "দুটি গোলক: বাম গোলকে $+20\\\\ \\text{C}$ ও ডান গোলকে $+30\\\\ \\text{C}$ আধান, প্রতিটি গোলকের ব্যাসার্ধ $5\\\\ \\text{cm}$, গোলকদ্বয়ের নিকটতম পৃষ্ঠদ্বয়ের মধ্যবর্তী দূরত্ব $50\\\\ \\text{cm}$",
+        "image_url": "images/cq_CtgB17_fig03.png"
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 10,
+          "chapter_name": "স্থির তড়িৎ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "তড়িৎ তীব্রতা কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 13,
+          "chapter_name": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "আলফা ও গামা রশ্মির মধ্যে দুটি পার্থক্য লিখ।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 10,
+          "chapter_name": "স্থির তড়িৎ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "আধানদ্বয়ের মধ্যকার বিকর্ষণ বলের মান কত?",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 10,
+          "chapter_name": "স্থির তড়িৎ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "আধানদ্বয় পরিবাহী তার দ্বারা সংযুক্ত করলে বলের মানের কী পরিবর্তন হবে— গাণিতিকভাবে বিশ্লেষণ কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 8,
+      "stem": {
+        "text": "",
+        "has_image": true,
+        "image_description": "কাচ থেকে বায়ুতে আলোর প্রতিসরণ: কাচের মধ্যে আপতন কোণ $28^\\circ$, বায়ুতে প্রতিসরণ কোণ $45^\\circ$, বিভেদতলে অভিলম্ব অঙ্কিত; উপরের মাধ্যম বায়ু, নিচের মাধ্যম কাচ",
+        "image_url": "images/cq_CtgB17_fig04.png"
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 9,
+          "chapter_name": "আলোর প্রতিসরণ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "স্নেলের সূত্রটি বিবৃত কর।",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 9,
+          "chapter_name": "আলোর প্রতিসরণ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "রঙিন বস্তুর আলোকীয় উপলব্ধি ব্যাখ্যা কর।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 9,
+          "chapter_name": "আলোর প্রতিসরণ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "কাচে আলোর বেগ কত?",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 9,
+          "chapter_name": "আলোর প্রতিসরণ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "আপতন কোণ কত বৃদ্ধি বা হ্রাস করলে প্রতিসরিত রশ্মি বিভেদতল ঘেঁষে যাবে— গাণিতিকভাবে বিশ্লেষণ কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    }
+  ]
+}

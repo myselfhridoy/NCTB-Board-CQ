@@ -1,0 +1,900 @@
+{
+ "metadata": {
+  "subject": "পদার্থবিজ্ঞান",
+  "paper": "",
+  "source": "বরিশাল বোর্ড",
+  "year": "২০১৭",
+  "exam_type": "বোর্ড বহুনির্বাচনি",
+  "total_marks": 25,
+  "time": "২৫ মিনিট"
+ },
+ "questions": [
+  {
+   "question_no": 1,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "কোনটিতে বাস্তব প্রতিবিম্ব গঠিত হয়?",
+   "multi_statements": [],
+   "options": {
+    "ক": "সমতল দর্পণ",
+    "খ": "অবতল দর্পণ",
+    "গ": "উত্তল দর্পণ",
+    "ঘ": "অবতল লেন্স"
+   },
+   "correct_answer": "খ",
+   "chapter_no": 8,
+   "chapter_name": "আলোর প্রতিফলন",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 2,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "কোনটি শব্দেতর তরঙ্গের উদাহরণ?",
+   "multi_statements": [],
+   "options": {
+    "ক": "আল্ট্রাসনোগ্রাফীতে ব্যবহৃত শব্দ",
+    "খ": "কিডনীর ছোট পাথর ভাঙতে ব্যবহৃত শব্দ",
+    "গ": "ভূমিকম্পে উৎপন্ন শব্দ",
+    "ঘ": "রোগজীবাণু ধ্বংসে ব্যবহৃত শব্দ"
+   },
+   "correct_answer": "গ",
+   "chapter_no": 7,
+   "chapter_name": "তরঙ্গ ও শব্দ",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 3,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": true,
+    "image_description": "মাধ্যম a (উপরে) ও b (নিচে)-এর বিভেদতল: b মাধ্যম থেকে আপতিত রশ্মি অভিলম্বের সাথে $30^\\circ$ কোণে বিভেদতলে পৌঁছে বিভেদতল বরাবর প্রতিসরিত হয়",
+    "image_url": "images/mcq_BB17_fig01.png"
+   },
+   "question_text": "${}_a\\eta_b = ?$",
+   "multi_statements": [],
+   "options": {
+    "ক": "0.5",
+    "খ": "1.33",
+    "গ": "1.5",
+    "ঘ": "2"
+   },
+   "correct_answer": "ঘ",
+   "chapter_no": 9,
+   "chapter_name": "আলোর প্রতিসরণ",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 4,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": true,
+    "image_description": "ট্রান্সফর্মার: মুখ্য কুণ্ডলীতে $E_p = 220\\ \\text{V}$, $I_p = 10\\ \\text{A}$; গৌণ কুণ্ডলীতে $E_s = 22\\ \\text{V}$, তড়িৎ প্রবাহ $I_s$",
+    "image_url": "images/mcq_BB17_fig02.png"
+   },
+   "question_text": "$I_s = ?$",
+   "multi_statements": [],
+   "options": {
+    "ক": "$100\\ \\text{A}$",
+    "খ": "$10\\ \\text{A}$",
+    "গ": "$1\\ \\text{A}$",
+    "ঘ": "$0.1\\ \\text{A}$"
+   },
+   "correct_answer": "ক",
+   "chapter_no": 12,
+   "chapter_name": "তড়িতের চৌম্বক ক্রিয়া",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 5,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": true,
+    "image_description": "সীসার ব্লকে রাখা $^{238}\\text{U}$ থেকে নির্গত তিনটি রশ্মি a, b, c ধনাত্মক (+) ও ঋণাত্মক (−) পাতের মধ্য দিয়ে $Al$ এর $2\\text{mm}$ পুরু পাতের দিকে যায়: a ধনাত্মক পাতের দিকে বেঁকে, b সোজা, c ঋণাত্মক পাতের দিকে বেঁকে যায়",
+    "image_url": "images/mcq_BB17_fig03.png"
+   },
+   "question_text": "$Al$ পাত ভেদ করতে পারবে কোনটি?",
+   "multi_statements": [],
+   "options": {
+    "ক": "a, b",
+    "খ": "b, c",
+    "গ": "c, a",
+    "ঘ": "a, b, c"
+   },
+   "correct_answer": "খ",
+   "chapter_no": 13,
+   "chapter_name": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "ছাপানো উত্তরমালায় খ (b, c) রাখা হলো; কিন্তু চিত্রে বামে ধনাত্মক (+) ও ডানে ঋণাত্মক (−) পাত থাকায় ধনাত্মক পাতের দিকে বাঁকা a রশ্মি বিটা ও ঋণাত্মক পাতের দিকে বাঁকা c রশ্মি আলফা হওয়ার কথা, সেক্ষেত্রে $Al$ পাত ভেদ করতে পারবে a ও b (ক) — চিত্র/উত্তরমালা অসঙ্গত, প্রশ্নটি ত্রুটিপূর্ণ",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 6,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "$R_1$ এর তড়িৎ প্রবাহ $I_1$ এবং দুই প্রান্তের বিভব পার্থক্য $V_1$\n$R_2$ এর তড়িৎ প্রবাহ $I_2$ এবং দুই প্রান্তের বিভব পার্থক্য $V_2$\n$R_3$ এর তড়িৎ প্রবাহ $I_3$ এবং দুই প্রান্তের বিভব পার্থক্য $V_3$\nউদ্দীপকের তথ্যের আলোকে ৬ ও ৭নং প্রশ্নের উত্তর দাও :",
+    "has_image": true,
+    "image_description": "বর্তনী: $R_1 = 4\\ \\Omega$ ও $R_2 = 6\\ \\Omega$ শ্রেণিতে যুক্ত, এদের সমান্তরালে $R_3 = 10\\ \\Omega$; ব্যাটারি $E = 6\\ \\text{V}$, অভ্যন্তরীণ রোধ $r = 1\\ \\Omega$, চাবি K",
+    "image_url": "images/mcq_BB17_fig04.png"
+   },
+   "question_text": "বর্তনীর তুল্য রোধ কত ও'ম?",
+   "multi_statements": [],
+   "options": {
+    "ক": "12.4",
+    "খ": "7.75",
+    "গ": "8.86",
+    "ঘ": "5"
+   },
+   "correct_answer": "ঘ",
+   "chapter_no": 11,
+   "chapter_name": "চল তড়িৎ",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 7,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "$R_1$ এর তড়িৎ প্রবাহ $I_1$ এবং দুই প্রান্তের বিভব পার্থক্য $V_1$\n$R_2$ এর তড়িৎ প্রবাহ $I_2$ এবং দুই প্রান্তের বিভব পার্থক্য $V_2$\n$R_3$ এর তড়িৎ প্রবাহ $I_3$ এবং দুই প্রান্তের বিভব পার্থক্য $V_3$\nউদ্দীপকের তথ্যের আলোকে ৬ ও ৭নং প্রশ্নের উত্তর দাও :",
+    "has_image": true,
+    "image_description": "বর্তনী: $R_1 = 4\\ \\Omega$ ও $R_2 = 6\\ \\Omega$ শ্রেণিতে যুক্ত, এদের সমান্তরালে $R_3 = 10\\ \\Omega$; ব্যাটারি $E = 6\\ \\text{V}$, অভ্যন্তরীণ রোধ $r = 1\\ \\Omega$, চাবি K",
+    "image_url": "images/mcq_BB17_fig04.png"
+   },
+   "question_text": "উক্ত বর্তনীর ক্ষেত্রে কোনটি সঠিক?",
+   "multi_statements": [],
+   "options": {
+    "ক": "$I_3 > I_2 > I_1$",
+    "খ": "$I = I_1 + I_2 + I_3$",
+    "গ": "$V_3 > V_2 > V_1$",
+    "ঘ": "$E = V_1 + V_2$"
+   },
+   "correct_answer": "গ",
+   "chapter_no": 11,
+   "chapter_name": "চল তড়িৎ",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 8,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "কোনটি তড়িতের চৌম্বক ক্রিয়া নীতির ভিত্তিতে তৈরি?",
+   "multi_statements": [],
+   "options": {
+    "ক": "বৈদ্যুতিক মোটর",
+    "খ": "ট্রান্সফর্মার",
+    "গ": "জেনারেটর",
+    "ঘ": "অ্যাম্প্লিফায়ার"
+   },
+   "correct_answer": "ক",
+   "chapter_no": 12,
+   "chapter_name": "তড়িতের চৌম্বক ক্রিয়া",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 9,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "বলের ঘাতের একক কোনটি?",
+   "multi_statements": [],
+   "options": {
+    "ক": "$\\text{kg}\\ m\\ s^{-2}$",
+    "খ": "$\\text{kg}\\ m\\ s^{-1}$",
+    "গ": "$\\text{Nm}$",
+    "ঘ": "$\\text{Js}^{-1}$"
+   },
+   "correct_answer": "খ",
+   "chapter_no": 3,
+   "chapter_name": "বল",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 10,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "বৈদ্যুতিক পাখায় শক্তির রূপান্তরে সঠিক ক্রম কোনটি?",
+   "multi_statements": [],
+   "options": {
+    "ক": "বৈদ্যুতিক শক্তি $\\rightarrow$ চৌম্বক শক্তি $\\rightarrow$ যান্ত্রিক শক্তি $\\rightarrow$ তাপ শক্তি",
+    "খ": "বৈদ্যুতিক শক্তি $\\rightarrow$ যান্ত্রিক শক্তি $\\rightarrow$ শব্দ শক্তি $\\rightarrow$ তাপ শক্তি",
+    "গ": "বৈদ্যুতিক শক্তি $\\rightarrow$ তাপ শক্তি $\\rightarrow$ চৌম্বক শক্তি $\\rightarrow$ যান্ত্রিক শক্তি",
+    "ঘ": "বৈদ্যুতিক শক্তি $\\rightarrow$ যান্ত্রিক শক্তি $\\rightarrow$ চৌম্বক শক্তি $\\rightarrow$ তাপ শক্তি"
+   },
+   "correct_answer": "ক",
+   "chapter_no": 4,
+   "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 11,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "কম্পিউটারের অন্তর্গামী ডিভাইস কোনটি?",
+   "multi_statements": [],
+   "options": {
+    "ক": "র্যাম",
+    "খ": "স্ক্যানার",
+    "গ": "রম",
+    "ঘ": "স্পীকার"
+   },
+   "correct_answer": "খ",
+   "chapter_no": 13,
+   "chapter_name": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 12,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "কোন পরীক্ষাটি অনুশীলনরত অবস্থায় করতে হয়?",
+   "multi_statements": [],
+   "options": {
+    "ক": "রেডিও থেরাপি",
+    "খ": "ইটিটি",
+    "গ": "এনজিওগ্রাফি",
+    "ঘ": "এমআরআই"
+   },
+   "correct_answer": "খ",
+   "chapter_no": 14,
+   "chapter_name": "জীবন বাঁচাতে পদার্থবিজ্ঞান",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 13,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "কোন শর্তে কোনো বস্তুর গতিশক্তি 16 গুণ হবে?",
+   "multi_statements": [],
+   "options": {
+    "ক": "ভর দ্বিগুণ, বেগ দ্বিগুণ",
+    "খ": "ভর আটগুণ, বেগ অর্ধেক",
+    "গ": "ভর চারগুণ, বেগ অপরিবর্তিত",
+    "ঘ": "ভর অপরিবর্তিত, বেগ চারগুণ"
+   },
+   "correct_answer": "ঘ",
+   "chapter_no": 4,
+   "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 14,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "শব্দের বিস্তার চারগুণ হলে তীব্রতা কতগুণ বৃদ্ধি পাবে?",
+   "multi_statements": [],
+   "options": {
+    "ক": "2",
+    "খ": "4",
+    "গ": "8",
+    "ঘ": "16"
+   },
+   "correct_answer": "ঘ",
+   "chapter_no": 7,
+   "chapter_name": "তরঙ্গ ও শব্দ",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 15,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "$$ \\begin{array}{|c|c|c|c|c|} \\hline \\text{বস্তু} & A & B & C & D \\\\ \\hline \\text{আয়তন (cm}^3\\text{)} & 2500 & 2000 & 1500 & 1000 \\\\ \\hline \\text{ঘনত্ব (kg m}^{-3}\\text{)} & 7800 & 8900 & 10500 & 19300 \\\\ \\hline \\end{array} $$\nউপরের তথ্যের আলোকে ১৫ ও ১৬নং প্রশ্নের উত্তর দাও :",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "B এর ভর কত কেজি?",
+   "multi_statements": [],
+   "options": {
+    "ক": "17.8",
+    "খ": "1780",
+    "গ": "178000",
+    "ঘ": "17800000"
+   },
+   "correct_answer": "ক",
+   "chapter_no": 5,
+   "chapter_name": "পদার্থের অবস্থা ও চাপ",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 16,
+   "mcq_type": "Multiple Completion MCQ",
+   "shared_stem": {
+    "text": "$$ \\begin{array}{|c|c|c|c|c|} \\hline \\text{বস্তু} & A & B & C & D \\\\ \\hline \\text{আয়তন (cm}^3\\text{)} & 2500 & 2000 & 1500 & 1000 \\\\ \\hline \\text{ঘনত্ব (kg m}^{-3}\\text{)} & 7800 & 8900 & 10500 & 19300 \\\\ \\hline \\end{array} $$\nউপরের তথ্যের আলোকে ১৫ ও ১৬নং প্রশ্নের উত্তর দাও :",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "স্থির অবস্থায় প্রত্যেকের উপর সমপরিমাণ বল প্রয়োগ করা হলে– নিচের কোনটি সঠিক?",
+   "multi_statements": [
+    "i. B, A এর চেয়ে বেশি গতিশীল হবে",
+    "ii. C, B এর চেয়ে বেশি গতিশীল হবে",
+    "iii. D, C এর চেয়ে বেশি গতিশীল হবে"
+   ],
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "correct_answer": "ক",
+   "chapter_no": 3,
+   "chapter_name": "বল",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 17,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "কোনটি দ্বারা কোনো বস্তুর বর্ণ চেনা যায়?",
+   "multi_statements": [],
+   "options": {
+    "ক": "রেটিনা",
+    "খ": "কর্নিয়া",
+    "গ": "রড কোষ",
+    "ঘ": "কোন কোষ"
+   },
+   "correct_answer": "ঘ",
+   "chapter_no": 9,
+   "chapter_name": "আলোর প্রতিসরণ",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 18,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": true,
+    "image_description": "AB একটি পরিবাহী বস্তু, A প্রান্ত বামে ও B প্রান্ত ডানে; B প্রান্তের কাছে ধনাত্মক আধানযুক্ত PQ বস্তু রাখা, A ও B প্রান্তে ‘?’ চিহ্নিত",
+    "image_url": "images/mcq_BB17_fig05.png"
+   },
+   "question_text": "কোন উক্তিটি সঠিক?",
+   "multi_statements": [],
+   "options": {
+    "ক": "A প্রান্ত ঋণাত্মক আধানে আহিত",
+    "খ": "A প্রান্ত ভূ-সংযোগ করলে A প্রান্তের নীট আধান শূন্য হবে",
+    "গ": "A প্রান্ত ভূ-সংযোগ করলে B প্রান্তের নীট আধান শূন্য হবে",
+    "ঘ": "PQ সরিয়ে নিলেও AB আহিত থাকবে"
+   },
+   "correct_answer": "খ",
+   "chapter_no": 10,
+   "chapter_name": "স্থির তড়িৎ",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 19,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "ঝড়-বৃষ্টির সময় কোন ঘটনায় বজ্রপাত হতে নিরাপদ থাকা যায়?",
+   "multi_statements": [],
+   "options": {
+    "ক": "গাছের নিচে থাকা",
+    "খ": "লোহার তৈরি পুলে থাকা",
+    "গ": "ফাঁকা জায়গায় থাকা",
+    "ঘ": "ছাতার নিচে থাকা"
+   },
+   "correct_answer": "গ",
+   "chapter_no": 10,
+   "chapter_name": "স্থির তড়িৎ",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 20,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "$200\\ \\text{cm}^3$ আয়তনবিশিষ্ট একটি গোলাকার বস্তুর অর্ধেক পানিতে ডুবে ভেসে আছে।\nউপরের তথ্যের আলোকে ২০ ও ২১নং প্রশ্নের উত্তর দাও :",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "গোলকটি দ্বারা অপসারিত পানির ওজন কত $\\text{N}$?",
+   "multi_statements": [],
+   "options": {
+    "ক": "0.98",
+    "খ": "9.8",
+    "গ": "49",
+    "ঘ": "$9.8 \\times 10^5$"
+   },
+   "correct_answer": "ক",
+   "chapter_no": 5,
+   "chapter_name": "পদার্থের অবস্থা ও চাপ",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 21,
+   "mcq_type": "Multiple Completion MCQ",
+   "shared_stem": {
+    "text": "$200\\ \\text{cm}^3$ আয়তনবিশিষ্ট একটি গোলাকার বস্তুর অর্ধেক পানিতে ডুবে ভেসে আছে।\nউপরের তথ্যের আলোকে ২০ ও ২১নং প্রশ্নের উত্তর দাও :",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "উক্ত গোলকটির– নিচের কোনটি সঠিক?",
+   "multi_statements": [
+    "i. ঘনত্ব $500\\ kg\\ m^{-3}$",
+    "ii. হারানো ওজন $49\\ \\text{N}$",
+    "iii. প্লবতা $0.98\\ \\text{N}$"
+   ],
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "correct_answer": "গ",
+   "chapter_no": 5,
+   "chapter_name": "পদার্থের অবস্থা ও চাপ",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 22,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "কোন জোড়া বস্তুর তাপমাত্রিক ধর্ম?",
+   "multi_statements": [],
+   "options": {
+    "ক": "আয়তন, বল",
+    "খ": "চাপ, ঘনত্ব",
+    "গ": "রোধ, ভর",
+    "ঘ": "বেগ, রোধকত্ব"
+   },
+   "correct_answer": "খ",
+   "chapter_no": 6,
+   "chapter_name": "বস্তুর উপর তাপের প্রভাব",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 23,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "গাণিতিক তত্ত্ব নির্মাণ ও পরীক্ষার মাধ্যমে সে তত্ত্বের সত্যতা যাচাইয়ের বৈজ্ঞানিক ধারণা সূচনা করেন কে?",
+   "multi_statements": [],
+   "options": {
+    "ক": "রজার বেকন",
+    "খ": "আর্কিমিডিস",
+    "গ": "গ্যালিলিও",
+    "ঘ": "নিউটন"
+   },
+   "correct_answer": "গ",
+   "chapter_no": 1,
+   "chapter_name": "ভৌত রাশি ও পরিমাপ",
+   "topic_code": "",
+   "topic_name": "",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 24,
+   "mcq_type": "Multiple Completion MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": true,
+    "image_description": "A বস্তু $2\\ m\\ s^{-1}$ বেগে ডানদিকে, B বস্তু স্থির, D বস্তু $2\\ m\\ s^{-1}$ বেগে ডানদিকে এবং C বস্তু $2\\ m\\ s^{-1}$ বেগে বামদিকে গতিশীল",
+    "image_url": "images/mcq_BB17_fig06.png"
+   },
+   "question_text": "উক্ত ঘটনায় D এর সাপেক্ষে– নিচের কোনটি সঠিক?",
+   "multi_statements": [
+    "i. A স্থির",
+    "ii. B সুষম বেগে গতিশীল",
+    "iii. C এর বেগ সর্বাধিক"
+   ],
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "correct_answer": "ঘ",
+   "chapter_no": 2,
+   "chapter_name": "গতি",
+   "topic_code": "T-01",
+   "topic_name": "স্থিতি, গতি ও গতির প্রকার",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  },
+  {
+   "question_no": 25,
+   "mcq_type": "Simple MCQ",
+   "shared_stem": {
+    "text": "",
+    "has_image": false,
+    "image_description": "",
+    "image_url": ""
+   },
+   "question_text": "স্থির অবস্থান থেকে বিনা বাধায় বস্তুকে ছেড়ে দিলে চারগুণ দূরত্বে বেগের কতগুণ বৃদ্ধি পাবে?",
+   "multi_statements": [],
+   "options": {
+    "ক": "$\\frac{1}{4}$",
+    "খ": "$\\frac{1}{2}$",
+    "গ": "2",
+    "ঘ": "4"
+   },
+   "correct_answer": "গ",
+   "chapter_no": 2,
+   "chapter_name": "গতি",
+   "topic_code": "T-07",
+   "topic_name": "মুক্ত পতন ও খাড়া নিক্ষেপ",
+   "type_no": null,
+   "type_name": "",
+   "note": "",
+   "answer_explanation": {
+    "full_explanation": "",
+    "final_answer": "",
+    "shortcut": "",
+    "calculator_hacks": "",
+    "steps": [],
+    "has_image": false,
+    "image_url": ""
+   }
+  }
+ ]
+}

@@ -1,0 +1,900 @@
+{
+  "metadata": {
+    "subject": "পদার্থবিজ্ঞান",
+    "paper": "",
+    "source": "সিলেট বোর্ড",
+    "year": "২০২১",
+    "exam_type": "বোর্ড বহুনির্বাচনি",
+    "total_marks": 25,
+    "time": "২৫ মিনিট"
+  },
+  "questions": [
+    {
+      "question_no": 1,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "সাধারণ এক টুকরা কাচে আলো পড়লে কতটুকু প্রতিফলিত হয়?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$0.4\\% - 0.5\\%$",
+        "খ": "$4\\% - 5\\%$",
+        "গ": "$14\\% - 15\\%$",
+        "ঘ": "$24\\% - 25\\%$"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 8,
+      "chapter_name": "আলোর প্রতিফলন",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 2,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "কোনটি লব্ধ রাশি?",
+      "multi_statements": [],
+      "options": {
+        "ক": "দৈর্ঘ্য",
+        "খ": "ভর",
+        "গ": "সময়",
+        "ঘ": "বল"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 1,
+      "chapter_name": "ভৌত রাশি ও পরিমাপ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 3,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "সৌরজগতের ব্যাসার্ধ কত?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$6 \\times 10^6\\ \\text{ m}$",
+        "খ": "$6 \\times 10^{12}\\ \\text{ m}$",
+        "গ": "$6 \\times 10^6\\ \\text{ km}$",
+        "ঘ": "$6 \\times 10^6\\ \\text{ km}$"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 1,
+      "chapter_name": "ভৌত রাশি ও পরিমাপ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "ছাপানো অপশন গ ও ঘ হুবহু একই ($6 \\times 10^6\\ \\text{ km}$)",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 4,
+      "mcq_type": "Multiple Completion MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "বিজ্ঞানীরা বুঝতে পারেন পরমাণুগুলো—",
+      "multi_statements": [
+        "i. আসলে অবিনশ্বর নয়",
+        "ii. ভেঙে তেজস্ক্রিয় বিকিরণ হতে পারে",
+        "iii. তার শক্তি বিকিরণ করে নিউক্লিয়াসের ভিতর পড়ে যাবে"
+      ],
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 13,
+      "chapter_name": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 5,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "একটি উত্তল দর্পণের বক্রতার ব্যাসার্ধ $10\\ \\text{ cm}$ হলে ফোকাস দূরত্ব কত সে.মি. (cm) হবে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$+20$",
+        "খ": "$+5$",
+        "গ": "$-5$",
+        "ঘ": "$-20$"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 8,
+      "chapter_name": "আলোর প্রতিফলন",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "ছাপানো key গ ($-5$); উত্তল দর্পণে চিহ্ন-রীতি অনুযায়ী ফোকাস দূরত্বের মান $5\\ \\text{ cm}$",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 6,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "উপরের তথ্যের আলোকে নিচের ৬ থেকে ৮ নং প্রশ্নের উত্তর দাও :",
+        "has_image": true,
+        "image_description": "বেগ–সময় লেখচিত্র: O থেকে A ($8\\ \\text{ s}$, $30\\ \\text{ ms}^{-1}$), B ($16\\ \\text{ s}$, $30\\ \\text{ ms}^{-1}$) পর্যন্ত সমবেগ, C ($24\\ \\text{ s}$, $0$)-তে থামে",
+        "image_url": "images/mcq_SB21_fig01.png"
+      },
+      "question_text": "AB কী নির্দেশ করে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "সমবেগ",
+        "খ": "স্থির",
+        "গ": "সমত্বরণ",
+        "ঘ": "গতি"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 2,
+      "chapter_name": "গতি",
+      "topic_code": "T-06",
+      "topic_name": "লেখচিত্র ও ছক",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 7,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "উপরের তথ্যের আলোকে নিচের ৬ থেকে ৮ নং প্রশ্নের উত্তর দাও :",
+        "has_image": true,
+        "image_description": "বেগ–সময় লেখচিত্র: O থেকে A ($8\\ \\text{ s}$, $30\\ \\text{ ms}^{-1}$), B ($16\\ \\text{ s}$, $30\\ \\text{ ms}^{-1}$) পর্যন্ত সমবেগ, C ($24\\ \\text{ s}$, $0$)-তে থামে",
+        "image_url": "images/mcq_SB21_fig01.png"
+      },
+      "question_text": "OA অংশের অতিক্রান্ত দূরত্ব কত?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$30\\ \\text{ m}$",
+        "খ": "$120\\ \\text{ m}$",
+        "গ": "$240\\ \\text{ m}$",
+        "ঘ": "$480\\ \\text{ m}$"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 2,
+      "chapter_name": "গতি",
+      "topic_code": "T-06",
+      "topic_name": "লেখচিত্র ও ছক",
+      "type_no": 1,
+      "type_name": "v–t লেখ থেকে ত্বরণ/দূরত্ব",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 8,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "উপরের তথ্যের আলোকে নিচের ৬ থেকে ৮ নং প্রশ্নের উত্তর দাও :",
+        "has_image": true,
+        "image_description": "বেগ–সময় লেখচিত্র: O থেকে A ($8\\ \\text{ s}$, $30\\ \\text{ ms}^{-1}$), B ($16\\ \\text{ s}$, $30\\ \\text{ ms}^{-1}$) পর্যন্ত সমবেগ, C ($24\\ \\text{ s}$, $0$)-তে থামে",
+        "image_url": "images/mcq_SB21_fig01.png"
+      },
+      "question_text": "কোন উক্তিটি সঠিক?",
+      "multi_statements": [],
+      "options": {
+        "ক": "AB অংশ সমত্বরণ এবং BC অংশ সমবেগ",
+        "খ": "AB অংশ সমবেগ এবং BC অংশ সমত্বরণ",
+        "গ": "OA অংশ সমত্বরণ এবং AB অংশ সমবেগ",
+        "ঘ": "OA অংশ সমত্বরণ এবং AB অংশ সমত্বরণ"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 2,
+      "chapter_name": "গতি",
+      "topic_code": "T-06",
+      "topic_name": "লেখচিত্র ও ছক",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 9,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "কোনটি ত্বরণের মাত্রা?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$LT^{-1}$",
+        "খ": "$LT^{-2}$",
+        "গ": "$ML^{-1}T^{-2}$",
+        "ঘ": "$MLT^{-2}$"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 1,
+      "chapter_name": "ভৌত রাশি ও পরিমাপ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 10,
+      "mcq_type": "Multiple Completion MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "বেগের পরিবর্তন হয়—",
+      "multi_statements": [
+        "i. মানের পরিবর্তন হলে",
+        "ii. দিকের পরিবর্তন হলে",
+        "iii. মান ও দিক উভয়ের পরিবর্তন হলে"
+      ],
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 2,
+      "chapter_name": "গতি",
+      "topic_code": "T-03",
+      "topic_name": "দ্রুতি, বেগ, গড়বেগ",
+      "type_no": null,
+      "type_name": "",
+      "note": "প্রশ্নে ‘নিচের কোনটি সঠিক?’ ছাপানো আছে",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 11,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "কোনটিতে উত্তল দর্পণ ব্যবহৃত হয়?",
+      "multi_statements": [],
+      "options": {
+        "ক": "সৌরচুল্লি",
+        "খ": "টর্চলাইট",
+        "গ": "রাডার",
+        "ঘ": "গাড়ির ভিউ মিরর"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 8,
+      "chapter_name": "আলোর প্রতিফলন",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 12,
+      "mcq_type": "Multiple Completion MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "নবায়নযোগ্য শক্তি হচ্ছে—",
+      "multi_statements": [
+        "i. বায়ুশক্তি",
+        "ii. বায়ো ফুয়েল",
+        "iii. কয়লা"
+      ],
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 4,
+      "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "প্রশ্নে ‘নিচের কোনটি সঠিক?’ ছাপানো আছে",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 13,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "কাজের একক কোনটি?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$\\text{Nm}$",
+        "খ": "$\\text{Nm}^{-1}$",
+        "গ": "$\\text{NS}$",
+        "ঘ": "$\\text{kgms}^{-1}$"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 4,
+      "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 14,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "A বিন্দুতে অবস্থিত বস্তুটির ভর $10\\ \\text{ kg}$। উপরের তথ্যের আলোকে ১৪ ও ১৫নং প্রশ্নের উত্তর দাও :",
+        "has_image": true,
+        "image_description": "A বিন্দুতে বস্তু, ভূমি থেকে A-এর উচ্চতা $50\\ \\text{ m}$, A থেকে B-এর দূরত্ব $30\\ \\text{ m}$",
+        "image_url": "images/mcq_SB21_fig02.png"
+      },
+      "question_text": "A বিন্দুতে বিভবশক্তি নির্ণয় কর।",
+      "multi_statements": [],
+      "options": {
+        "ক": "$1960\\ \\text{ jule}$",
+        "খ": "$2940\\ \\text{ jule}$",
+        "গ": "$4900\\ \\text{ jule}$",
+        "ঘ": "$14700\\ \\text{ jule}$"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 4,
+      "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "একক ছাপানো ‘jule’",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 15,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "A বিন্দুতে অবস্থিত বস্তুটির ভর $10\\ \\text{ kg}$। উপরের তথ্যের আলোকে ১৪ ও ১৫নং প্রশ্নের উত্তর দাও :",
+        "has_image": true,
+        "image_description": "A বিন্দুতে বস্তু, ভূমি থেকে A-এর উচ্চতা $50\\ \\text{ m}$, A থেকে B-এর দূরত্ব $30\\ \\text{ m}$",
+        "image_url": "images/mcq_SB21_fig02.png"
+      },
+      "question_text": "B বিন্দুতে বিভবশক্তি ও গতিশক্তির অনুপাত কত?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$1 : 3$",
+        "খ": "$2 : 3$",
+        "গ": "$3 : 2$",
+        "ঘ": "$2 : 1$"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 4,
+      "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 16,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "অবতল দর্পণে দ্বিগুণ ফোকাস দূরত্বের বাইরে লক্ষ্যবস্তু স্থাপন করা হলে বিম্বের প্রকৃতি কেমন হবে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "বাস্তব ও উল্টা",
+        "খ": "বাস্তব ও সোজা",
+        "গ": "অবাস্তব ও উল্টা",
+        "ঘ": "অবাস্তব ও সোজা"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 8,
+      "chapter_name": "আলোর প্রতিফলন",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 17,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "কোনটি তৈরিতে উত্তল দর্পণ ব্যবহৃত হয়?",
+      "multi_statements": [],
+      "options": {
+        "ক": "টর্চলাইট",
+        "খ": "লক্ষের সার্চলাইট",
+        "গ": "রিয়ার ভিউ মিরর",
+        "ঘ": "লেজার"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 8,
+      "chapter_name": "আলোর প্রতিফলন",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "‘লক্ষের’ ছাপানো বানান",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 18,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "উত্তল দর্পণের জন্য কোনটি সত্য?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$m = 1$",
+        "খ": "$m > 1$",
+        "গ": "$m < 1$",
+        "ঘ": "$m \\ge 1$"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 8,
+      "chapter_name": "আলোর প্রতিফলন",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 19,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "রাস্তার বাঁক দেখার জন্য সমতল দর্পণ কত ডিগ্রি কোণে স্থাপন করতে হয়?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$30^\\circ$",
+        "খ": "$45^\\circ$",
+        "গ": "$60^\\circ$",
+        "ঘ": "$90^\\circ$"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 8,
+      "chapter_name": "আলোর প্রতিফলন",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 20,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "মাইক্রোওয়েভ আলোর তরঙ্গদৈর্ঘ্য কত?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$10^{-6}\\ \\text{ m}$",
+        "খ": "$10^{-2}\\ \\text{ m}$",
+        "গ": "$10^{2}\\ \\text{ m}$",
+        "ঘ": "$10^{6}\\ \\text{ m}$"
+      },
+      "correct_answer": "খ",
+      "chapter_no": 7,
+      "chapter_name": "তরঙ্গ ও শব্দ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 21,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "কোন সম্পর্কটি সত্য?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$V = QW$",
+        "খ": "$W = \\frac{V}{Q}$",
+        "গ": "$Q = WV$",
+        "ঘ": "$W = VQ$"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 11,
+      "chapter_name": "চল তড়িৎ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 22,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "BOT এর অপর নাম কী?",
+      "multi_statements": [],
+      "options": {
+        "ক": "জুল",
+        "খ": "ওয়াট",
+        "গ": "কিলোওয়াট",
+        "ঘ": "ইউনিট"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 11,
+      "chapter_name": "চল তড়িৎ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 23,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "$90\\ \\text{ kg}$ ভরের একটি মোটরসাইকেল $50\\ \\text{ kmh}^{-1}$ বেগে চললে এর গতিশক্তি কত জুল (J) হবে?",
+      "multi_statements": [],
+      "options": {
+        "ক": "$8680.56$",
+        "খ": "$17361.11$",
+        "গ": "$112500$",
+        "ঘ": "$225000$"
+      },
+      "correct_answer": "ক",
+      "chapter_no": 4,
+      "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 24,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": true,
+        "image_description": "আয়তক্ষেত্রের মধ্য দিয়ে অনুভূমিক রেখা টানা প্রতীক (ফিউজের প্রতীক)",
+        "image_url": "images/mcq_SB21_fig03.png"
+      },
+      "question_text": "প্রতীকটি কিসের?",
+      "multi_statements": [],
+      "options": {
+        "ক": "কোষ",
+        "খ": "ধারক",
+        "গ": "ফিউজ",
+        "ঘ": "বাল্ব"
+      },
+      "correct_answer": "গ",
+      "chapter_no": 11,
+      "chapter_name": "চল তড়িৎ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    },
+    {
+      "question_no": 25,
+      "mcq_type": "Simple MCQ",
+      "shared_stem": {
+        "text": "",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "question_text": "বিভব পার্থক্য মাপার যন্ত্রটির নাম কী?",
+      "multi_statements": [],
+      "options": {
+        "ক": "গ্যালভানোমিটার",
+        "খ": "জেনারেটর",
+        "গ": "অ্যামিটার",
+        "ঘ": "ভোল্টমিটার"
+      },
+      "correct_answer": "ঘ",
+      "chapter_no": 11,
+      "chapter_name": "চল তড়িৎ",
+      "topic_code": "",
+      "topic_name": "",
+      "type_no": null,
+      "type_name": "",
+      "note": "",
+      "answer_explanation": {
+        "full_explanation": "",
+        "final_answer": "",
+        "shortcut": "",
+        "calculator_hacks": "",
+        "steps": [],
+        "has_image": false,
+        "image_url": ""
+      }
+    }
+  ]
+}

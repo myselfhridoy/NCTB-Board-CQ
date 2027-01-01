@@ -1,0 +1,740 @@
+{
+  "metadata": {
+    "subject": "পদার্থবিজ্ঞান",
+    "paper": "",
+    "source": "যশোর বোর্ড",
+    "year": "২০২১",
+    "exam_type": "বোর্ড",
+    "question_type": "সৃজনশীল"
+  },
+  "questions": [
+    {
+      "question_no": 1,
+      "stem": {
+        "text": "স্লাইড ক্যালিপার্সের সাহায্যে একটি গোলকের ব্যাস পরিমাপের জন্য প্রধান স্কেল পাঠ $7.3\\ \\text{cm}$, ভার্নিয়ার সমপাতন $8$ এবং ভার্নিয়ার ধ্রুবক $0.1\\ \\text{mm}$ পাওয়া গেল এবং অপর একটি আয়তাকার ফাঁপা ঘনবস্তুর দৈর্ঘ্য = প্রস্থ = উচ্চতা = $6\\ \\text{cm}$।",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 1,
+          "chapter_name": "ভৌত রাশি ও পরিমাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "পিচ কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 1,
+          "chapter_name": "ভৌত রাশি ও পরিমাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "মিটার স্কেলের সাহায্যে বস্তুর সঠিক দৈর্ঘ্য পরিমাপ করা যায় না কেন?",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 1,
+          "chapter_name": "ভৌত রাশি ও পরিমাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "গোলকের ব্যাস নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 1,
+          "chapter_name": "ভৌত রাশি ও পরিমাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "গোলকটিকে আয়তাকার ঘনবস্তুটির মধ্যে প্রবেশ করানো সম্ভব কি-না? গাণিতিকভাবে ব্যাখ্যা কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 2,
+      "stem": {
+        "text": "শিক্ষা সফরে যাওয়ার জন্য দুটি বিদ্যালয়ের শিক্ষার্থী একই সময়ে একই দিকে যথাক্রমে A ও B দুটি বাসযোগে যাত্রা শুরু করলো। A বাসটি $4 \\times 10^{-3}\\ \\text{kms}^{-2}$ সুষম ত্বরণে এবং B বাসটি $200\\ \\text{m}$ পিছন থেকে $4 \\times 10^{-2}\\ \\text{kms}^{-1}$ সমবেগে গন্তব্যস্থলে পৌঁছাল।",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 2,
+          "chapter_name": "গতি",
+          "topic_code": "T-01",
+          "topic_name": "স্থিতি, গতি ও গতির প্রকার",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "ভেক্টর রাশি কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 2,
+          "chapter_name": "গতি",
+          "topic_code": "T-04",
+          "topic_name": "ত্বরণ ও মন্দন",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "অভিকর্ষজ ত্বরণ সমত্বরণ কেন? ব্যাখ্যা কর।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 2,
+          "chapter_name": "গতি",
+          "topic_code": "T-05",
+          "topic_name": "গতির সমীকরণ",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "যাত্রা শুরুর কত সময় পরে বাস দুটির বেগ সমান হবে?",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 2,
+          "chapter_name": "গতি",
+          "topic_code": "T-05",
+          "topic_name": "গতির সমীকরণ",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "যাত্রাপথে দুটি বাসের শিক্ষার্থীদের কতবার দেখা হবে? গাণিতিকভাবে বিশ্লেষণ কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 3,
+      "stem": {
+        "text": "একজন বিমানযাত্রী ভূপৃষ্ঠ থেকে $220\\ \\text{m}$ উঁচুতে থাকাকালীন সময়ে $6\\ \\text{kg}$ ভরের একটি পাথর ছেড়ে দিল। এতে পাথরটি সরাসরি ভূপৃষ্ঠে পতিত হলো।",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 4,
+          "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "যান্ত্রিক শক্তি কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 4,
+          "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "চলন্ত সিঁড়ি দিয়ে উপরে উঠা কী ধরনের কাজ? ব্যাখ্যা কর।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 4,
+          "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "ভূপৃষ্ঠ থেকে কত উচ্চতায় পাথরের গতিশক্তি বিভবশক্তির এক-পঞ্চমাংশ হবে?",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 4,
+          "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "ভূপৃষ্ঠ থেকে $40\\ \\text{m}$ উচ্চতায় এবং বিমান থেকে পাথর ফেলে দেওয়ার $5\\ \\text{s}$ পর মোট শক্তির কীরূপ পরিবর্তন হবে? গাণিতিক বিশ্লেষণের মাধ্যমে দেখাও।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 4,
+      "stem": {
+        "text": "নিচের চিত্র দুটি লক্ষ কর এবং সংশ্লিষ্ট প্রশ্নগুলোর উত্তর দাও :",
+        "has_image": true,
+        "image_description": "চিত্র-১: অবতল দর্পণ, প্রধান ফোকাস F এবং দর্পণের সামনে AB লক্ষ্যবস্তু; চিত্র-২: উত্তল দর্পণ, প্রধান ফোকাস F এবং দর্পণের সামনে PQ লক্ষ্যবস্তু",
+        "image_url": "images/cq_JB21_fig01.png"
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 8,
+          "chapter_name": "আলোর প্রতিফলন",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "প্রতিফলনের প্রথম সূত্রটি লিখ।",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 8,
+          "chapter_name": "আলোর প্রতিফলন",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "দাঁতের চিকিৎসায় অবতল দর্পণ ব্যবহার করা হয় কেন? ব্যাখ্যা কর।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 8,
+          "chapter_name": "আলোর প্রতিফলন",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "চিত্র-১ এ $\\text{m} = 1$ পেতে হলে AB লক্ষ্যবস্তুকে কোথায় স্থাপন করতে হবে তা চিত্র এঁকে দেখাও।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 8,
+          "chapter_name": "আলোর প্রতিফলন",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "চিত্র-২ থেকে PQ বস্তুটির প্রতিবিম্বের বৈশিষ্ট্য রশ্মিচিত্রের সাহায্যে ব্যাখ্যা কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 5,
+      "stem": {
+        "text": "নিচের চিত্রটি লক্ষ কর এবং সংশ্লিষ্ট প্রশ্নগুলোর উত্তর দাও : চিত্রে $R_1 = 4\\ \\Omega$, $R_2 = R_3 = 8\\ \\Omega$, $R_4 = 2\\ \\Omega$, $R_5 = 3\\ \\Omega$, $R_6 = 1\\ \\Omega$",
+        "has_image": true,
+        "image_description": "বর্তনী: $12\\ \\text{V}$ ব্যাটারি A–D, তড়িৎ প্রবাহ A-এর দিকে নির্দেশিত; A থেকে $R_1$ হয়ে B, B–C-এর মধ্যে সমান্তরালে $R_2$ ও $R_3$, C থেকে $R_4$ হয়ে D; C থেকে $R_5$ ও $R_6$ শ্রেণিতে খোলা প্রান্ত F পর্যন্ত",
+        "image_url": "images/cq_JB21_fig02.png"
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 11,
+          "chapter_name": "চল তড়িৎ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "এক ওহম কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 11,
+          "chapter_name": "চল তড়িৎ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "আপেক্ষিক রোধ ও পরিবাহকত্ব পরস্পরের বিপরীত কেন?",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 11,
+          "chapter_name": "চল তড়িৎ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "$R_3$ রোধের মধ্যদিয়ে প্রবাহিত বিদ্যুতের পরিমাণ নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 11,
+          "chapter_name": "চল তড়িৎ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "বর্তনীর BC ও CE অংশের বিভব পার্থক্য একই হবে কি-না? গাণিতিকভাবে ব্যাখ্যা কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 6,
+      "stem": {
+        "text": "$30\\ \\text{ms}^{-1}$ বেগে একটি বুলেট $6.5\\ \\text{cm}$ পুরু একটি গাছের ভিতর $2\\ \\text{cm}$ প্রবেশ করার পর বেগ এক-তৃতীয়াংশ হ্রাস পেল এবং এরপর বুলেটটি আরও $1\\ \\text{s}$ সময় চলল।",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 2,
+          "chapter_name": "গতি",
+          "topic_code": "T-05",
+          "topic_name": "গতির সমীকরণ",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "গতির একটি সমীকরণ লিখ।",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 2,
+          "chapter_name": "গতি",
+          "topic_code": "T-07",
+          "topic_name": "মুক্ত পতন ও খাড়া নিক্ষেপ",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "নিক্ষিপ্ত বস্তুর ত্বরণ ঋণাত্মক হয় কেন? ব্যাখ্যা কর।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 2,
+          "chapter_name": "গতি",
+          "topic_code": "T-05",
+          "topic_name": "গতির সমীকরণ",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "বুলেটটির ত্বরণ নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 2,
+          "chapter_name": "গতি",
+          "topic_code": "T-05",
+          "topic_name": "গতির সমীকরণ",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "বুলেটটি গাছটিকে ভেদ করতে পারবে কি-না? গাণিতিকভাবে দেখাও।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 7,
+      "stem": {
+        "text": "",
+        "has_image": true,
+        "image_description": "অবতল দর্পণের সামনে OA লক্ষ্যবস্তু, A থেকে দর্পণের দূরত্ব $15\\ \\text{cm}$; দর্পণের পেছনে B বিন্দুতে বিম্ব, দর্পণ থেকে বিম্বের দূরত্ব $45\\ \\text{cm}$; প্রধান অক্ষে বক্রতার কেন্দ্র C ও প্রধান ফোকাস F চিহ্নিত",
+        "image_url": "images/cq_JB21_fig03.png"
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 8,
+          "chapter_name": "আলোর প্রতিফলন",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "ব্যাপ্ত প্রতিফলন কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 8,
+          "chapter_name": "আলোর প্রতিফলন",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "উত্তল আয়নাকে অপসারী আয়না বলা হয় কেন? ব্যাখ্যা কর।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 8,
+          "chapter_name": "আলোর প্রতিফলন",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "উদ্দীপকের উল্লিখিত বস্তুর বিবর্ধন নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 8,
+          "chapter_name": "আলোর প্রতিফলন",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "উদ্দীপকের আয়নার সামনে বস্তুটিকে C ও F এর মধ্যে এবং C এর বাইরে রাখা হলে প্রতিবিম্বের আকার কীরূপ হবে—তা রশ্মিচিত্র অঙ্কনের মাধ্যমে ব্যাখ্যা কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 8,
+      "stem": {
+        "text": "একটি অফিসে $100\\ \\text{W}$ এর তিনটি ফ্যান এবং $60\\ \\text{W}$ এর চারটি বাতি $220\\ \\text{V}$ বিভবান্তরে সংযুক্ত আছে। প্রতিদিন ফ্যান তিনটি $6$ ঘণ্টা এবং বাতি চারটি $8$ ঘণ্টা করে ব্যবহার করা হয়।",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 11,
+          "chapter_name": "চল তড়িৎ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "অপরিবাহী পদার্থ কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 11,
+          "chapter_name": "চল তড়িৎ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "কোনো পরিবাহী তারের দৈর্ঘ্য বৃদ্ধি করলে রোধ বৃদ্ধি পায় কেন? ব্যাখ্যা কর।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 11,
+          "chapter_name": "চল তড়িৎ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "রাত্রিকালে ব্যবহৃত একটি বাতির রোধ নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 11,
+          "chapter_name": "চল তড়িৎ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "একমাসে ফ্যান ও বাতির মধ্যে কোনটিতে বেশি বিদ্যুৎশক্তি ব্যয় হবে? গাণিতিকভাবে মতামত দাও।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    }
+  ]
+}

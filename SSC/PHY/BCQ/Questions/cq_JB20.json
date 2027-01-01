@@ -1,740 +1,740 @@
 {
- "metadata": {
-  "subject": "পদার্থবিজ্ঞান",
-  "paper": "",
-  "source": "যশোর বোর্ড",
-  "year": "২০২০",
-  "exam_type": "বোর্ড",
-  "question_type": "সৃজনশীল"
- },
- "questions": [
-  {
-   "question_no": 1,
-   "stem": {
-    "text": "$7.80\\ \\text{gm/cc}$ ঘনত্বের একটি গোলকের ব্যাস, স্লাইড ক্যালিপার্স দিয়ে পরিমাপ করতে গিয়ে প্রধান স্কেল পাঠ পাওয়া গেল $5\\ \\text{cm}$। ভার্নিয়ার সমপাতন $9$ এবং ভার্নিয়ার স্কেলটির $20$টি দাগের সাথে প্রধান স্কেলের $19$ দাগের সাথে মিলে যায়। প্রধান স্কেলের ক্ষুদ্রতম এক ভাগ $1\\ \\text{mm}$। গোলকটিকে ভূমি হতে $50\\ \\text{m}$ উচ্চতায় নিয়ে স্থির অবস্থান হতে ছেড়ে দেওয়া হলো।",
-    "has_image": false,
-    "image_description": "",
-    "image_url": ""
-   },
-   "sub_questions": [
-    {
-     "label": "ক",
-     "type": "জ্ঞানমূলক",
-     "chapter_no": 3,
-     "chapter_name": "বল",
-     "topic_code": "T-03",
-     "topic_name": "সাম্য ও অসাম্য বল",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "অসাম্য বল কাকে বলে?",
-     "marks": 1,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "খ",
-     "type": "অনুধাবন",
-     "chapter_no": 3,
-     "chapter_name": "বল",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "বস্তুর ভরের পরিবর্তন হয় না কিন্তু ওজনের পরিবর্তন হয়—ব্যাখ্যা কর।",
-     "marks": 2,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "গ",
-     "type": "প্রয়োগ",
-     "chapter_no": 1,
-     "chapter_name": "ভৌত রাশি ও পরিমাপ",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "গোলকটির ব্যাসার্ধ নির্ণয় কর।",
-     "marks": 3,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "ঘ",
-     "type": "উচ্চতর দক্ষতা",
-     "chapter_no": 4,
-     "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "ভূমি হতে $15\\ \\text{m}$ উচ্চতায় গতিশক্তি ও বিভব শক্তির মধ্যে কোনটির পরিমাণ বেশি হবে? গাণিতিক বিশ্লেষণ কর।",
-     "marks": 4,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    }
-   ]
+  "metadata": {
+    "subject": "পদার্থবিজ্ঞান",
+    "paper": "",
+    "source": "যশোর বোর্ড",
+    "year": "২০২০",
+    "exam_type": "বোর্ড",
+    "question_type": "সৃজনশীল"
   },
-  {
-   "question_no": 2,
-   "stem": {
-    "text": "রাস্তায় গতিশীল একটি গাড়ির বিভিন্ন সময়ের বেগ দেওয়া হলো :\n$$ \\begin{array}{|c|c|c|c|c|c|c|c|} \\hline \\text{সময় (সেকেন্ড)} & 0 & 2 & 4 & 6 & 8 & 10 & 12 \\\\ \\hline \\text{বেগ (মিটার/সেকেন্ড)} & 14 & 12 & 10 & 8 & 6 & 4 & 2 \\\\ \\hline \\end{array} $$",
-    "has_image": false,
-    "image_description": "",
-    "image_url": ""
-   },
-   "sub_questions": [
+  "questions": [
     {
-     "label": "ক",
-     "type": "জ্ঞানমূলক",
-     "chapter_no": 2,
-     "chapter_name": "গতি",
-     "topic_code": "T-04",
-     "topic_name": "গতি সংক্রান্ত বিভিন্ন রাশি",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "ত্বরণ কাকে বলে?",
-     "marks": 1,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
+      "question_no": 1,
+      "stem": {
+        "text": "$7.80\\ \\text{gm/cc}$ ঘনত্বের একটি গোলকের ব্যাস, স্লাইড ক্যালিপার্স দিয়ে পরিমাপ করতে গিয়ে প্রধান স্কেল পাঠ পাওয়া গেল $5\\ \\text{cm}$। ভার্নিয়ার সমপাতন $9$ এবং ভার্নিয়ার স্কেলটির $20$টি দাগের সাথে প্রধান স্কেলের $19$ দাগের সাথে মিলে যায়। প্রধান স্কেলের ক্ষুদ্রতম এক ভাগ $1\\ \\text{mm}$। গোলকটিকে ভূমি হতে $50\\ \\text{m}$ উচ্চতায় নিয়ে স্থির অবস্থান হতে ছেড়ে দেওয়া হলো।",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 3,
+          "chapter_name": "বল",
+          "topic_code": "T-03",
+          "topic_name": "সাম্য ও অসাম্য বল",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "অসাম্য বল কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 3,
+          "chapter_name": "বল",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "বস্তুর ভরের পরিবর্তন হয় না কিন্তু ওজনের পরিবর্তন হয়—ব্যাখ্যা কর।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 1,
+          "chapter_name": "ভৌত রাশি ও পরিমাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "গোলকটির ব্যাসার্ধ নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 4,
+          "chapter_name": "কাজ, ক্ষমতা ও শক্তি",
+          "topic_code": "T-02",
+          "topic_name": "শক্তি",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "ভূমি হতে $15\\ \\text{m}$ উচ্চতায় গতিশক্তি ও বিভব শক্তির মধ্যে কোনটির পরিমাণ বেশি হবে? গাণিতিক বিশ্লেষণ কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
     },
     {
-     "label": "খ",
-     "type": "অনুধাবন",
-     "chapter_no": 2,
-     "chapter_name": "গতি",
-     "topic_code": "T-02",
-     "topic_name": "বিভিন্ন প্রকার গতি",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "ঘড়ির কাঁটার গতি একটি পর্যায়বৃত্ত গতি কিন্তু স্পন্দন গতি নয় কেন? ব্যাখ্যা কর।",
-     "marks": 2,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
+      "question_no": 2,
+      "stem": {
+        "text": "রাস্তায় গতিশীল একটি গাড়ির বিভিন্ন সময়ের বেগ দেওয়া হলো :\n$$ \\begin{array}{|c|c|c|c|c|c|c|c|} \\hline \\text{সময় (সেকেন্ড)} & 0 & 2 & 4 & 6 & 8 & 10 & 12 \\\\ \\hline \\text{বেগ (মিটার/সেকেন্ড)} & 14 & 12 & 10 & 8 & 6 & 4 & 2 \\\\ \\hline \\end{array} $$",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 2,
+          "chapter_name": "গতি",
+          "topic_code": "T-04",
+          "topic_name": "গতি সংক্রান্ত বিভিন্ন রাশি",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "ত্বরণ কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 2,
+          "chapter_name": "গতি",
+          "topic_code": "T-02",
+          "topic_name": "বিভিন্ন প্রকার গতি",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "ঘড়ির কাঁটার গতি একটি পর্যায়বৃত্ত গতি কিন্তু স্পন্দন গতি নয় কেন? ব্যাখ্যা কর।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 2,
+          "chapter_name": "গতি",
+          "topic_code": "T-05",
+          "topic_name": "গতি সংক্রান্ত বিভিন্ন রাশির পারস্পরিক সম্পর্ক: গতির সমীকরণ",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "গাড়িটি ১ম $10$ সেকেন্ডে কত দূরত্ব অতিক্রম করবে নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 2,
+          "chapter_name": "গতি",
+          "topic_code": "T-07",
+          "topic_name": "গতি ও লেখচিত্র",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "উদ্দীপকের তথ্যের ভিত্তিতে বেগ-সময় লেখচিত্রের মাধ্যমে বেগের পরিবর্তনের হার বিশ্লেষণ কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
     },
     {
-     "label": "গ",
-     "type": "প্রয়োগ",
-     "chapter_no": 2,
-     "chapter_name": "গতি",
-     "topic_code": "T-05",
-     "topic_name": "গতি সংক্রান্ত বিভিন্ন রাশির পারস্পরিক সম্পর্ক: গতির সমীকরণ",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "গাড়িটি ১ম $10$ সেকেন্ডে কত দূরত্ব অতিক্রম করবে নির্ণয় কর।",
-     "marks": 3,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
+      "question_no": 3,
+      "stem": {
+        "text": "$5\\ \\text{cm}$ ব্যাসার্ধ এবং $12\\ \\text{cm}$ উচ্চতাবিশিষ্ট একটি নিরেট সিলিন্ডারকে $12\\ \\text{m}$ গভীরতা বিশিষ্ট একটি পানিপূর্ণ কূপের মধ্যে ছেড়ে দেয়া হলো। সিলিন্ডারের ভর $240\\ \\text{g}$ এবং পানির ঘনত্ব $1000\\ \\text{kg}\\ \\text{m}^{-3}$।",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 5,
+          "chapter_name": "পদার্থের অবস্থা ও চাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "স্থিতিস্থাপকতা কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 10,
+          "chapter_name": "স্থির তড়িৎ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "আকাশে বিজলি চমকায় কেন? ব্যাখ্যা কর।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 5,
+          "chapter_name": "পদার্থের অবস্থা ও চাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "কূপের তলদেশে পানির চাপ নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 5,
+          "chapter_name": "পদার্থের অবস্থা ও চাপ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "কূপের পানিতে সিলিন্ডারটি ভাসবে না ডুববে? গাণিতিক ব্যাখ্যা দাও।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
     },
     {
-     "label": "ঘ",
-     "type": "উচ্চতর দক্ষতা",
-     "chapter_no": 2,
-     "chapter_name": "গতি",
-     "topic_code": "T-07",
-     "topic_name": "গতি ও লেখচিত্র",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "উদ্দীপকের তথ্যের ভিত্তিতে বেগ-সময় লেখচিত্রের মাধ্যমে বেগের পরিবর্তনের হার বিশ্লেষণ কর।",
-     "marks": 4,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
+      "question_no": 4,
+      "stem": {
+        "text": "$60\\ \\text{cm}$ দৈর্ঘ্যের লোহার তৈরি একটি দণ্ডের দৈর্ঘ্য প্রসারণ সহগ $12 \\times 10^{-6}\\ \\text{K}^{-1}$। একজন শিক্ষার্থী পর্যবেক্ষণ করে দেখে দণ্ডটির তাপমাত্রা $80\\ ^\\circ\\text{C}$ বাড়ালে ঘনত্ব $7777.6\\ \\text{kg}\\ \\text{m}^{-3}$ হয়। লোহার ঘনত্ব $7800\\ \\text{kg}\\ \\text{m}^{-3}$।",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 6,
+          "chapter_name": "বস্তুর উপর তাপের প্রভাব",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "আপেক্ষিক তাপ কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 6,
+          "chapter_name": "বস্তুর উপর তাপের প্রভাব",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "প্রেসার কুকারে রান্না করলে সময় কম লাগে কেন?",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 6,
+          "chapter_name": "বস্তুর উপর তাপের প্রভাব",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "উদ্দীপকের তাপমাত্রা পরিবর্তনের জন্য দণ্ডটির চূড়ান্ত দৈর্ঘ্য কত হবে?",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 6,
+          "chapter_name": "বস্তুর উপর তাপের প্রভাব",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "শিক্ষার্থীর পর্যবেক্ষণ সঠিক ছিল কি-না গাণিতিকভাবে বিশ্লেষণ কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 5,
+      "stem": {
+        "text": "",
+        "has_image": true,
+        "image_description": "চিত্র-১: P ও n অংশবিশিষ্ট p–n জাংশন ডায়োড; চিত্র-২: B (পীঠ), C (সংগ্রাহক) ও E (নিঃসরক) প্রান্তবিশিষ্ট ট্রানজিস্টর",
+        "image_url": "images/cq_JB20_fig01.png"
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 13,
+          "chapter_name": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "ইন্টিগ্রেটেড সার্কিট কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 9,
+          "chapter_name": "আলোর প্রতিসরণ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "দূর-দূরান্তে বৈদ্যুতিক সংকেত প্রেরণে অপটিক্যাল ফাইবার ব্যবহার সুবিধাজনক কেন? ব্যাখ্যা কর।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 13,
+          "chapter_name": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "১নং চিত্রটি বর্তনীতে সংযুক্ত করে দেখাও যে, ইহা AC কারেন্টকে DC কারেন্টে রূপান্তর করে।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 13,
+          "chapter_name": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "২নং চিত্রের যন্ত্রটি বর্তনীতে সংযুক্ত করে কীভাবে সিগন্যালকে বিবর্ধিত করা যায়? বিশ্লেষণ কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 6,
+      "stem": {
+        "text": "",
+        "has_image": true,
+        "image_description": "বর্তনী: $12\\ \\text{V}$ ব্যাটারি ও তড়িৎ প্রবাহ I নির্দেশিত; শ্রেণিতে $10\\ \\Omega$ রোধ, তারপর সমান্তরালে দুটি $5\\ \\Omega$ রোধ এবং এরপর শ্রেণিতে আরও একটি $5\\ \\Omega$ রোধ",
+        "image_url": "images/cq_JB20_fig02.png"
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 14,
+          "chapter_name": "জীবন বাঁচাতে পদার্থবিজ্ঞান",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "এনজিওগ্রাফি কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 14,
+          "chapter_name": "জীবন বাঁচাতে পদার্থবিজ্ঞান",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "মানবদেহ যন্ত্রের মতো কাজ করে— ব্যাখ্যা কর।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 11,
+          "chapter_name": "চল তড়িৎ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "উদ্দীপকের বর্তনীর তুল্যরোধ নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 11,
+          "chapter_name": "চল তড়িৎ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "উদ্দীপকের বর্তনীতে কি ধরনের পরিবর্তন করে বাসা-বাড়িতে ব্যবহার করা যাবে? তার সুবিধা ও অসুবিধা বিশ্লেষণ কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 7,
+      "stem": {
+        "text": "AB লক্ষ্যবস্তুটি বক্রতার কেন্দ্র ও প্রধান ফোকাসের ঠিক মধ্যবিন্দুতে অবস্থিত।",
+        "has_image": true,
+        "image_description": "উত্তল লেন্সের (কেন্দ্র O) সামনে AB লক্ষ্যবস্তু, উচ্চতা $3\\ \\text{cm}$; প্রধান অক্ষে বক্রতার কেন্দ্র C ও প্রধান ফোকাস F, F থেকে O-এর দূরত্ব $10\\ \\text{cm}$ এবং লেন্সের অপর পাশে F ও C চিহ্নিত",
+        "image_url": "images/cq_JB20_fig03.png"
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 9,
+          "chapter_name": "আলোর প্রতিসরণ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "লেন্স কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 9,
+          "chapter_name": "আলোর প্রতিসরণ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "দুপুর বেলা রংধনু দেখা যায় না কেন?",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 9,
+          "chapter_name": "আলোর প্রতিসরণ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "বিম্বের দৈর্ঘ্য নির্ণয় কর।",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 9,
+          "chapter_name": "আলোর প্রতিসরণ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "চিত্রে AB লক্ষ্যবস্তুর অবস্থান পরিবর্তন করে অবাস্তব ও সোজা প্রতিবিম্ব পাওয়া কী সম্ভব? রশ্মিচিত্র এঁকে ব্যাখ্যা কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
+    },
+    {
+      "question_no": 8,
+      "stem": {
+        "text": "দৃশ্যকল্প-১ : একটি ট্রান্সফর্মারের প্রাইমারি কয়েলের পাকসংখ্যা $50$, সেকেন্ডারি কয়েলের পাকসংখ্যা $500$, প্রাইমারি কয়েল দিয়ে $10\\ \\text{V AC}$ দেওয়া হলো। দৃশ্যকল্প-২ : জসিম ফুটবল খেলতে গিয়ে তার ডান পায়ের হাড় ভেঙে গেল এবং বুকে ব্যথা অনুভব করল। অপারেশনের পূর্বে ডাক্তার দুইটি পরীক্ষার পরামর্শ দিলেন। একটি পরীক্ষার সাহায্যে ভাঙা হাড়ের অবস্থা এবং অপরটির সাহায্যে হার্টের অবস্থা জানা যায়।",
+        "has_image": false,
+        "image_description": "",
+        "image_url": ""
+      },
+      "sub_questions": [
+        {
+          "label": "ক",
+          "type": "জ্ঞানমূলক",
+          "chapter_no": 7,
+          "chapter_name": "তরঙ্গ ও শব্দ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "অনুদৈর্ঘ্য তরঙ্গ কাকে বলে?",
+          "marks": 1,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "খ",
+          "type": "অনুধাবন",
+          "chapter_no": 7,
+          "chapter_name": "তরঙ্গ ও শব্দ",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "পানির ঢেউ অনুপ্রস্থ তরঙ্গ কেন? ব্যাখ্যা কর।",
+          "marks": 2,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "গ",
+          "type": "প্রয়োগ",
+          "chapter_no": 12,
+          "chapter_name": "তড়িতের চৌম্বক ক্রিয়া",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "দৃশ্যকল্প-১ অনুসারে গৌণ কুণ্ডলীর ভোল্টেজ কত?",
+          "marks": 3,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        },
+        {
+          "label": "ঘ",
+          "type": "উচ্চতর দক্ষতা",
+          "chapter_no": 14,
+          "chapter_name": "জীবন বাঁচাতে পদার্থবিজ্ঞান",
+          "topic_code": "",
+          "topic_name": "",
+          "type_no": null,
+          "type_name": "",
+          "question_text": "দৃশ্যকল্প-২ অনুসারে পরীক্ষা দুটির তুলনামূলক বিশ্লেষণ কর।",
+          "marks": 4,
+          "answer": {
+            "full_explanation": "",
+            "final_answer": "",
+            "steps": [],
+            "has_image": false,
+            "image_description": "",
+            "image_url": ""
+          }
+        }
+      ]
     }
-   ]
-  },
-  {
-   "question_no": 3,
-   "stem": {
-    "text": "$5\\ \\text{cm}$ ব্যাসার্ধ এবং $12\\ \\text{cm}$ উচ্চতাবিশিষ্ট একটি নিরেট সিলিন্ডারকে $12\\ \\text{m}$ গভীরতা বিশিষ্ট একটি পানিপূর্ণ কূপের মধ্যে ছেড়ে দেয়া হলো। সিলিন্ডারের ভর $240\\ \\text{g}$ এবং পানির ঘনত্ব $1000\\ \\text{kg}\\ \\text{m}^{-3}$।",
-    "has_image": false,
-    "image_description": "",
-    "image_url": ""
-   },
-   "sub_questions": [
-    {
-     "label": "ক",
-     "type": "জ্ঞানমূলক",
-     "chapter_no": 5,
-     "chapter_name": "পদার্থের অবস্থা ও চাপ",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "স্থিতিস্থাপকতা কাকে বলে?",
-     "marks": 1,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "খ",
-     "type": "অনুধাবন",
-     "chapter_no": 10,
-     "chapter_name": "স্থির তড়িৎ",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "আকাশে বিজলি চমকায় কেন? ব্যাখ্যা কর।",
-     "marks": 2,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "গ",
-     "type": "প্রয়োগ",
-     "chapter_no": 5,
-     "chapter_name": "পদার্থের অবস্থা ও চাপ",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "কূপের তলদেশে পানির চাপ নির্ণয় কর।",
-     "marks": 3,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "ঘ",
-     "type": "উচ্চতর দক্ষতা",
-     "chapter_no": 5,
-     "chapter_name": "পদার্থের অবস্থা ও চাপ",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "কূপের পানিতে সিলিন্ডারটি ভাসবে না ডুববে? গাণিতিক ব্যাখ্যা দাও।",
-     "marks": 4,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    }
-   ]
-  },
-  {
-   "question_no": 4,
-   "stem": {
-    "text": "$60\\ \\text{cm}$ দৈর্ঘ্যের লোহার তৈরি একটি দণ্ডের দৈর্ঘ্য প্রসারণ সহগ $12 \\times 10^{-6}\\ \\text{K}^{-1}$। একজন শিক্ষার্থী পর্যবেক্ষণ করে দেখে দণ্ডটির তাপমাত্রা $80\\ ^\\circ\\text{C}$ বাড়ালে ঘনত্ব $7777.6\\ \\text{kg}\\ \\text{m}^{-3}$ হয়। লোহার ঘনত্ব $7800\\ \\text{kg}\\ \\text{m}^{-3}$।",
-    "has_image": false,
-    "image_description": "",
-    "image_url": ""
-   },
-   "sub_questions": [
-    {
-     "label": "ক",
-     "type": "জ্ঞানমূলক",
-     "chapter_no": 6,
-     "chapter_name": "বস্তুর উপর তাপের প্রভাব",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "আপেক্ষিক তাপ কাকে বলে?",
-     "marks": 1,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "খ",
-     "type": "অনুধাবন",
-     "chapter_no": 6,
-     "chapter_name": "বস্তুর উপর তাপের প্রভাব",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "প্রেসার কুকারে রান্না করলে সময় কম লাগে কেন?",
-     "marks": 2,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "গ",
-     "type": "প্রয়োগ",
-     "chapter_no": 6,
-     "chapter_name": "বস্তুর উপর তাপের প্রভাব",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "উদ্দীপকের তাপমাত্রা পরিবর্তনের জন্য দণ্ডটির চূড়ান্ত দৈর্ঘ্য কত হবে?",
-     "marks": 3,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "ঘ",
-     "type": "উচ্চতর দক্ষতা",
-     "chapter_no": 6,
-     "chapter_name": "বস্তুর উপর তাপের প্রভাব",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "শিক্ষার্থীর পর্যবেক্ষণ সঠিক ছিল কি-না গাণিতিকভাবে বিশ্লেষণ কর।",
-     "marks": 4,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    }
-   ]
-  },
-  {
-   "question_no": 5,
-   "stem": {
-    "text": "",
-    "has_image": true,
-    "image_description": "চিত্র-১: P ও n অংশবিশিষ্ট p–n জাংশন ডায়োড; চিত্র-২: B (পীঠ), C (সংগ্রাহক) ও E (নিঃসরক) প্রান্তবিশিষ্ট ট্রানজিস্টর",
-    "image_url": "images/cq_JB20_fig01.png"
-   },
-   "sub_questions": [
-    {
-     "label": "ক",
-     "type": "জ্ঞানমূলক",
-     "chapter_no": 13,
-     "chapter_name": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "ইন্টিগ্রেটেড সার্কিট কাকে বলে?",
-     "marks": 1,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "খ",
-     "type": "অনুধাবন",
-     "chapter_no": 9,
-     "chapter_name": "আলোর প্রতিসরণ",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "দূর-দূরান্তে বৈদ্যুতিক সংকেত প্রেরণে অপটিক্যাল ফাইবার ব্যবহার সুবিধাজনক কেন? ব্যাখ্যা কর।",
-     "marks": 2,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "গ",
-     "type": "প্রয়োগ",
-     "chapter_no": 13,
-     "chapter_name": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "১নং চিত্রটি বর্তনীতে সংযুক্ত করে দেখাও যে, ইহা AC কারেন্টকে DC কারেন্টে রূপান্তর করে।",
-     "marks": 3,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "ঘ",
-     "type": "উচ্চতর দক্ষতা",
-     "chapter_no": 13,
-     "chapter_name": "আধুনিক পদার্থবিজ্ঞান ও ইলেকট্রনিক্স",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "২নং চিত্রের যন্ত্রটি বর্তনীতে সংযুক্ত করে কীভাবে সিগন্যালকে বিবর্ধিত করা যায়? বিশ্লেষণ কর।",
-     "marks": 4,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    }
-   ]
-  },
-  {
-   "question_no": 6,
-   "stem": {
-    "text": "",
-    "has_image": true,
-    "image_description": "বর্তনী: $12\\ \\text{V}$ ব্যাটারি ও তড়িৎ প্রবাহ I নির্দেশিত; শ্রেণিতে $10\\ \\Omega$ রোধ, তারপর সমান্তরালে দুটি $5\\ \\Omega$ রোধ এবং এরপর শ্রেণিতে আরও একটি $5\\ \\Omega$ রোধ",
-    "image_url": "images/cq_JB20_fig02.png"
-   },
-   "sub_questions": [
-    {
-     "label": "ক",
-     "type": "জ্ঞানমূলক",
-     "chapter_no": 14,
-     "chapter_name": "জীবন বাঁচাতে পদার্থবিজ্ঞান",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "এনজিওগ্রাফি কাকে বলে?",
-     "marks": 1,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "খ",
-     "type": "অনুধাবন",
-     "chapter_no": 14,
-     "chapter_name": "জীবন বাঁচাতে পদার্থবিজ্ঞান",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "মানবদেহ যন্ত্রের মতো কাজ করে— ব্যাখ্যা কর।",
-     "marks": 2,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "গ",
-     "type": "প্রয়োগ",
-     "chapter_no": 11,
-     "chapter_name": "চল তড়িৎ",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "উদ্দীপকের বর্তনীর তুল্যরোধ নির্ণয় কর।",
-     "marks": 3,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "ঘ",
-     "type": "উচ্চতর দক্ষতা",
-     "chapter_no": 11,
-     "chapter_name": "চল তড়িৎ",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "উদ্দীপকের বর্তনীতে কি ধরনের পরিবর্তন করে বাসা-বাড়িতে ব্যবহার করা যাবে? তার সুবিধা ও অসুবিধা বিশ্লেষণ কর।",
-     "marks": 4,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    }
-   ]
-  },
-  {
-   "question_no": 7,
-   "stem": {
-    "text": "AB লক্ষ্যবস্তুটি বক্রতার কেন্দ্র ও প্রধান ফোকাসের ঠিক মধ্যবিন্দুতে অবস্থিত।",
-    "has_image": true,
-    "image_description": "উত্তল লেন্সের (কেন্দ্র O) সামনে AB লক্ষ্যবস্তু, উচ্চতা $3\\ \\text{cm}$; প্রধান অক্ষে বক্রতার কেন্দ্র C ও প্রধান ফোকাস F, F থেকে O-এর দূরত্ব $10\\ \\text{cm}$ এবং লেন্সের অপর পাশে F ও C চিহ্নিত",
-    "image_url": "images/cq_JB20_fig03.png"
-   },
-   "sub_questions": [
-    {
-     "label": "ক",
-     "type": "জ্ঞানমূলক",
-     "chapter_no": 9,
-     "chapter_name": "আলোর প্রতিসরণ",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "লেন্স কাকে বলে?",
-     "marks": 1,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "খ",
-     "type": "অনুধাবন",
-     "chapter_no": 9,
-     "chapter_name": "আলোর প্রতিসরণ",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "দুপুর বেলা রংধনু দেখা যায় না কেন?",
-     "marks": 2,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "গ",
-     "type": "প্রয়োগ",
-     "chapter_no": 9,
-     "chapter_name": "আলোর প্রতিসরণ",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "বিম্বের দৈর্ঘ্য নির্ণয় কর।",
-     "marks": 3,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "ঘ",
-     "type": "উচ্চতর দক্ষতা",
-     "chapter_no": 9,
-     "chapter_name": "আলোর প্রতিসরণ",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "চিত্রে AB লক্ষ্যবস্তুর অবস্থান পরিবর্তন করে অবাস্তব ও সোজা প্রতিবিম্ব পাওয়া কী সম্ভব? রশ্মিচিত্র এঁকে ব্যাখ্যা কর।",
-     "marks": 4,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    }
-   ]
-  },
-  {
-   "question_no": 8,
-   "stem": {
-    "text": "দৃশ্যকল্প-১ : একটি ট্রান্সফর্মারের প্রাইমারি কয়েলের পাকসংখ্যা $50$, সেকেন্ডারি কয়েলের পাকসংখ্যা $500$, প্রাইমারি কয়েল দিয়ে $10\\ \\text{V AC}$ দেওয়া হলো। দৃশ্যকল্প-২ : জসিম ফুটবল খেলতে গিয়ে তার ডান পায়ের হাড় ভেঙে গেল এবং বুকে ব্যথা অনুভব করল। অপারেশনের পূর্বে ডাক্তার দুইটি পরীক্ষার পরামর্শ দিলেন। একটি পরীক্ষার সাহায্যে ভাঙা হাড়ের অবস্থা এবং অপরটির সাহায্যে হার্টের অবস্থা জানা যায়।",
-    "has_image": false,
-    "image_description": "",
-    "image_url": ""
-   },
-   "sub_questions": [
-    {
-     "label": "ক",
-     "type": "জ্ঞানমূলক",
-     "chapter_no": 7,
-     "chapter_name": "তরঙ্গ ও শব্দ",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "অনুদৈর্ঘ্য তরঙ্গ কাকে বলে?",
-     "marks": 1,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "খ",
-     "type": "অনুধাবন",
-     "chapter_no": 7,
-     "chapter_name": "তরঙ্গ ও শব্দ",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "পানির ঢেউ অনুপ্রস্থ তরঙ্গ কেন? ব্যাখ্যা কর।",
-     "marks": 2,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "গ",
-     "type": "প্রয়োগ",
-     "chapter_no": 12,
-     "chapter_name": "তড়িতের চৌম্বক ক্রিয়া",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "দৃশ্যকল্প-১ অনুসারে গৌণ কুণ্ডলীর ভোল্টেজ কত?",
-     "marks": 3,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    },
-    {
-     "label": "ঘ",
-     "type": "উচ্চতর দক্ষতা",
-     "chapter_no": 14,
-     "chapter_name": "জীবন বাঁচাতে পদার্থবিজ্ঞান",
-     "topic_code": "",
-     "topic_name": "",
-     "type_no": null,
-     "type_name": "",
-     "question_text": "দৃশ্যকল্প-২ অনুসারে পরীক্ষা দুটির তুলনামূলক বিশ্লেষণ কর।",
-     "marks": 4,
-     "answer": {
-      "full_explanation": "",
-      "final_answer": "",
-      "steps": [],
-      "has_image": false,
-      "image_description": "",
-      "image_url": ""
-     }
-    }
-   ]
-  }
- ]
+  ]
 }
